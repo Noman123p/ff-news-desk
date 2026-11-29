@@ -415,13 +415,14 @@
   },
   "884": {
    "title": "CPI y/y",
-   "fetched_at": "2026-10-07T14:51:03Z",
+   "fetched_at": "2026-11-29T08:33:56Z",
    "specs": {
+    "FF Notice": "Source skipped the data release last month, due to missing comparison data from the 2025 US government shutdown",
     "Source": "Bureau of Labor Statistics ( latest release )",
     "Measures": "Change in the price of goods and services purchased by consumers",
     "Usual Effect": "'Actual' greater than 'Forecast' is good for currency",
     "Frequency": "Released monthly, about 11 days after the month ends",
-    "Next Release": "Nov 10, 2026",
+    "Next Release": "Jan 13, 2027",
     "FF Notes": "This is among the few non-seasonally adjusted numbers reported on the calendar",
     "Why Traders Care": "Consumer prices account for a majority of overall inflation. Inflation is important to currency valuation because rising prices lead the central bank to raise interest rates out of respect for their inflation containment mandate",
     "Derived Via": "The average price of various goods and services are sampled and then compared to the previous sampling",
@@ -429,6 +430,13 @@
    },
    "source_url": "https://www.bls.gov/",
    "history": [
+    {
+     "date": "Oct 14, 2026",
+     "actual": "3.7%",
+     "forecast": "3.6%",
+     "previous": "3.4%",
+     "abw": 1
+    },
     {
      "date": "Sep 11, 2026",
      "actual": "3.4%",
@@ -456,13 +464,6 @@
      "forecast": "4.2%",
      "previous": "3.8%",
      "abw": 0
-    },
-    {
-     "date": "May 12, 2026",
-     "actual": "3.8%",
-     "forecast": "3.7%",
-     "previous": "3.3%",
-     "abw": 1
     }
    ]
   },
@@ -521,13 +522,14 @@
   },
   "933": {
    "title": "Core CPI y/y",
-   "fetched_at": "2026-10-07T14:51:03Z",
+   "fetched_at": "2026-11-29T08:33:56Z",
    "specs": {
+    "FF Notice": "Source skipped the data release last month, due to missing comparison data from the 2025 US government shutdown",
     "Source": "Bureau of Labor Statistics ( latest release )",
     "Measures": "Change in the price of goods and services purchased by consumers, excluding food and energy",
     "Usual Effect": "'Actual' greater than 'Forecast' is good for currency",
     "Frequency": "Released monthly, about 11 days after the month ends",
-    "Next Release": "Nov 10, 2026",
+    "Next Release": "Jan 13, 2027",
     "FF Notes": "Food and energy prices account for about a quarter of CPI, but they tend to be very volatile and distort the underlying trend. The Federal Open Market Committee usually pays more attention to the Core data - so do traders",
     "Why Traders Care": "Consumer prices account for a majority of overall inflation. Inflation is important to currency valuation because rising prices lead the central bank to raise interest rates out of respect for their inflation containment mandate",
     "Also Called": "CPI Ex Food and Energy, Underlying CPI",
@@ -535,6 +537,13 @@
    },
    "source_url": "https://www.bls.gov/",
    "history": [
+    {
+     "date": "Oct 14, 2026",
+     "actual": "2.6%",
+     "forecast": "2.5%",
+     "previous": "2.4%",
+     "abw": 1
+    },
     {
      "date": "Sep 11, 2026",
      "actual": "2.4%",
@@ -562,13 +571,6 @@
      "forecast": "2.9%",
      "previous": "2.8%",
      "abw": 0
-    },
-    {
-     "date": "May 12, 2026",
-     "actual": "2.8%",
-     "forecast": "2.7%",
-     "previous": "2.6%",
-     "abw": 1
     }
    ]
   },
@@ -1201,12 +1203,12 @@
   },
   "4": {
    "title": "FOMC Statement",
-   "fetched_at": "2026-10-18T04:26:03Z",
+   "fetched_at": "2026-11-29T08:33:56Z",
    "specs": {
     "Source": "Federal Reserve ( latest release )",
     "Usual Effect": "More Bullish than expected is good for currency",
     "Frequency": "Scheduled 8 times per year",
-    "Next Release": "Dec 9, 2026",
+    "Next Release": "Jan 27, 2027",
     "FF Notes": "The FOMC usually changes the statement slightly at each release. It's these changes that traders focus on",
     "Why Traders Care": "It's the primary tool the FOMC uses to communicate with investors about monetary policy. It contains the outcome of their vote on interest rates and other policy measures, along with commentary about the economic conditions that influenced their votes. Most importantly, it discusses the economic outlook and offers clues on the outcome of future votes",
     "Also Called": "Interest Rate Statement, Fed Statement, Monetary Policy Statement",
@@ -1214,6 +1216,13 @@
    },
    "source_url": "https://www.federalreserve.gov/",
    "history": [
+    {
+     "date": "Oct 28, 2026",
+     "actual": "",
+     "forecast": "",
+     "previous": "",
+     "abw": 0
+    },
     {
      "date": "Sep 16, 2026",
      "actual": "",
@@ -1241,25 +1250,18 @@
      "forecast": "",
      "previous": "",
      "abw": 0
-    },
-    {
-     "date": "Mar 18, 2026",
-     "actual": "",
-     "forecast": "",
-     "previous": "",
-     "abw": 0
     }
    ]
   },
   "1": {
    "title": "Federal Funds Rate",
-   "fetched_at": "2026-10-18T04:26:03Z",
+   "fetched_at": "2026-11-29T08:33:56Z",
    "specs": {
     "Source": "Federal Reserve ( latest release )",
     "Measures": "Interest rate at which depository institutions lend balances held at the Federal Reserve to other depository institutions overnight",
     "Usual Effect": "'Actual' greater than 'Forecast' is good for currency",
     "Frequency": "Scheduled 8 times per year",
-    "Next Release": "Dec 9, 2026",
+    "Next Release": "Jan 27, 2027",
     "FF Notes": "The rate decision is usually priced into the market, so it tends to be overshadowed by the FOMC Statement, which is focused on the future",
     "Why Traders Care": "Short term interest rates are the paramount factor in currency valuation - traders look at most other indicators merely to predict how rates will change in the future",
     "Derived Via": "FOMC members vote on where to set the target rate. The individual votes are published in the FOMC statement",
@@ -1268,6 +1270,13 @@
    },
    "source_url": "https://www.federalreserve.gov/",
    "history": [
+    {
+     "date": "Oct 28, 2026",
+     "actual": "4.00%",
+     "forecast": "4.00%",
+     "previous": "4.00%",
+     "abw": 0
+    },
     {
      "date": "Sep 16, 2026",
      "actual": "4.00%",
@@ -1295,25 +1304,18 @@
      "forecast": "3.75%",
      "previous": "3.75%",
      "abw": 0
-    },
-    {
-     "date": "Mar 18, 2026",
-     "actual": "3.75%",
-     "forecast": "3.75%",
-     "previous": "3.75%",
-     "abw": 0
     }
    ]
   },
   "512": {
    "title": "FOMC Press Conference",
-   "fetched_at": "2026-10-18T04:26:03Z",
+   "fetched_at": "2026-11-29T08:33:56Z",
    "specs": {
     "Source": "Federal Reserve ( latest release )",
     "Speaker": "Federal Reserve Chair",
     "Usual Effect": "More Bullish than expected is good for currency",
     "Frequency": "Scheduled 8 times per year",
-    "Next Release": "Dec 9, 2026",
+    "Next Release": "Jan 27, 2027",
     "FF Notes": "The press conference is about an hour long and has 2 parts - first a prepared statement is read, then the conference is open to press questions. The questions often lead to unscripted answers that create heavy market volatility. The press conference is webcasted on the Fed's YouTube channel in real-time. Source first conducted in Apr 2011",
     "Why Traders Care": "It's among the primary methods the Fed uses to communicate with investors regarding monetary policy. It covers in detail the factors that affected the most recent interest rate and other policy decisions, along with commentary about economic conditions such as the future growth outlook and inflation. Most importantly, it provides clues regarding future monetary policy",
     "Also Called": "Chair's Press Briefing",
@@ -1321,6 +1323,13 @@
    },
    "source_url": "https://www.federalreserve.gov/",
    "history": [
+    {
+     "date": "Oct 28, 2026",
+     "actual": "",
+     "forecast": "",
+     "previous": "",
+     "abw": 0
+    },
     {
      "date": "Sep 16, 2026",
      "actual": "",
@@ -1344,13 +1353,6 @@
     },
     {
      "date": "Apr 29, 2026",
-     "actual": "",
-     "forecast": "",
-     "previous": "",
-     "abw": 0
-    },
-    {
-     "date": "Mar 18, 2026",
      "actual": "",
      "forecast": "",
      "previous": "",
@@ -1978,7 +1980,59 @@
      "abw": 1
     }
    ]
+  },
+  "527": {
+   "title": "FOMC Economic Projections",
+   "fetched_at": "2026-11-29T08:33:56Z",
+   "specs": {
+    "Source": "Federal Reserve ( latest release )",
+    "Usual Effect": "More Bullish than expected is good for currency",
+    "Frequency": "Scheduled 4 times per year",
+    "Next Release": "Mar 17, 2027",
+    "FF Notes": "This report includes the FOMC's projection for inflation and economic growth over the next 2 years and, more importantly, a breakdown of individual FOMC member's interest rate forecasts. Source first released in Apr 2011",
+    "Why Traders Care": "It's the primary tool the Fed uses to communicate their economic and monetary projections to investors",
+    "Also Called": "Summary of Economic Projections (SEP)",
+    "Acro Expand": "Federal Open Market Committee (FOMC)"
+   },
+   "source_url": "https://www.federalreserve.gov/",
+   "history": [
+    {
+     "date": "Sep 16, 2026",
+     "actual": "",
+     "forecast": "",
+     "previous": "",
+     "abw": 0
+    },
+    {
+     "date": "Jun 17, 2026",
+     "actual": "",
+     "forecast": "",
+     "previous": "",
+     "abw": 0
+    },
+    {
+     "date": "Mar 18, 2026",
+     "actual": "",
+     "forecast": "",
+     "previous": "",
+     "abw": 0
+    },
+    {
+     "date": "Dec 10, 2025",
+     "actual": "",
+     "forecast": "",
+     "previous": "",
+     "abw": 0
+    },
+    {
+     "date": "Sep 17, 2025",
+     "actual": "",
+     "forecast": "",
+     "previous": "",
+     "abw": 0
+    }
+   ]
   }
  },
- "generated_at": "2026-11-24T10:48:17Z"
+ "generated_at": "2026-11-29T08:33:56Z"
 }
