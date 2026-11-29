@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:42:30Z",
+ "generated_at": "2026-11-29T03:01:22Z",
  "today_dhaka": "2026-11-29",
  "order": [
   "a49589de57c9",
@@ -109,9 +109,9 @@
      "ok": true,
      "url": "https://kalshi.com/markets/kxismpmi",
      "title": "ISM Manufacturing PMI in November",
-     "updated_at": "2026-11-28T21:42:30Z",
+     "updated_at": "2026-11-29T03:01:22Z",
      "closes_utc": "2026-12-01T14:59:00Z",
-     "headline": "সবচেয়ে সম্ভাব্য: ≥55 ও <56 — ৩৬.০%",
+     "headline": "সবচেয়ে সম্ভাব্য: ≥55 ও <56 — ৩৫.৫%",
      "outcomes": [
       {
        "label": "< 52",
@@ -142,7 +142,7 @@
       },
       {
        "label": "≥54 ও <55",
-       "prob": 27.5,
+       "prob": 28.0,
        "interval": [
         54.0,
         55.0
@@ -151,7 +151,7 @@
       },
       {
        "label": "≥55 ও <56",
-       "prob": 36.0,
+       "prob": 35.5,
        "interval": [
         55.0,
         56.0
@@ -160,7 +160,7 @@
       },
       {
        "label": "≥56 ও <57",
-       "prob": 19.0,
+       "prob": 18.5,
        "interval": [
         56.0,
         57.0
@@ -169,7 +169,7 @@
       },
       {
        "label": "≥57 ও <58",
-       "prob": 3.5,
+       "prob": 4.0,
        "interval": [
         57.0,
         58.0
@@ -198,8 +198,8 @@
      "kind_detail": "thresholds",
      "vs_forecast": {
       "above": 26.0,
-      "inline": 36.0,
-      "below": 38.0
+      "inline": 35.5,
+      "below": 38.5
      },
      "fed_view": null,
      "low_liquidity": false,
@@ -218,18 +218,18 @@
     "kind": "data",
     "probs": {
      "above": 26.0,
-     "inline": 36.0,
-     "below": 38.0
+     "inline": 35.5,
+     "below": 38.5
     },
     "top": {
      "key": "below",
      "label": "Forecast-এর চেয়ে কম",
-     "pct": 38.0
+     "pct": 38.5
     },
     "second": {
      "key": "inline",
      "label": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
-     "pct": 36.0
+     "pct": 35.5
     },
     "basis": [
      "Kalshi — Forecast 55.2-এর তুলনায়"
@@ -249,7 +249,7 @@
      "pct": 26.0
     },
     "total": 100.0,
-    "summary": "সবচেয়ে সম্ভাব্য: Forecast-এর চেয়ে কম — ৩৮.০%; দ্বিতীয়: নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি ৩৬.০%"
+    "summary": "সবচেয়ে সম্ভাব্য: Forecast-এর চেয়ে কম — ৩৮.৫%; দ্বিতীয়: নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি ৩৫.৫%"
    },
    "prediction": {
     "kind": "data",
@@ -257,13 +257,13 @@
     "value": 54.5,
     "value_text": "54.0–55.0",
     "compare": "Forecast (55.2)-এর চেয়ে কম",
-    "value_prob": 27.5,
+    "value_prob": 28.0,
     "side": "below",
     "ev_text": "সব মার্কেট মিলিয়ে গড় প্রত্যাশা 55.31",
     "inputs": [
      {
       "name": "Kalshi",
-      "text": "সবচেয়ে সম্ভাব্য 55.5 (৩৬.০%), গড় প্রত্যাশা 55.31",
+      "text": "সবচেয়ে সম্ভাব্য 55.5 (৩৫.৫%), গড় প্রত্যাশা 55.31",
       "value": 55.5,
       "ev": 55.307,
       "side": "inline",
@@ -284,7 +284,7 @@
      }
     ],
     "confidence": "নিম্ন",
-    "method": "Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘Forecast-এর চেয়ে কম’ দিকের (৩৮.০%) মধ্যে সবচেয়ে সম্ভাব্য মান",
+    "method": "Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘Forecast-এর চেয়ে কম’ দিকের (৩৮.৫%) মধ্যে সবচেয়ে সম্ভাব্য মান",
     "baseline": "forecast",
     "vs_previous": "আগের মানের (55.5) চেয়ে কম",
     "headline": "ISM Manufacturing PMI সম্ভাব্য 54.0–55.0 — Forecast (55.2)-এর চেয়ে কম",
@@ -299,7 +299,7 @@
      "title": "সবচেয়ে সম্ভাব্য রেজাল্ট এলে — USD-এর জন্য Bearish ডেটা",
      "condition": "Actual Forecast (55.2)-এর চেয়ে স্পষ্টভাবে কম এলে",
      "usd_bias": "down",
-     "prob": 38.0,
+     "prob": 38.5,
      "prob_note": null,
      "approx": false,
      "is_overall_top": true,
@@ -389,7 +389,7 @@
      "title": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
      "condition": "Actual Forecast (55.2)-এর সমান বা খুব কাছাকাছি এলে",
      "usd_bias": "flat",
-     "prob": 36.0,
+     "prob": 35.5,
      "prob_note": null,
      "approx": false,
      "is_overall_top": false,
@@ -1439,13 +1439,13 @@
      "ok": true,
      "url": "https://polymarket.com/event/how-many-jobs-added-in-november-2026",
      "title": "How many jobs added in November?",
-     "updated_at": "2026-11-28T21:42:30Z",
+     "updated_at": "2026-11-29T03:01:22Z",
      "closes_utc": "2026-12-04T13:30:00Z",
-     "headline": "সবচেয়ে সম্ভাব্য: 75k to 100k — ২৩.৫%",
+     "headline": "সবচেয়ে সম্ভাব্য: 75k to 100k — ২৪.০%",
      "outcomes": [
       {
        "label": "<25k",
-       "prob": 13.0,
+       "prob": 14.0,
        "interval": [
         null,
         25000.0
@@ -1454,7 +1454,7 @@
       },
       {
        "label": "25k to 50k",
-       "prob": 7.3,
+       "prob": 7.5,
        "interval": [
         25000.0,
         50000.0
@@ -1472,12 +1472,12 @@
       },
       {
        "label": "75k to 100k",
-       "prob": 23.5,
+       "prob": 24.0,
        "interval": [
         75000.0,
         100000.0
        ],
-       "volume": 4383
+       "volume": 4485
       },
       {
        "label": "100k to 125k",
@@ -1509,9 +1509,9 @@
      ],
      "kind_detail": null,
      "vs_forecast": {
-      "above": 44.6,
-      "inline": 23.3,
-      "below": 32.0
+      "above": 43.9,
+      "inline": 23.4,
+      "below": 32.7
      },
      "fed_view": null,
      "low_liquidity": false,
@@ -1523,9 +1523,9 @@
      "ok": true,
      "url": "https://kalshi.com/markets/kxpayrolls",
      "title": "Jobs numbers in Nov 2026?",
-     "updated_at": "2026-11-28T21:42:30Z",
+     "updated_at": "2026-11-29T03:01:22Z",
      "closes_utc": "2026-12-04T13:29:00Z",
-     "headline": "সবচেয়ে সম্ভাব্য: >100K ও ≤125K — ১৩.৫%",
+     "headline": "সবচেয়ে সম্ভাব্য: >100K ও ≤125K — ১২.০%",
      "outcomes": [
       {
        "label": "≤ -100K",
@@ -1574,7 +1574,7 @@
       },
       {
        "label": ">0K ও ≤10K",
-       "prob": 2.5,
+       "prob": 3.0,
        "interval": [
         0.0,
         10000.0
@@ -1583,7 +1583,7 @@
       },
       {
        "label": ">10K ও ≤20K",
-       "prob": 3.5,
+       "prob": 3.0,
        "interval": [
         10000.0,
         20000.0
@@ -1592,7 +1592,7 @@
       },
       {
        "label": ">20K ও ≤30K",
-       "prob": 2.0,
+       "prob": 3.0,
        "interval": [
         20000.0,
         30000.0
@@ -1601,7 +1601,7 @@
       },
       {
        "label": ">30K ও ≤40K",
-       "prob": 5.0,
+       "prob": 4.0,
        "interval": [
         30000.0,
         40000.0
@@ -1610,7 +1610,7 @@
       },
       {
        "label": ">40K ও ≤50K",
-       "prob": 1.0,
+       "prob": 1.5,
        "interval": [
         40000.0,
         50000.0
@@ -1619,7 +1619,7 @@
       },
       {
        "label": ">50K ও ≤60K",
-       "prob": 5.0,
+       "prob": 5.5,
        "interval": [
         50000.0,
         60000.0
@@ -1628,7 +1628,7 @@
       },
       {
        "label": ">60K ও ≤70K",
-       "prob": 4.5,
+       "prob": 3.5,
        "interval": [
         60000.0,
         70000.0
@@ -1646,7 +1646,7 @@
       },
       {
        "label": ">80K ও ≤90K",
-       "prob": 10.0,
+       "prob": 11.0,
        "interval": [
         80000.0,
         90000.0
@@ -1656,9 +1656,9 @@
      ],
      "kind_detail": "thresholds",
      "vs_forecast": {
-      "above": 46.0,
-      "inline": 7.5,
-      "below": 46.5
+      "above": 45.5,
+      "inline": 7.0,
+      "below": 47.5
      },
      "fed_view": null,
      "low_liquidity": false,
@@ -1676,19 +1676,19 @@
    "verdict": {
     "kind": "data",
     "probs": {
-     "above": 45.4,
-     "inline": 15.4,
-     "below": 39.2
+     "above": 44.7,
+     "inline": 15.2,
+     "below": 40.1
     },
     "top": {
      "key": "above",
      "label": "Forecast-এর চেয়ে বেশি",
-     "pct": 45.4
+     "pct": 44.7
     },
     "second": {
      "key": "below",
      "label": "Forecast-এর চেয়ে কম",
-     "pct": 39.2
+     "pct": 40.1
     },
     "basis": [
      "Polymarket + Kalshi — Forecast 92K-এর তুলনায়"
@@ -1705,10 +1705,10 @@
     "third": {
      "key": "inline",
      "label": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
-     "pct": 15.4
+     "pct": 15.2
     },
     "total": 100.0,
-    "summary": "সবচেয়ে সম্ভাব্য: Forecast-এর চেয়ে বেশি — ৪৫.৪%; দ্বিতীয়: Forecast-এর চেয়ে কম ৩৯.২%"
+    "summary": "সবচেয়ে সম্ভাব্য: Forecast-এর চেয়ে বেশি — ৪৪.৭%; দ্বিতীয়: Forecast-এর চেয়ে কম ৪০.১%"
    },
    "prediction": {
     "kind": "data",
@@ -1716,23 +1716,23 @@
     "value": 112500.0,
     "value_text": "100K–125K",
     "compare": "Forecast (92K)-এর চেয়ে বেশি",
-    "value_prob": 14.9,
+    "value_prob": 14.0,
     "side": "above",
-    "ev_text": "সব মার্কেট মিলিয়ে গড় প্রত্যাশা 95.9K",
+    "ev_text": "সব মার্কেট মিলিয়ে গড় প্রত্যাশা 95.2K",
     "inputs": [
      {
       "name": "Polymarket",
-      "text": "সবচেয়ে সম্ভাব্য 88K (২৩.৩%), গড় প্রত্যাশা 93.6K",
+      "text": "সবচেয়ে সম্ভাব্য 88K (২৩.৪%), গড় প্রত্যাশা 92.7K",
       "value": 87500.0,
-      "ev": 93551.59,
+      "ev": 92743.9,
       "side": "inline",
       "agree": false
      },
      {
       "name": "Kalshi",
-      "text": "সবচেয়ে সম্ভাব্য 112K (১৩.৫%), গড় প্রত্যাশা 98.2K",
+      "text": "সবচেয়ে সম্ভাব্য 112K (১২.০%), গড় প্রত্যাশা 97.7K",
       "value": 112500.0,
-      "ev": 98182.5,
+      "ev": 97675.0,
       "side": "above",
       "agree": true
      },
@@ -1751,7 +1751,7 @@
      }
     ],
     "confidence": "নিম্ন",
-    "method": "Polymarket + Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘Forecast-এর চেয়ে বেশি’ দিকের (৪৫.৪%) মধ্যে সবচেয়ে সম্ভাব্য মান",
+    "method": "Polymarket + Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘Forecast-এর চেয়ে বেশি’ দিকের (৪৪.৭%) মধ্যে সবচেয়ে সম্ভাব্য মান",
     "baseline": "forecast",
     "vs_previous": "আগের মানের (165K) চেয়ে কম",
     "headline": "Non-Farm Employment Change সম্ভাব্য 100K–125K — Forecast (92K)-এর চেয়ে বেশি",
@@ -1766,7 +1766,7 @@
      "title": "সবচেয়ে সম্ভাব্য রেজাল্ট এলে — USD-এর জন্য Bullish ডেটা",
      "condition": "Actual Forecast (92K)-এর চেয়ে স্পষ্টভাবে বেশি এলে",
      "usd_bias": "up",
-     "prob": 45.4,
+     "prob": 44.7,
      "prob_note": null,
      "approx": false,
      "is_overall_top": true,
@@ -1812,7 +1812,7 @@
      "title": "উল্টো দিকে গেলে — USD-এর জন্য Bearish ডেটা",
      "condition": "Actual Forecast (92K)-এর চেয়ে স্পষ্টভাবে কম এলে",
      "usd_bias": "down",
-     "prob": 39.2,
+     "prob": 40.1,
      "prob_note": null,
      "approx": false,
      "is_overall_top": false,
@@ -1858,7 +1858,7 @@
      "title": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
      "condition": "Actual Forecast (92K)-এর সমান বা খুব কাছাকাছি এলে",
      "usd_bias": "flat",
-     "prob": 15.4,
+     "prob": 15.2,
      "prob_note": null,
      "approx": false,
      "is_overall_top": false,
@@ -1989,7 +1989,7 @@
      "ok": true,
      "url": "https://polymarket.com/event/november-unemployment-rate-2026",
      "title": "November Unemployment Rate",
-     "updated_at": "2026-11-28T21:42:30Z",
+     "updated_at": "2026-11-29T03:01:22Z",
      "closes_utc": "2026-12-04T13:30:00Z",
      "headline": "সবচেয়ে সম্ভাব্য: 4.1% — ৩৮.০%",
      "outcomes": [
@@ -2004,7 +2004,7 @@
       },
       {
        "label": "3.9%",
-       "prob": 3.3,
+       "prob": 4.5,
        "interval": [
         3.9,
         3.9
@@ -2013,7 +2013,7 @@
       },
       {
        "label": "4.0%",
-       "prob": 16.0,
+       "prob": 17.5,
        "interval": [
         4.0,
         4.0
@@ -2027,7 +2027,7 @@
         4.1,
         4.1
        ],
-       "volume": 10247
+       "volume": 10254
       },
       {
        "label": "4.2%",
@@ -2036,7 +2036,7 @@
         4.2,
         4.2
        ],
-       "volume": 4393
+       "volume": 4399
       },
       {
        "label": "4.3%",
@@ -2049,7 +2049,7 @@
       },
       {
        "label": "4.4%",
-       "prob": 1.4,
+       "prob": 1.1,
        "interval": [
         4.4,
         4.4
@@ -2077,9 +2077,9 @@
      ],
      "kind_detail": null,
      "vs_forecast": {
-      "above": 43.1,
-      "inline": 37.2,
-      "below": 19.7
+      "above": 41.8,
+      "inline": 36.4,
+      "below": 21.8
      },
      "fed_view": null,
      "low_liquidity": false,
@@ -2091,9 +2091,9 @@
      "ok": true,
      "url": "https://kalshi.com/markets/kxu3",
      "title": "Unemployment in November",
-     "updated_at": "2026-11-28T21:42:30Z",
+     "updated_at": "2026-11-29T03:01:22Z",
      "closes_utc": "2026-12-04T13:29:00Z",
-     "headline": "সবচেয়ে সম্ভাব্য: >4% ও ≤4.1% — ৩৫.০%",
+     "headline": "সবচেয়ে সম্ভাব্য: >4% ও ≤4.1% — ৩১.৫%",
      "outcomes": [
       {
        "label": "≤ 3.7%",
@@ -2106,7 +2106,7 @@
       },
       {
        "label": ">3.7% ও ≤3.8%",
-       "prob": 1.5,
+       "prob": 1.0,
        "interval": [
         3.7,
         3.8
@@ -2115,7 +2115,7 @@
       },
       {
        "label": ">3.8% ও ≤3.9%",
-       "prob": 4.0,
+       "prob": 6.0,
        "interval": [
         3.8,
         3.9
@@ -2124,7 +2124,7 @@
       },
       {
        "label": ">3.9% ও ≤4%",
-       "prob": 17.5,
+       "prob": 19.5,
        "interval": [
         3.9,
         4.0
@@ -2133,7 +2133,7 @@
       },
       {
        "label": ">4% ও ≤4.1%",
-       "prob": 35.0,
+       "prob": 31.5,
        "interval": [
         4.0,
         4.1
@@ -2225,8 +2225,8 @@
      "kind_detail": "thresholds",
      "vs_forecast": {
       "above": 41.5,
-      "inline": 35.0,
-      "below": 23.5
+      "inline": 31.5,
+      "below": 27.0
      },
      "fed_view": null,
      "low_liquidity": false,
@@ -2244,19 +2244,19 @@
    "verdict": {
     "kind": "data",
     "probs": {
-     "above": 42.3,
-     "inline": 36.1,
-     "below": 21.6
+     "above": 41.6,
+     "inline": 34.0,
+     "below": 24.4
     },
     "top": {
      "key": "above",
      "label": "Forecast-এর চেয়ে বেশি",
-     "pct": 42.3
+     "pct": 41.6
     },
     "second": {
      "key": "inline",
      "label": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
-     "pct": 36.1
+     "pct": 34.0
     },
     "basis": [
      "Polymarket + Kalshi — Forecast 4.1%-এর তুলনায়"
@@ -2273,10 +2273,10 @@
     "third": {
      "key": "below",
      "label": "Forecast-এর চেয়ে কম",
-     "pct": 21.6
+     "pct": 24.4
     },
     "total": 100.0,
-    "summary": "সবচেয়ে সম্ভাব্য: Forecast-এর চেয়ে বেশি — ৪২.৩%; দ্বিতীয়: নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি ৩৬.১%"
+    "summary": "সবচেয়ে সম্ভাব্য: Forecast-এর চেয়ে বেশি — ৪১.৬%; দ্বিতীয়: নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি ৩৪.০%"
    },
    "prediction": {
     "kind": "data",
@@ -2284,23 +2284,23 @@
     "value": 4.2,
     "value_text": "4.2%",
     "compare": "Forecast (4.1%)-এর চেয়ে বেশি",
-    "value_prob": 29.4,
+    "value_prob": 29.1,
     "side": "above",
     "ev_text": "সব মার্কেট মিলিয়ে গড় প্রত্যাশা 4.13%",
     "inputs": [
      {
       "name": "Polymarket",
-      "text": "সবচেয়ে সম্ভাব্য 4.1% (৩৭.২%), গড় প্রত্যাশা 4.14%",
+      "text": "সবচেয়ে সম্ভাব্য 4.1% (৩৬.৪%), গড় প্রত্যাশা 4.13%",
       "value": 4.1,
-      "ev": 4.136,
+      "ev": 4.131,
       "side": "inline",
       "agree": false
      },
      {
       "name": "Kalshi",
-      "text": "সবচেয়ে সম্ভাব্য 4.1% (৩৫.০%), গড় প্রত্যাশা 4.13%",
+      "text": "সবচেয়ে সম্ভাব্য 4.1% (৩১.৫%), গড় প্রত্যাশা 4.12%",
       "value": 4.1,
-      "ev": 4.127,
+      "ev": 4.122,
       "side": "inline",
       "agree": false
      },
@@ -2319,7 +2319,7 @@
      }
     ],
     "confidence": "নিম্ন",
-    "method": "Polymarket + Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘Forecast-এর চেয়ে বেশি’ দিকের (৪২.৩%) মধ্যে সবচেয়ে সম্ভাব্য মান",
+    "method": "Polymarket + Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘Forecast-এর চেয়ে বেশি’ দিকের (৪১.৬%) মধ্যে সবচেয়ে সম্ভাব্য মান",
     "baseline": "forecast",
     "vs_previous": "আগের মানের (4.1%) চেয়ে বেশি",
     "headline": "Unemployment Rate সম্ভাব্য 4.2% — Forecast (4.1%)-এর চেয়ে বেশি",
@@ -2334,7 +2334,7 @@
      "title": "সবচেয়ে সম্ভাব্য রেজাল্ট এলে — USD-এর জন্য Bearish ডেটা",
      "condition": "Actual Forecast (4.1%)-এর চেয়ে স্পষ্টভাবে বেশি এলে",
      "usd_bias": "down",
-     "prob": 42.3,
+     "prob": 41.6,
      "prob_note": null,
      "approx": false,
      "is_overall_top": true,
@@ -2380,7 +2380,7 @@
      "title": "উল্টো দিকে গেলে — USD-এর জন্য Bullish ডেটা",
      "condition": "Actual Forecast (4.1%)-এর চেয়ে স্পষ্টভাবে কম এলে",
      "usd_bias": "up",
-     "prob": 21.6,
+     "prob": 24.4,
      "prob_note": null,
      "approx": false,
      "is_overall_top": false,
@@ -2426,7 +2426,7 @@
      "title": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
      "condition": "Actual Forecast (4.1%)-এর সমান বা খুব কাছাকাছি এলে",
      "usd_bias": "flat",
-     "prob": 36.1,
+     "prob": 34.0,
      "prob_note": null,
      "approx": false,
      "is_overall_top": false,
