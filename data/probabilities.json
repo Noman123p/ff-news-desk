@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T15:18:12Z",
+ "generated_at": "2026-12-01T06:47:35Z",
  "sources": {
   "polymarket": "ok",
   "kalshi": "ok",
@@ -34,7 +34,7 @@
      },
      {
       "label": "≥52 ও <53",
-      "prob": 1.5,
+      "prob": 1.0,
       "interval": [
        52.0,
        53.0
@@ -43,7 +43,7 @@
      },
      {
       "label": "≥53 ও <54",
-      "prob": 12.5,
+      "prob": 8.5,
       "interval": [
        53.0,
        54.0
@@ -52,7 +52,7 @@
      },
      {
       "label": "≥54 ও <55",
-      "prob": 27.0,
+      "prob": 29.5,
       "interval": [
        54.0,
        55.0
@@ -61,7 +61,7 @@
      },
      {
       "label": "≥55 ও <56",
-      "prob": 36.0,
+      "prob": 42.5,
       "interval": [
        55.0,
        56.0
@@ -70,7 +70,7 @@
      },
      {
       "label": "≥56 ও <57",
-      "prob": 16.5,
+      "prob": 12.5,
       "interval": [
        56.0,
        57.0
@@ -79,7 +79,7 @@
      },
      {
       "label": "≥57 ও <58",
-      "prob": 3.5,
+      "prob": 4.0,
       "interval": [
        57.0,
        58.0
@@ -88,7 +88,7 @@
      },
      {
       "label": "≥58 ও <59",
-      "prob": 1.0,
+      "prob": 0.0,
       "interval": [
        58.0,
        59.0
@@ -113,32 +113,32 @@
      },
      {
       "strike": 53.0,
-      "prob_above": 97.0,
+      "prob_above": 97.5,
       "inclusive": true
      },
      {
       "strike": 54.0,
-      "prob_above": 84.5,
+      "prob_above": 89.0,
       "inclusive": true
      },
      {
       "strike": 55.0,
-      "prob_above": 57.5,
+      "prob_above": 59.5,
       "inclusive": true
      },
      {
       "strike": 56.0,
-      "prob_above": 21.5,
+      "prob_above": 17.0,
       "inclusive": true
      },
      {
       "strike": 57.0,
-      "prob_above": 5.0,
+      "prob_above": 4.5,
       "inclusive": true
      },
      {
       "strike": 58.0,
-      "prob_above": 1.5,
+      "prob_above": 0.5,
       "inclusive": true
      },
      {
@@ -154,19 +154,19 @@
    "fedwatch": null,
    "vs_forecast": {
     "ref": "forecast",
-    "ref_value": "55.2",
+    "ref_value": "55.0",
     "polymarket": null,
     "kalshi": {
-     "above": 21.5,
-     "inline": 36.0,
-     "below": 42.5
+     "above": 17.0,
+     "inline": 42.5,
+     "below": 40.5
     }
    },
    "most_likely": {
     "polymarket": null,
     "kalshi": {
      "label": "≥55 ও <56",
-     "prob": 36.0,
+     "prob": 42.5,
      "interval": [
       55.0,
       56.0
@@ -190,7 +190,7 @@
    "fedwatch": null,
    "vs_forecast": {
     "ref": "forecast",
-    "ref_value": "7.49M",
+    "ref_value": "7.44M",
     "polymarket": null,
     "kalshi": null
    },
@@ -260,34 +260,34 @@
     "title": "How many jobs added in November?",
     "url": "https://polymarket.com/event/how-many-jobs-added-in-november-2026",
     "closes_utc": "2026-12-04T13:30:00Z",
-    "volume_usd": 14469,
+    "volume_usd": 16381,
     "outcomes": [
      {
       "label": "<25k",
-      "prob": 12.5,
+      "prob": 15.0,
       "interval": [
        null,
        25000.0
       ],
-      "volume": 1280
+      "volume": 1393
      },
      {
       "label": "25k to 50k",
-      "prob": 7.3,
+      "prob": 5.7,
       "interval": [
        25000.0,
        50000.0
       ],
-      "volume": 987
+      "volume": 1101
      },
      {
       "label": "50k to 75k",
-      "prob": 16.5,
+      "prob": 12.5,
       "interval": [
        50000.0,
        75000.0
       ],
-      "volume": 993
+      "volume": 1052
      },
      {
       "label": "75k to 100k",
@@ -296,34 +296,34 @@
        75000.0,
        100000.0
       ],
-      "volume": 5306
+      "volume": 5673
      },
      {
       "label": "100k to 125k",
-      "prob": 14.0,
+      "prob": 15.5,
       "interval": [
        100000.0,
        125000.0
       ],
-      "volume": 2458
+      "volume": 2637
      },
      {
       "label": "125k to 150k",
-      "prob": 12.5,
+      "prob": 15.5,
       "interval": [
        125000.0,
        150000.0
       ],
-      "volume": 1443
+      "volume": 1975
      },
      {
       "label": "150k+",
-      "prob": 20.0,
+      "prob": 22.0,
       "interval": [
        150000.0,
        null
       ],
-      "volume": 2003
+      "volume": 2550
      }
     ],
     "note": "Yes-দাম = বাজারের আনুমানিক সম্ভাবনা"
@@ -375,7 +375,7 @@
      },
      {
       "label": ">-25K ও ≤0K",
-      "prob": 2.0,
+      "prob": 3.0,
       "interval": [
        -25000.0,
        0.0
@@ -384,7 +384,7 @@
      },
      {
       "label": ">0K ও ≤10K",
-      "prob": 2.5,
+      "prob": 1.0,
       "interval": [
        0.0,
        10000.0
@@ -402,7 +402,7 @@
      },
      {
       "label": ">20K ও ≤30K",
-      "prob": 4.0,
+      "prob": 5.0,
       "interval": [
        20000.0,
        30000.0
@@ -411,7 +411,7 @@
      },
      {
       "label": ">30K ও ≤40K",
-      "prob": 2.5,
+      "prob": 1.5,
       "interval": [
        30000.0,
        40000.0
@@ -420,7 +420,7 @@
      },
      {
       "label": ">40K ও ≤50K",
-      "prob": 4.5,
+      "prob": 5.0,
       "interval": [
        40000.0,
        50000.0
@@ -438,7 +438,7 @@
      },
      {
       "label": ">60K ও ≤70K",
-      "prob": 6.5,
+      "prob": 10.0,
       "interval": [
        60000.0,
        70000.0
@@ -447,7 +447,7 @@
      },
      {
       "label": ">70K ও ≤80K",
-      "prob": 4.0,
+      "prob": 1.5,
       "interval": [
        70000.0,
        80000.0
@@ -456,7 +456,7 @@
      },
      {
       "label": ">80K ও ≤90K",
-      "prob": 13.0,
+      "prob": 5.5,
       "interval": [
        80000.0,
        90000.0
@@ -465,7 +465,7 @@
      },
      {
       "label": ">90K ও ≤100K",
-      "prob": 7.0,
+      "prob": 10.5,
       "interval": [
        90000.0,
        100000.0
@@ -474,7 +474,7 @@
      },
      {
       "label": ">100K ও ≤125K",
-      "prob": 12.0,
+      "prob": 11.0,
       "interval": [
        100000.0,
        125000.0
@@ -483,7 +483,7 @@
      },
      {
       "label": ">125K ও ≤150K",
-      "prob": 9.0,
+      "prob": 12.0,
       "interval": [
        125000.0,
        150000.0
@@ -501,7 +501,7 @@
      },
      {
       "label": ">175K ও ≤200K",
-      "prob": 7.0,
+      "prob": 8.0,
       "interval": [
        175000.0,
        200000.0
@@ -541,27 +541,27 @@
      },
      {
       "strike": 0.0,
-      "prob_above": 94.5,
+      "prob_above": 93.5,
       "inclusive": false
      },
      {
       "strike": 10000.0,
-      "prob_above": 92.0,
+      "prob_above": 92.5,
       "inclusive": false
      },
      {
       "strike": 20000.0,
-      "prob_above": 87.5,
+      "prob_above": 88.0,
       "inclusive": false
      },
      {
       "strike": 30000.0,
-      "prob_above": 83.5,
+      "prob_above": 83.0,
       "inclusive": false
      },
      {
       "strike": 40000.0,
-      "prob_above": 81.0,
+      "prob_above": 81.5,
       "inclusive": false
      },
      {
@@ -576,37 +576,37 @@
      },
      {
       "strike": 70000.0,
-      "prob_above": 68.5,
+      "prob_above": 65.0,
       "inclusive": false
      },
      {
       "strike": 80000.0,
-      "prob_above": 64.5,
+      "prob_above": 63.5,
       "inclusive": false
      },
      {
       "strike": 90000.0,
-      "prob_above": 51.5,
+      "prob_above": 58.0,
       "inclusive": false
      },
      {
       "strike": 100000.0,
-      "prob_above": 44.5,
+      "prob_above": 47.5,
       "inclusive": false
      },
      {
       "strike": 125000.0,
-      "prob_above": 32.5,
+      "prob_above": 36.5,
       "inclusive": false
      },
      {
       "strike": 150000.0,
-      "prob_above": 23.5,
+      "prob_above": 24.5,
       "inclusive": false
      },
      {
       "strike": 175000.0,
-      "prob_above": 14.5,
+      "prob_above": 15.5,
       "inclusive": false
      },
      {
@@ -622,34 +622,34 @@
    "fedwatch": null,
    "vs_forecast": {
     "ref": "forecast",
-    "ref_value": "92K",
+    "ref_value": "94K",
     "polymarket": {
-     "above": 45.0,
-     "inline": 19.8,
-     "below": 35.1
+     "above": 49.7,
+     "inline": 19.2,
+     "below": 31.1
     },
     "kalshi": {
-     "above": 44.5,
-     "inline": 7.0,
-     "below": 48.5
+     "above": 47.5,
+     "inline": 10.5,
+     "below": 42.0
     }
    },
    "most_likely": {
     "polymarket": {
-     "label": "75k to 100k",
-     "prob": 20.5,
+     "label": "150k+",
+     "prob": 22.0,
      "interval": [
-      75000.0,
-      100000.0
+      150000.0,
+      null
      ],
-     "volume": 5306
+     "volume": 2550
     },
     "kalshi": {
-     "label": ">80K ও ≤90K",
-     "prob": 13.0,
+     "label": ">125K ও ≤150K",
+     "prob": 12.0,
      "interval": [
-      80000.0,
-      90000.0
+      125000.0,
+      150000.0
      ],
      "open": "lo"
     }
@@ -668,43 +668,43 @@
     "title": "November Unemployment Rate",
     "url": "https://polymarket.com/event/november-unemployment-rate-2026",
     "closes_utc": "2026-12-04T13:30:00Z",
-    "volume_usd": 29111,
+    "volume_usd": 34867,
     "outcomes": [
      {
       "label": "≤3.8%",
-      "prob": 1.9,
+      "prob": 1.0,
       "interval": [
        null,
        3.8
       ],
-      "volume": 1804
+      "volume": 2204
      },
      {
       "label": "3.9%",
-      "prob": 4.8,
+      "prob": 4.7,
       "interval": [
        3.9,
        3.9
       ],
-      "volume": 2615
+      "volume": 3073
      },
      {
       "label": "4.0%",
-      "prob": 18.0,
+      "prob": 20.5,
       "interval": [
        4.0,
        4.0
       ],
-      "volume": 4427
+      "volume": 5751
      },
      {
       "label": "4.1%",
-      "prob": 36.0,
+      "prob": 34.0,
       "interval": [
        4.1,
        4.1
       ],
-      "volume": 10895
+      "volume": 12404
      },
      {
       "label": "4.2%",
@@ -713,25 +713,25 @@
        4.2,
        4.2
       ],
-      "volume": 4961
+      "volume": 5645
      },
      {
       "label": "4.3%",
-      "prob": 10.5,
+      "prob": 9.5,
       "interval": [
        4.3,
        4.3
       ],
-      "volume": 2291
+      "volume": 2774
      },
      {
       "label": "4.4%",
-      "prob": 0.7,
+      "prob": 0.9,
       "interval": [
        4.4,
        4.4
       ],
-      "volume": 726
+      "volume": 1144
      },
      {
       "label": "4.5%",
@@ -740,7 +740,7 @@
        4.5,
        4.5
       ],
-      "volume": 648
+      "volume": 888
      },
      {
       "label": "≥4.6%",
@@ -749,7 +749,7 @@
        4.6,
        null
       ],
-      "volume": 744
+      "volume": 984
      }
     ],
     "note": "Yes-দাম = বাজারের আনুমানিক সম্ভাবনা"
@@ -792,7 +792,7 @@
      },
      {
       "label": ">3.9% ও ≤4%",
-      "prob": 20.0,
+      "prob": 24.0,
       "interval": [
        3.9,
        4.0
@@ -801,7 +801,7 @@
      },
      {
       "label": ">4% ও ≤4.1%",
-      "prob": 33.0,
+      "prob": 31.0,
       "interval": [
        4.0,
        4.1
@@ -819,7 +819,7 @@
      },
      {
       "label": ">4.2% ও ≤4.3%",
-      "prob": 10.0,
+      "prob": 8.0,
       "interval": [
        4.2,
        4.3
@@ -917,17 +917,17 @@
      },
      {
       "strike": 4.0,
-      "prob_above": 72.5,
+      "prob_above": 68.5,
       "inclusive": false
      },
      {
       "strike": 4.1,
-      "prob_above": 39.5,
+      "prob_above": 37.5,
       "inclusive": false
      },
      {
       "strike": 4.2,
-      "prob_above": 11.5,
+      "prob_above": 9.5,
       "inclusive": false
      },
      {
@@ -980,29 +980,29 @@
     "ref": "forecast",
     "ref_value": "4.1%",
     "polymarket": {
-     "above": 40.8,
-     "inline": 35.1,
-     "below": 24.1
+     "above": 40.6,
+     "inline": 33.6,
+     "below": 25.9
     },
     "kalshi": {
-     "above": 39.5,
-     "inline": 33.0,
-     "below": 27.5
+     "above": 37.5,
+     "inline": 31.0,
+     "below": 31.5
     }
    },
    "most_likely": {
     "polymarket": {
      "label": "4.1%",
-     "prob": 36.0,
+     "prob": 34.0,
      "interval": [
       4.1,
       4.1
      ],
-     "volume": 10895
+     "volume": 12404
     },
     "kalshi": {
      "label": ">4% ও ≤4.1%",
-     "prob": 33.0,
+     "prob": 31.0,
      "interval": [
       4.0,
       4.1
@@ -1026,7 +1026,7 @@
    "fedwatch": null,
    "vs_forecast": {
     "ref": "forecast",
-    "ref_value": "53.1",
+    "ref_value": "53.4",
     "polymarket": null,
     "kalshi": null
    },
@@ -1072,37 +1072,37 @@
     "title": "Fed Decision in December?",
     "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
     "closes_utc": "2026-12-10T04:59:00Z",
-    "volume_usd": 74142748,
+    "volume_usd": 77952803,
     "outcomes": [
      {
       "label": "25 bps increase",
-      "prob": 96.5,
+      "prob": 95.2,
       "interval": null,
-      "volume": 15624456
+      "volume": 16485387
      },
      {
       "label": "No change",
-      "prob": 2.1,
+      "prob": 2.4,
       "interval": null,
-      "volume": 19043108
+      "volume": 19884314
      },
      {
       "label": "50+ bps increase",
-      "prob": 1.2,
+      "prob": 2.2,
       "interval": null,
-      "volume": 13501778
+      "volume": 14538987
      },
      {
       "label": "50+ bps decrease",
       "prob": 0.1,
       "interval": null,
-      "volume": 10820641
+      "volume": 11348023
      },
      {
       "label": "25 bps decrease",
       "prob": 0.1,
       "interval": null,
-      "volume": 15152766
+      "volume": 15696092
      }
     ],
     "note": "Yes-দাম = বাজারের আনুমানিক সম্ভাবনা (পরবর্তী FOMC মিটিং)"
@@ -1123,7 +1123,12 @@
      },
      {
       "label": "Fed maintains rate",
-      "prob": 40.5,
+      "prob": 42.0,
+      "interval": null
+     },
+     {
+      "label": "Cut 25bps",
+      "prob": 2.5,
       "interval": null
      },
      {
@@ -1133,11 +1138,6 @@
      },
      {
       "label": "Cut >25bps",
-      "prob": 1.5,
-      "interval": null
-     },
-     {
-      "label": "Cut 25bps",
       "prob": 1.5,
       "interval": null
      }
@@ -1161,11 +1161,11 @@
      },
      {
       "label": "Fed maintains rate",
-      "prob": 40.5,
+      "prob": 42.0,
       "interval": null
      },
      {
-      "label": "Hike >25bps",
+      "label": "Cut 25bps",
       "prob": 2.5,
       "interval": null
      }
@@ -1180,9 +1180,9 @@
    "most_likely": {
     "polymarket": {
      "label": "25 bps increase",
-     "prob": 96.5,
+     "prob": 95.2,
      "interval": null,
-     "volume": 15624456
+     "volume": 16485387
     },
     "kalshi": {
      "label": "Hike 25bps",
@@ -1192,14 +1192,14 @@
    },
    "fed_view": {
     "polymarket": {
-     "hike": 97.7,
-     "hold": 2.1,
+     "hike": 97.4,
+     "hold": 2.4,
      "cut": 0.2
     },
     "kalshi": {
-     "hike": 56.7,
-     "hold": 40.3,
-     "cut": 3.0
+     "hike": 55.3,
+     "hold": 40.8,
+     "cut": 3.9
     }
    }
   },
@@ -1215,37 +1215,37 @@
     "title": "Fed Decision in December?",
     "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
     "closes_utc": "2026-12-10T04:59:00Z",
-    "volume_usd": 74142748,
+    "volume_usd": 77952803,
     "outcomes": [
      {
       "label": "25 bps increase",
-      "prob": 96.5,
+      "prob": 95.2,
       "interval": null,
-      "volume": 15624456
+      "volume": 16485387
      },
      {
       "label": "No change",
-      "prob": 2.1,
+      "prob": 2.4,
       "interval": null,
-      "volume": 19043108
+      "volume": 19884314
      },
      {
       "label": "50+ bps increase",
-      "prob": 1.2,
+      "prob": 2.2,
       "interval": null,
-      "volume": 13501778
+      "volume": 14538987
      },
      {
       "label": "50+ bps decrease",
       "prob": 0.1,
       "interval": null,
-      "volume": 10820641
+      "volume": 11348023
      },
      {
       "label": "25 bps decrease",
       "prob": 0.1,
       "interval": null,
-      "volume": 15152766
+      "volume": 15696092
      }
     ],
     "note": "Yes-দাম = বাজারের আনুমানিক সম্ভাবনা"
@@ -1271,7 +1271,7 @@
      },
      {
       "label": "Hike >25bps",
-      "prob": 2.5,
+      "prob": 3.5,
       "interval": null
      },
      {
@@ -1309,7 +1309,7 @@
      },
      {
       "label": "Hike >25bps",
-      "prob": 2.5,
+      "prob": 3.5,
       "interval": null
      }
     ]
@@ -1323,9 +1323,9 @@
    "most_likely": {
     "polymarket": {
      "label": "25 bps increase",
-     "prob": 96.5,
+     "prob": 95.2,
      "interval": null,
-     "volume": 15624456
+     "volume": 16485387
     },
     "kalshi": {
      "label": "Hike 25bps",
@@ -1335,8 +1335,8 @@
    },
    "fed_view": {
     "polymarket": {
-     "hike": 97.7,
-     "hold": 2.1,
+     "hike": 97.4,
+     "hold": 2.4,
      "cut": 0.2
     },
     "kalshi": {
@@ -1358,37 +1358,37 @@
     "title": "Fed Decision in December?",
     "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
     "closes_utc": "2026-12-10T04:59:00Z",
-    "volume_usd": 74142748,
+    "volume_usd": 77952803,
     "outcomes": [
      {
       "label": "25 bps increase",
-      "prob": 96.5,
+      "prob": 95.2,
       "interval": null,
-      "volume": 15624456
+      "volume": 16485387
      },
      {
       "label": "No change",
-      "prob": 2.1,
+      "prob": 2.4,
       "interval": null,
-      "volume": 19043108
+      "volume": 19884314
      },
      {
       "label": "50+ bps increase",
-      "prob": 1.2,
+      "prob": 2.2,
       "interval": null,
-      "volume": 13501778
+      "volume": 14538987
      },
      {
       "label": "50+ bps decrease",
       "prob": 0.1,
       "interval": null,
-      "volume": 10820641
+      "volume": 11348023
      },
      {
       "label": "25 bps decrease",
       "prob": 0.1,
       "interval": null,
-      "volume": 15152766
+      "volume": 15696092
      }
     ],
     "note": "Yes-দাম = বাজারের আনুমানিক সম্ভাবনা"
@@ -1414,7 +1414,7 @@
      },
      {
       "label": "Hike >25bps",
-      "prob": 2.5,
+      "prob": 3.5,
       "interval": null
      },
      {
@@ -1452,7 +1452,7 @@
      },
      {
       "label": "Hike >25bps",
-      "prob": 2.5,
+      "prob": 3.5,
       "interval": null
      }
     ]
@@ -1466,9 +1466,9 @@
    "most_likely": {
     "polymarket": {
      "label": "25 bps increase",
-     "prob": 96.5,
+     "prob": 95.2,
      "interval": null,
-     "volume": 15624456
+     "volume": 16485387
     },
     "kalshi": {
      "label": "Hike 25bps",
@@ -1478,8 +1478,8 @@
    },
    "fed_view": {
     "polymarket": {
-     "hike": 97.7,
-     "hold": 2.1,
+     "hike": 97.4,
+     "hold": 2.4,
      "cut": 0.2
     },
     "kalshi": {
@@ -1501,37 +1501,37 @@
     "title": "Fed Decision in December?",
     "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
     "closes_utc": "2026-12-10T04:59:00Z",
-    "volume_usd": 74142748,
+    "volume_usd": 77952803,
     "outcomes": [
      {
       "label": "25 bps increase",
-      "prob": 96.5,
+      "prob": 95.2,
       "interval": null,
-      "volume": 15624456
+      "volume": 16485387
      },
      {
       "label": "No change",
-      "prob": 2.1,
+      "prob": 2.4,
       "interval": null,
-      "volume": 19043108
+      "volume": 19884314
      },
      {
       "label": "50+ bps increase",
-      "prob": 1.2,
+      "prob": 2.2,
       "interval": null,
-      "volume": 13501778
+      "volume": 14538987
      },
      {
       "label": "50+ bps decrease",
       "prob": 0.1,
       "interval": null,
-      "volume": 10820641
+      "volume": 11348023
      },
      {
       "label": "25 bps decrease",
       "prob": 0.1,
       "interval": null,
-      "volume": 15152766
+      "volume": 15696092
      }
     ],
     "note": "Yes-দাম = বাজারের আনুমানিক সম্ভাবনা"
@@ -1557,7 +1557,7 @@
      },
      {
       "label": "Hike >25bps",
-      "prob": 2.5,
+      "prob": 3.5,
       "interval": null
      },
      {
@@ -1595,7 +1595,7 @@
      },
      {
       "label": "Hike >25bps",
-      "prob": 2.5,
+      "prob": 3.5,
       "interval": null
      }
     ]
@@ -1609,9 +1609,9 @@
    "most_likely": {
     "polymarket": {
      "label": "25 bps increase",
-     "prob": 96.5,
+     "prob": 95.2,
      "interval": null,
-     "volume": 15624456
+     "volume": 16485387
     },
     "kalshi": {
      "label": "Hike 25bps",
@@ -1621,8 +1621,8 @@
    },
    "fed_view": {
     "polymarket": {
-     "hike": 97.7,
-     "hold": 2.1,
+     "hike": 97.4,
+     "hold": 2.4,
      "cut": 0.2
     },
     "kalshi": {
@@ -1644,79 +1644,79 @@
     "title": "November Inflation US - Monthly",
     "url": "https://polymarket.com/event/november-inflation-us-monthly",
     "closes_utc": "2026-12-11T04:59:00Z",
-    "volume_usd": 18538,
+    "volume_usd": 20840,
     "outcomes": [
      {
       "label": "≤-0.3%",
-      "prob": 7.5,
+      "prob": 6.4,
       "interval": [
        null,
        -0.3
       ],
-      "volume": 504
+      "volume": 859
      },
      {
       "label": "-0.2%",
-      "prob": 20.0,
+      "prob": 20.5,
       "interval": [
        -0.2,
        -0.2
       ],
-      "volume": 1719
+      "volume": 2173
      },
      {
       "label": "-0.1%",
-      "prob": 47.0,
+      "prob": 49.5,
       "interval": [
        -0.1,
        -0.1
       ],
-      "volume": 3272
+      "volume": 3914
      },
      {
       "label": "0.0%",
-      "prob": 22.5,
+      "prob": 22.0,
       "interval": [
        0.0,
        0.0
       ],
-      "volume": 5891
+      "volume": 6051
      },
      {
       "label": "0.1%",
-      "prob": 2.8,
+      "prob": 2.2,
       "interval": [
        0.1,
        0.1
       ],
-      "volume": 4036
+      "volume": 4151
      },
      {
       "label": "0.2%",
-      "prob": 1.8,
+      "prob": 1.2,
       "interval": [
        0.2,
        0.2
       ],
-      "volume": 1598
+      "volume": 1714
      },
      {
       "label": "0.3%",
-      "prob": 1.2,
+      "prob": 0.8,
       "interval": [
        0.3,
        0.3
       ],
-      "volume": 1007
+      "volume": 1122
      },
      {
       "label": "0.4%",
-      "prob": 1.2,
+      "prob": 0.7,
       "interval": [
        0.4,
        0.4
       ],
-      "volume": 140
+      "volume": 255
      },
      {
       "label": "0.5%",
@@ -1725,16 +1725,16 @@
        0.5,
        0.5
       ],
-      "volume": 196
+      "volume": 311
      },
      {
       "label": "≥0.6%",
-      "prob": 1.2,
+      "prob": 0.9,
       "interval": [
        0.6,
        null
       ],
-      "volume": 174
+      "volume": 289
      }
     ],
     "note": "Yes-দাম = বাজারের আনুমানিক সম্ভাবনা"
@@ -1750,7 +1750,7 @@
     "outcomes": [
      {
       "label": "≤ -0.3%",
-      "prob": 7.0,
+      "prob": 5.5,
       "interval": [
        null,
        -0.3
@@ -1759,7 +1759,7 @@
      },
      {
       "label": ">-0.3% ও ≤-0.2%",
-      "prob": 16.5,
+      "prob": 18.0,
       "interval": [
        -0.3,
        -0.2
@@ -1768,7 +1768,7 @@
      },
      {
       "label": ">-0.2% ও ≤-0.1%",
-      "prob": 48.0,
+      "prob": 49.0,
       "interval": [
        -0.2,
        -0.1
@@ -1777,7 +1777,7 @@
      },
      {
       "label": ">-0.1% ও ≤0%",
-      "prob": 23.0,
+      "prob": 22.0,
       "interval": [
        -0.1,
        0.0
@@ -1786,7 +1786,7 @@
      },
      {
       "label": ">0% ও ≤0.1%",
-      "prob": 3.0,
+      "prob": 4.0,
       "interval": [
        0.0,
        0.1
@@ -1822,7 +1822,7 @@
      },
      {
       "label": ">0.4% ও ≤0.5%",
-      "prob": 1.0,
+      "prob": 0.0,
       "interval": [
        0.4,
        0.5
@@ -1842,7 +1842,7 @@
     "thresholds": [
      {
       "strike": -0.3,
-      "prob_above": 93.0,
+      "prob_above": 94.5,
       "inclusive": false
      },
      {
@@ -1852,7 +1852,7 @@
      },
      {
       "strike": -0.1,
-      "prob_above": 28.5,
+      "prob_above": 27.5,
       "inclusive": false
      },
      {
@@ -1862,22 +1862,22 @@
      },
      {
       "strike": 0.1,
-      "prob_above": 2.5,
+      "prob_above": 1.5,
       "inclusive": false
      },
      {
       "strike": 0.2,
-      "prob_above": 1.5,
+      "prob_above": 0.5,
       "inclusive": false
      },
      {
       "strike": 0.3,
-      "prob_above": 1.5,
+      "prob_above": 0.5,
       "inclusive": false
      },
      {
       "strike": 0.4,
-      "prob_above": 1.5,
+      "prob_above": 0.5,
       "inclusive": false
      },
      {
@@ -1895,29 +1895,29 @@
     "ref": "previous",
     "ref_value": "0.4%",
     "polymarket": {
-     "above": 2.0,
-     "inline": 1.1,
-     "below": 96.9
+     "above": 1.7,
+     "inline": 0.7,
+     "below": 97.6
     },
     "kalshi": {
-     "above": 1.5,
+     "above": 0.5,
      "inline": 0.0,
-     "below": 98.5
+     "below": 99.5
     }
    },
    "most_likely": {
     "polymarket": {
      "label": "-0.1%",
-     "prob": 47.0,
+     "prob": 49.5,
      "interval": [
       -0.1,
       -0.1
      ],
-     "volume": 3272
+     "volume": 3914
     },
     "kalshi": {
      "label": ">-0.2% ও ≤-0.1%",
-     "prob": 48.0,
+     "prob": 49.0,
      "interval": [
       -0.2,
       -0.1
@@ -1939,34 +1939,34 @@
     "title": "November Inflation US - Annual",
     "url": "https://polymarket.com/event/november-inflation-us-annual",
     "closes_utc": "2026-12-10T13:30:00Z",
-    "volume_usd": 85828,
+    "volume_usd": 89158,
     "outcomes": [
      {
       "label": "≤3.3%",
-      "prob": 1.4,
+      "prob": 1.2,
       "interval": [
        null,
        3.3
       ],
-      "volume": 4055
+      "volume": 4749
      },
      {
       "label": "3.4%",
-      "prob": 1.7,
+      "prob": 2.5,
       "interval": [
        3.4,
        3.4
       ],
-      "volume": 6646
+      "volume": 7087
      },
      {
       "label": "3.5%",
-      "prob": 5.1,
+      "prob": 4.5,
       "interval": [
        3.5,
        3.5
       ],
-      "volume": 9443
+      "volume": 10400
      },
      {
       "label": "3.6%",
@@ -1975,7 +1975,7 @@
        3.6,
        3.6
       ],
-      "volume": 17194
+      "volume": 17377
      },
      {
       "label": "3.7%",
@@ -1984,25 +1984,25 @@
        3.7,
        3.7
       ],
-      "volume": 12262
+      "volume": 12288
      },
      {
       "label": "3.8%",
-      "prob": 21.5,
+      "prob": 17.0,
       "interval": [
        3.8,
        3.8
       ],
-      "volume": 11838
+      "volume": 11964
      },
      {
       "label": "3.9%",
-      "prob": 1.8,
+      "prob": 2.6,
       "interval": [
        3.9,
        3.9
       ],
-      "volume": 7724
+      "volume": 7957
      },
      {
       "label": "4.0%",
@@ -2011,7 +2011,7 @@
        4.0,
        4.0
       ],
-      "volume": 5776
+      "volume": 6446
      },
      {
       "label": "4.1%",
@@ -2081,7 +2081,7 @@
      },
      {
       "label": ">3.1% ও ≤3.2%",
-      "prob": 1.0,
+      "prob": 0.0,
       "interval": [
        3.1,
        3.2
@@ -2099,7 +2099,7 @@
      },
      {
       "label": ">3.3% ও ≤3.4%",
-      "prob": 1.0,
+      "prob": 2.0,
       "interval": [
        3.3,
        3.4
@@ -2108,7 +2108,7 @@
      },
      {
       "label": ">3.4% ও ≤3.5%",
-      "prob": 6.0,
+      "prob": 4.5,
       "interval": [
        3.4,
        3.5
@@ -2117,7 +2117,7 @@
      },
      {
       "label": ">3.5% ও ≤3.6%",
-      "prob": 21.5,
+      "prob": 27.5,
       "interval": [
        3.5,
        3.6
@@ -2126,7 +2126,7 @@
      },
      {
       "label": ">3.6% ও ≤3.7%",
-      "prob": 46.5,
+      "prob": 46.0,
       "interval": [
        3.6,
        3.7
@@ -2135,7 +2135,7 @@
      },
      {
       "label": ">3.7% ও ≤3.8%",
-      "prob": 20.5,
+      "prob": 16.0,
       "interval": [
        3.7,
        3.8
@@ -2144,7 +2144,7 @@
      },
      {
       "label": ">3.8% ও ≤3.9%",
-      "prob": 2.5,
+      "prob": 3.0,
       "interval": [
        3.8,
        3.9
@@ -2273,12 +2273,12 @@
      },
      {
       "strike": 3.2,
-      "prob_above": 98.5,
+      "prob_above": 99.5,
       "inclusive": false
      },
      {
       "strike": 3.3,
-      "prob_above": 98.5,
+      "prob_above": 99.5,
       "inclusive": false
      },
      {
@@ -2288,22 +2288,22 @@
      },
      {
       "strike": 3.5,
-      "prob_above": 91.5,
+      "prob_above": 93.0,
       "inclusive": false
      },
      {
       "strike": 3.6,
-      "prob_above": 70.0,
+      "prob_above": 65.5,
       "inclusive": false
      },
      {
       "strike": 3.7,
-      "prob_above": 23.5,
+      "prob_above": 19.5,
       "inclusive": false
      },
      {
       "strike": 3.8,
-      "prob_above": 3.0,
+      "prob_above": 3.5,
       "inclusive": false
      },
      {
@@ -2376,14 +2376,14 @@
     "ref": "previous",
     "ref_value": "3.7%",
     "polymarket": {
-     "above": 24.0,
-     "inline": 45.2,
-     "below": 30.8
+     "above": 21.2,
+     "inline": 46.9,
+     "below": 32.0
     },
     "kalshi": {
-     "above": 23.5,
-     "inline": 46.5,
-     "below": 30.0
+     "above": 19.5,
+     "inline": 46.0,
+     "below": 34.5
     }
    },
    "most_likely": {
@@ -2394,11 +2394,11 @@
       3.7,
       3.7
      ],
-     "volume": 12262
+     "volume": 12288
     },
     "kalshi": {
      "label": ">3.6% ও ≤3.7%",
-     "prob": 46.5,
+     "prob": 46.0,
      "interval": [
       3.6,
       3.7
@@ -2420,7 +2420,7 @@
     "title": "Core CPI MoM - November 2026",
     "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
     "closes_utc": "2026-12-10T13:30:00Z",
-    "volume_usd": 10805,
+    "volume_usd": 10870,
     "outcomes": [
      {
       "label": "≤0.1%",
@@ -2433,7 +2433,7 @@
      },
      {
       "label": "0.2%",
-      "prob": 40.0,
+      "prob": 39.5,
       "interval": [
        0.2,
        0.2
@@ -2442,7 +2442,7 @@
      },
      {
       "label": "0.3%",
-      "prob": 39.0,
+      "prob": 38.0,
       "interval": [
        0.3,
        0.3
@@ -2456,7 +2456,7 @@
        0.4,
        0.4
       ],
-      "volume": 1207
+      "volume": 1262
      },
      {
       "label": "0.5%",
@@ -2474,7 +2474,7 @@
        0.6,
        0.6
       ],
-      "volume": 340
+      "volume": 350
      },
      {
       "label": "0.7%+",
@@ -2499,7 +2499,7 @@
     "outcomes": [
      {
       "label": "≤ 0%",
-      "prob": 4.0,
+      "prob": 5.0,
       "interval": [
        null,
        0.0
@@ -2526,7 +2526,7 @@
      },
      {
       "label": ">0.2% ও ≤0.3%",
-      "prob": 39.0,
+      "prob": 38.0,
       "interval": [
        0.2,
        0.3
@@ -2544,7 +2544,7 @@
      },
      {
       "label": ">0.4% ও ≤0.5%",
-      "prob": 0.0,
+      "prob": 1.0,
       "interval": [
        0.4,
        0.5
@@ -2553,7 +2553,7 @@
      },
      {
       "label": ">0.5% ও ≤0.6%",
-      "prob": 1.0,
+      "prob": 0.0,
       "interval": [
        0.5,
        0.6
@@ -2609,17 +2609,17 @@
     "thresholds": [
      {
       "strike": 0.0,
-      "prob_above": 96.0,
+      "prob_above": 95.0,
       "inclusive": false
      },
      {
       "strike": 0.1,
-      "prob_above": 88.5,
+      "prob_above": 87.5,
       "inclusive": false
      },
      {
       "strike": 0.2,
-      "prob_above": 48.5,
+      "prob_above": 47.5,
       "inclusive": false
      },
      {
@@ -2634,7 +2634,7 @@
      },
      {
       "strike": 0.5,
-      "prob_above": 1.5,
+      "prob_above": 0.5,
       "inclusive": false
      },
      {
@@ -2672,20 +2672,20 @@
     "ref": "previous",
     "ref_value": "0.3%",
     "polymarket": {
-     "above": 10.0,
-     "inline": 38.6,
-     "below": 51.4
+     "above": 10.1,
+     "inline": 38.2,
+     "below": 51.7
     },
     "kalshi": {
      "above": 9.5,
-     "inline": 39.0,
-     "below": 51.5
+     "inline": 38.0,
+     "below": 52.5
     }
    },
    "most_likely": {
     "polymarket": {
      "label": "0.2%",
-     "prob": 40.0,
+     "prob": 39.5,
      "interval": [
       0.2,
       0.2
@@ -2716,11 +2716,11 @@
     "title": "Core CPI YoY - November 2026",
     "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
     "closes_utc": "2026-12-10T13:30:00Z",
-    "volume_usd": 25692,
+    "volume_usd": 25777,
     "outcomes": [
      {
       "label": "≤2.3%",
-      "prob": 0.3,
+      "prob": 0.4,
       "interval": [
        null,
        2.3
@@ -2738,7 +2738,7 @@
      },
      {
       "label": "2.5%",
-      "prob": 0.5,
+      "prob": 0.4,
       "interval": [
        2.5,
        2.5
@@ -2747,16 +2747,16 @@
      },
      {
       "label": "2.6%",
-      "prob": 2.6,
+      "prob": 2.7,
       "interval": [
        2.6,
        2.6
       ],
-      "volume": 3041
+      "volume": 3109
      },
      {
       "label": "2.7%",
-      "prob": 6.8,
+      "prob": 5.2,
       "interval": [
        2.7,
        2.7
@@ -2765,12 +2765,12 @@
      },
      {
       "label": "2.8%",
-      "prob": 17.5,
+      "prob": 18.0,
       "interval": [
        2.8,
        2.8
       ],
-      "volume": 2582
+      "volume": 2592
      },
      {
       "label": "2.9%",
@@ -2779,7 +2779,7 @@
        2.9,
        2.9
       ],
-      "volume": 7798
+      "volume": 7805
      },
      {
       "label": "3.0%",
@@ -2792,7 +2792,7 @@
      },
      {
       "label": "3.1%",
-      "prob": 4.1,
+      "prob": 4.9,
       "interval": [
        3.1,
        3.1
@@ -2867,7 +2867,7 @@
      },
      {
       "label": ">2.4% ও ≤2.5%",
-      "prob": 0.5,
+      "prob": 0.0,
       "interval": [
        2.4,
        2.5
@@ -2876,7 +2876,7 @@
      },
      {
       "label": ">2.5% ও ≤2.6%",
-      "prob": 0.0,
+      "prob": 0.5,
       "interval": [
        2.5,
        2.6
@@ -2885,7 +2885,7 @@
      },
      {
       "label": ">2.6% ও ≤2.7%",
-      "prob": 9.0,
+      "prob": 5.0,
       "interval": [
        2.6,
        2.7
@@ -2894,7 +2894,7 @@
      },
      {
       "label": ">2.7% ও ≤2.8%",
-      "prob": 16.0,
+      "prob": 20.0,
       "interval": [
        2.7,
        2.8
@@ -2903,7 +2903,7 @@
      },
      {
       "label": ">2.8% ও ≤2.9%",
-      "prob": 38.5,
+      "prob": 39.0,
       "interval": [
        2.8,
        2.9
@@ -2912,7 +2912,7 @@
      },
      {
       "label": ">2.9% ও ≤3%",
-      "prob": 30.5,
+      "prob": 30.0,
       "interval": [
        2.9,
        3.0
@@ -3002,7 +3002,7 @@
      },
      {
       "strike": 2.5,
-      "prob_above": 98.5,
+      "prob_above": 99.0,
       "inclusive": false
      },
      {
@@ -3012,7 +3012,7 @@
      },
      {
       "strike": 2.7,
-      "prob_above": 89.5,
+      "prob_above": 93.5,
       "inclusive": false
      },
      {
@@ -3022,7 +3022,7 @@
      },
      {
       "strike": 2.9,
-      "prob_above": 35.0,
+      "prob_above": 34.5,
       "inclusive": false
      },
      {
@@ -3065,14 +3065,14 @@
     "ref": "previous",
     "ref_value": "2.6%",
     "polymarket": {
-     "above": 96.4,
-     "inline": 2.5,
+     "above": 96.3,
+     "inline": 2.6,
      "below": 1.1
     },
     "kalshi": {
      "above": 98.5,
-     "inline": 0.0,
-     "below": 1.5
+     "inline": 0.5,
+     "below": 1.0
     }
    },
    "most_likely": {
@@ -3083,11 +3083,11 @@
       2.9,
       2.9
      ],
-     "volume": 7798
+     "volume": 7805
     },
     "kalshi": {
      "label": ">2.8% ও ≤2.9%",
-     "prob": 38.5,
+     "prob": 39.0,
      "interval": [
       2.8,
       2.9
