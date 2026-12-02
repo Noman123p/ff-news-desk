@@ -1,24 +1,24 @@
 {
- "checked_at": "2026-12-02T05:43:48Z",
- "ff_page_ok": true,
- "ff_feed_ok": null,
- "ff_http_status": null,
- "ff_reason": null,
- "fallback_in_use": null,
+ "checked_at": "2026-12-02T22:36:26Z",
+ "ff_page_ok": false,
+ "ff_feed_ok": true,
+ "ff_http_status": 403,
+ "ff_reason": "এই সপ্তাহ: HTTP 403 — ব্লক করেছে; আগামী সপ্তাহ: HTTP 403 — ব্লক করেছে",
+ "fallback_in_use": "faireconomy JSON ফিড (এই সপ্তাহ) — Actual নেই; আগের রানে পাওয়া Actual রাখা হচ্ছে",
  "weeks": {
   "this": {
-   "page_ok": true,
-   "page_reason": "ok",
-   "page_http": 200,
-   "feed_ok": null,
-   "feed_reason": null
+   "page_ok": false,
+   "page_reason": "HTTP 403 — ব্লক করেছে",
+   "page_http": 403,
+   "feed_ok": true,
+   "feed_reason": "ok"
   },
   "next": {
-   "page_ok": true,
-   "page_reason": "ok",
-   "page_http": 200,
-   "feed_ok": null,
-   "feed_reason": null
+   "page_ok": false,
+   "page_reason": "HTTP 403 — ব্লক করেছে",
+   "page_http": 403,
+   "feed_ok": false,
+   "feed_reason": "HTTP 404"
   }
  },
  "polymarket_ok": true,
@@ -28,9 +28,7 @@
   "first": "2025-10-05",
   "backfill_stopped": null
  },
- "nowcasts": {
-  "cleveland_fed": "ok"
- },
+ "nowcasts": null,
  "prices": {
   "gold": "ok",
   "dxy": "ok",
