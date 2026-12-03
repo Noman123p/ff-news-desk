@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:36:26Z",
+ "generated_at": "2026-12-03T07:04:22Z",
  "sources": {
   "polymarket": "ok",
   "kalshi": "ok",
@@ -114,20 +114,20 @@
     "title": "How many jobs added in November?",
     "url": "https://polymarket.com/event/how-many-jobs-added-in-november-2026",
     "closes_utc": "2026-12-04T13:30:00Z",
-    "volume_usd": 37064,
+    "volume_usd": 37154,
     "outcomes": [
      {
       "label": "<25k",
-      "prob": 13.0,
+      "prob": 12.5,
       "interval": [
        null,
        25000.0
       ],
-      "volume": 5815
+      "volume": 5821
      },
      {
       "label": "25k to 50k",
-      "prob": 7.6,
+      "prob": 8.2,
       "interval": [
        25000.0,
        50000.0
@@ -136,21 +136,21 @@
      },
      {
       "label": "50k to 75k",
-      "prob": 10.0,
+      "prob": 10.5,
       "interval": [
        50000.0,
        75000.0
       ],
-      "volume": 2786
+      "volume": 2826
      },
      {
       "label": "75k to 100k",
-      "prob": 17.0,
+      "prob": 19.0,
       "interval": [
        75000.0,
        100000.0
       ],
-      "volume": 10481
+      "volume": 10522
      },
      {
       "label": "100k to 125k",
@@ -163,7 +163,7 @@
      },
      {
       "label": "125k to 150k",
-      "prob": 12.0,
+      "prob": 11.5,
       "interval": [
        125000.0,
        150000.0
@@ -172,12 +172,12 @@
      },
      {
       "label": "150k+",
-      "prob": 23.5,
+      "prob": 23.0,
       "interval": [
        150000.0,
        null
       ],
-      "volume": 4683
+      "volume": 4687
      }
     ],
     "note": "Yes-দাম = বাজারের আনুমানিক সম্ভাবনা"
@@ -265,7 +265,7 @@
      },
      {
       "label": ">30K ও ≤40K",
-      "prob": 2.5,
+      "prob": 1.0,
       "interval": [
        30000.0,
        40000.0
@@ -274,7 +274,7 @@
      },
      {
       "label": ">40K ও ≤50K",
-      "prob": 6.0,
+      "prob": 7.5,
       "interval": [
        40000.0,
        50000.0
@@ -283,7 +283,7 @@
      },
      {
       "label": ">50K ও ≤60K",
-      "prob": 2.0,
+      "prob": 3.0,
       "interval": [
        50000.0,
        60000.0
@@ -301,7 +301,7 @@
      },
      {
       "label": ">70K ও ≤80K",
-      "prob": 3.0,
+      "prob": 2.5,
       "interval": [
        70000.0,
        80000.0
@@ -310,7 +310,7 @@
      },
      {
       "label": ">80K ও ≤90K",
-      "prob": 6.5,
+      "prob": 5.5,
       "interval": [
        80000.0,
        90000.0
@@ -319,7 +319,7 @@
      },
      {
       "label": ">90K ও ≤100K",
-      "prob": 7.0,
+      "prob": 7.5,
       "interval": [
        90000.0,
        100000.0
@@ -328,7 +328,7 @@
      },
      {
       "label": ">100K ও ≤125K",
-      "prob": 14.0,
+      "prob": 13.5,
       "interval": [
        100000.0,
        125000.0
@@ -337,7 +337,7 @@
      },
      {
       "label": ">125K ও ≤150K",
-      "prob": 11.5,
+      "prob": 12.5,
       "interval": [
        125000.0,
        150000.0
@@ -346,7 +346,7 @@
      },
      {
       "label": ">150K ও ≤175K",
-      "prob": 6.0,
+      "prob": 5.5,
       "interval": [
        150000.0,
        175000.0
@@ -415,7 +415,7 @@
      },
      {
       "strike": 40000.0,
-      "prob_above": 80.0,
+      "prob_above": 81.5,
       "inclusive": false
      },
      {
@@ -425,22 +425,22 @@
      },
      {
       "strike": 60000.0,
-      "prob_above": 72.0,
+      "prob_above": 71.0,
       "inclusive": false
      },
      {
       "strike": 70000.0,
-      "prob_above": 66.5,
+      "prob_above": 65.5,
       "inclusive": false
      },
      {
       "strike": 80000.0,
-      "prob_above": 63.5,
+      "prob_above": 63.0,
       "inclusive": false
      },
      {
       "strike": 90000.0,
-      "prob_above": 57.0,
+      "prob_above": 57.5,
       "inclusive": false
      },
      {
@@ -450,12 +450,12 @@
      },
      {
       "strike": 125000.0,
-      "prob_above": 36.0,
+      "prob_above": 36.5,
       "inclusive": false
      },
      {
       "strike": 150000.0,
-      "prob_above": 24.5,
+      "prob_above": 24.0,
       "inclusive": false
      },
      {
@@ -478,29 +478,29 @@
     "ref": "forecast",
     "ref_value": "92K",
     "polymarket": {
-     "above": 50.5,
-     "inline": 17.7,
-     "below": 31.8
+     "above": 48.6,
+     "inline": 19.4,
+     "below": 31.9
     },
     "kalshi": {
      "above": 50.0,
-     "inline": 7.0,
-     "below": 43.0
+     "inline": 7.5,
+     "below": 42.5
     }
    },
    "most_likely": {
     "polymarket": {
      "label": "150k+",
-     "prob": 23.5,
+     "prob": 23.0,
      "interval": [
       150000.0,
       null
      ],
-     "volume": 4683
+     "volume": 4687
     },
     "kalshi": {
      "label": ">100K ও ≤125K",
-     "prob": 14.0,
+     "prob": 13.5,
      "interval": [
       100000.0,
       125000.0
@@ -522,52 +522,52 @@
     "title": "November Unemployment Rate",
     "url": "https://polymarket.com/event/november-unemployment-rate-2026",
     "closes_utc": "2026-12-04T13:30:00Z",
-    "volume_usd": 47744,
+    "volume_usd": 52472,
     "outcomes": [
      {
       "label": "≤3.8%",
-      "prob": 0.4,
+      "prob": 0.2,
       "interval": [
        null,
        3.8
       ],
-      "volume": 2697
+      "volume": 3012
      },
      {
       "label": "3.9%",
-      "prob": 6.8,
+      "prob": 5.4,
       "interval": [
        3.9,
        3.9
       ],
-      "volume": 3629
+      "volume": 3912
      },
      {
       "label": "4.0%",
-      "prob": 27.0,
+      "prob": 26.5,
       "interval": [
        4.0,
        4.0
       ],
-      "volume": 10859
+      "volume": 11740
      },
      {
       "label": "4.1%",
-      "prob": 37.5,
+      "prob": 39.5,
       "interval": [
        4.1,
        4.1
       ],
-      "volume": 13808
+      "volume": 15322
      },
      {
       "label": "4.2%",
-      "prob": 24.5,
+      "prob": 24.0,
       "interval": [
        4.2,
        4.2
       ],
-      "volume": 8295
+      "volume": 8837
      },
      {
       "label": "4.3%",
@@ -576,16 +576,16 @@
        4.3,
        4.3
       ],
-      "volume": 5043
+      "volume": 5608
      },
      {
       "label": "4.4%",
-      "prob": 1.0,
+      "prob": 1.2,
       "interval": [
        4.4,
        4.4
       ],
-      "volume": 1205
+      "volume": 1519
      },
      {
       "label": "4.5%",
@@ -598,12 +598,12 @@
      },
      {
       "label": "≥4.6%",
-      "prob": 0.3,
+      "prob": 0.2,
       "interval": [
        4.6,
        null
       ],
-      "volume": 1291
+      "volume": 1605
      }
     ],
     "note": "Yes-দাম = বাজারের আনুমানিক সম্ভাবনা"
@@ -637,7 +637,7 @@
      },
      {
       "label": ">3.8% ও ≤3.9%",
-      "prob": 6.0,
+      "prob": 7.0,
       "interval": [
        3.8,
        3.9
@@ -664,7 +664,7 @@
      },
      {
       "label": ">4.1% ও ≤4.2%",
-      "prob": 21.0,
+      "prob": 20.0,
       "interval": [
        4.1,
        4.2
@@ -766,17 +766,17 @@
      },
      {
       "strike": 3.9,
-      "prob_above": 93.5,
+      "prob_above": 92.5,
       "inclusive": false
      },
      {
       "strike": 4.0,
-      "prob_above": 69.5,
+      "prob_above": 68.5,
       "inclusive": false
      },
      {
       "strike": 4.1,
-      "prob_above": 28.5,
+      "prob_above": 27.5,
       "inclusive": false
      },
      {
@@ -834,25 +834,25 @@
     "ref": "forecast",
     "ref_value": "4.1%",
     "polymarket": {
-     "above": 29.8,
-     "inline": 36.7,
-     "below": 33.5
+     "above": 29.5,
+     "inline": 38.9,
+     "below": 31.6
     },
     "kalshi": {
-     "above": 28.5,
+     "above": 27.5,
      "inline": 41.0,
-     "below": 30.5
+     "below": 31.5
     }
    },
    "most_likely": {
     "polymarket": {
      "label": "4.1%",
-     "prob": 37.5,
+     "prob": 39.5,
      "interval": [
       4.1,
       4.1
      ],
-     "volume": 13808
+     "volume": 15322
     },
     "kalshi": {
      "label": ">4% ও ≤4.1%",
