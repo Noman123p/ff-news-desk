@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-04T06:49:58Z",
+ "generated_at": "2026-12-04T16:56:34Z",
  "markets": {
   "gold": {
    "label": "Gold (XAU/USD)",
    "ok": true,
    "symbol": "GC=F",
    "source": "Yahoo Finance (GC=F)",
-   "price": 3675.2,
-   "price_time": "2026-12-04T06:39:57Z",
-   "atr": 22.754,
+   "price": 3778.8,
+   "price_time": "2026-12-04T16:46:35Z",
+   "atr": 21.572,
    "dec": 1,
    "note": "COMEX গোল্ড ফিউচার (GC=F) — স্পট XAU/USD থেকে কয়েক ডলার আলাদা হতে পারে"
   },
@@ -17,9 +17,9 @@
    "ok": true,
    "symbol": "DX-Y.NYB",
    "source": "Yahoo Finance (DX-Y.NYB)",
-   "price": 105.13,
-   "price_time": "2026-12-04T06:39:59Z",
-   "atr": 0.0807,
+   "price": 104.83,
+   "price_time": "2026-12-04T16:46:35Z",
+   "atr": 0.0892,
    "dec": 2,
    "note": null
   },
@@ -28,9 +28,9 @@
    "ok": true,
    "symbol": "EURUSD=X",
    "source": "Yahoo Finance (EURUSD=X)",
-   "price": 1.0811,
-   "price_time": "2026-12-04T06:49:30Z",
-   "atr": 0.00092,
+   "price": 1.0842,
+   "price_time": "2026-12-04T16:56:30Z",
+   "atr": 0.000969,
    "dec": 4,
    "note": null
   },
@@ -39,9 +39,9 @@
    "ok": true,
    "symbol": "JPY=X",
    "source": "Yahoo Finance (JPY=X)",
-   "price": 160.81,
-   "price_time": "2026-12-04T06:50:02Z",
-   "atr": 0.1604,
+   "price": 160.56,
+   "price_time": "2026-12-04T16:56:38Z",
+   "atr": 0.1684,
    "dec": 2,
    "note": null
   },
@@ -50,9 +50,9 @@
    "ok": true,
    "symbol": "GBPUSD=X",
    "source": "Yahoo Finance (GBPUSD=X)",
-   "price": 1.2949,
-   "price_time": "2026-12-04T06:49:30Z",
-   "atr": 0.001059,
+   "price": 1.3004,
+   "price_time": "2026-12-04T16:56:30Z",
+   "atr": 0.001124,
    "dec": 4,
    "note": null
   },
@@ -61,9 +61,9 @@
    "ok": true,
    "symbol": "BTC-USD",
    "source": "Yahoo Finance (BTC-USD)",
-   "price": 51581.0,
-   "price_time": "2026-12-04T06:50:01Z",
-   "atr": 679.84,
+   "price": 50698.0,
+   "price_time": "2026-12-04T16:56:36Z",
+   "atr": 727.17,
    "dec": 0,
    "note": null
   },
@@ -72,9 +72,9 @@
    "ok": true,
    "symbol": "ETH-USD",
    "source": "Yahoo Finance (ETH-USD)",
-   "price": 1551.6,
-   "price_time": "2026-12-04T06:50:03Z",
-   "atr": 19.358,
+   "price": 1556.5,
+   "price_time": "2026-12-04T16:56:40Z",
+   "atr": 19.913,
    "dec": 1,
    "note": null
   },
@@ -83,9 +83,9 @@
    "ok": true,
    "symbol": "ES=F",
    "source": "Yahoo Finance (ES=F)",
-   "price": 7338.0,
-   "price_time": "2026-12-04T06:40:04Z",
-   "atr": 25.2958,
+   "price": 7332.75,
+   "price_time": "2026-12-04T16:46:43Z",
+   "atr": 22.4375,
    "dec": 2,
    "note": null
   },
@@ -94,16 +94,16 @@
    "ok": true,
    "symbol": "NQ=F",
    "source": "Yahoo Finance (NQ=F)",
-   "price": 27083.75,
-   "price_time": "2026-12-04T06:40:06Z",
-   "atr": 154.0375,
+   "price": 27060.0,
+   "price_time": "2026-12-04T16:46:45Z",
+   "atr": 142.075,
    "dec": 2,
    "note": null
   }
  },
  "events": {
   "1b891c111a84": {
-   "status": "pre",
+   "status": "released",
    "scenarios": {
     "inline": {
      "gold": {
@@ -583,10 +583,11 @@
     "eth": "গত ৬০ দিনের ৯টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ৩৩%",
     "es": "গত ৬০ দিনের ১১টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ৩৬%",
     "nq": "গত ৬০ দিনের ১১টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ৪৫%"
-   }
+   },
+   "happened": null
   },
   "6abeb295b156": {
-   "status": "pre",
+   "status": "released",
    "scenarios": {
     "above": {
      "gold": {
@@ -1066,10 +1067,11 @@
     "eth": "গত ৬০ দিনের ৯টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ৩৩%",
     "es": "গত ৬০ দিনের ১১টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ৩৬%",
     "nq": "গত ৬০ দিনের ১১টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ৪৫%"
-   }
+   },
+   "happened": null
   },
   "69d782aaf164": {
-   "status": "pre",
+   "status": "released",
    "scenarios": {
     "below": {
      "gold": {
@@ -1549,10 +1551,11 @@
     "eth": "গত ৬০ দিনের ৯টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ৩৩%",
     "es": "গত ৬০ দিনের ১১টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ৩৬%",
     "nq": "গত ৬০ দিনের ১১টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ৪৫%"
-   }
+   },
+   "happened": null
   },
   "476415275754": {
-   "status": "pre",
+   "status": "released",
    "scenarios": {
     "inline": {
      "gold": {
@@ -2032,10 +2035,11 @@
     "eth": "গত ৬০ দিনের ৯টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ৩৩%",
     "es": "গত ৬০ দিনের ১১টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ৩৬%",
     "nq": "গত ৬০ দিনের ১১টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ৪৫%"
-   }
+   },
+   "happened": null
   },
   "60750951b61b": {
-   "status": "pre",
+   "status": "released",
    "scenarios": {
     "above": {
      "gold": {
@@ -2515,7 +2519,8 @@
     "eth": "গত ৬০ দিনের ৯টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ৩৩%",
     "es": "গত ৬০ দিনের ১১টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ৩৬%",
     "nq": "গত ৬০ দিনের ১১টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ৪৫%"
-   }
+   },
+   "happened": null
   }
  },
  "health": {

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T06:49:58Z",
+ "generated_at": "2026-12-04T16:56:34Z",
  "today_dhaka": "2026-12-04",
  "order": [
   "1b891c111a84",
@@ -100,7 +100,7 @@
      "kind": "consensus",
      "ok": true,
      "headline": "বাজারের সাধারণ প্রত্যাশা: 0.3%",
-     "updated_at": "2026-12-04T01:55:03Z",
+     "updated_at": "2026-12-04T16:56:34Z",
      "url": "https://www.forexfactory.com/calendar?day=dec4.2026"
     }
    ],
@@ -384,264 +384,42 @@
     {
      "name": "Polymarket",
      "kind": "market",
-     "ok": true,
-     "url": "https://polymarket.com/event/how-many-jobs-added-in-november-2026",
-     "title": "How many jobs added in November?",
-     "updated_at": "2026-12-04T06:49:58Z",
-     "closes_utc": "2026-12-04T13:30:00Z",
-     "headline": "সবচেয়ে সম্ভাব্য: 150k+ — ৩৪.০%",
-     "outcomes": [
-      {
-       "label": "<25k",
-       "prob": 10.5,
-       "interval": [
-        null,
-        25000.0
-       ],
-       "volume": 6040
-      },
-      {
-       "label": "25k to 50k",
-       "prob": 4.2,
-       "interval": [
-        25000.0,
-        50000.0
-       ],
-       "volume": 2784
-      },
-      {
-       "label": "50k to 75k",
-       "prob": 3.5,
-       "interval": [
-        50000.0,
-        75000.0
-       ],
-       "volume": 3016
-      },
-      {
-       "label": "75k to 100k",
-       "prob": 23.0,
-       "interval": [
-        75000.0,
-        100000.0
-       ],
-       "volume": 10869
-      },
-      {
-       "label": "100k to 125k",
-       "prob": 18.0,
-       "interval": [
-        100000.0,
-        125000.0
-       ],
-       "volume": 5328
-      },
-      {
-       "label": "125k to 150k",
-       "prob": 20.0,
-       "interval": [
-        125000.0,
-        150000.0
-       ],
-       "volume": 6452
-      },
-      {
-       "label": "150k+",
-       "prob": 34.0,
-       "interval": [
-        150000.0,
-        null
-       ],
-       "volume": 5864
-      }
-     ],
-     "kind_detail": null,
-     "vs_forecast": {
-      "above": 63.6,
-      "inline": 20.3,
-      "below": 16.1
-     },
-     "fed_view": null,
-     "low_liquidity": false,
-     "context_only": false
+     "ok": false,
+     "note": "মিলে যায় এমন সক্রিয় মার্কেট পাওয়া যায়নি"
     },
     {
      "name": "Kalshi",
      "kind": "market",
-     "ok": true,
-     "url": "https://kalshi.com/markets/kxpayrolls",
-     "title": "Jobs numbers in Nov 2026?",
-     "updated_at": "2026-12-04T06:49:58Z",
-     "closes_utc": "2026-12-04T13:29:00Z",
-     "headline": "সবচেয়ে সম্ভাব্য: >100K ও ≤125K — ২১.৫%",
-     "outcomes": [
-      {
-       "label": "≤ -100K",
-       "prob": 0.5,
-       "interval": [
-        null,
-        -100000.0
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">-100K ও ≤-75K",
-       "prob": 1.0,
-       "interval": [
-        -100000.0,
-        -75000.0
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">-75K ও ≤-50K",
-       "prob": 0.0,
-       "interval": [
-        -75000.0,
-        -50000.0
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">-50K ও ≤-25K",
-       "prob": 1.0,
-       "interval": [
-        -50000.0,
-        -25000.0
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">-25K ও ≤0K",
-       "prob": 2.5,
-       "interval": [
-        -25000.0,
-        0.0
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">0K ও ≤10K",
-       "prob": 1.5,
-       "interval": [
-        0.0,
-        10000.0
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">10K ও ≤20K",
-       "prob": 5.5,
-       "interval": [
-        10000.0,
-        20000.0
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">20K ও ≤30K",
-       "prob": 4.5,
-       "interval": [
-        20000.0,
-        30000.0
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">30K ও ≤40K",
-       "prob": 3.0,
-       "interval": [
-        30000.0,
-        40000.0
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">40K ও ≤50K",
-       "prob": 4.5,
-       "interval": [
-        40000.0,
-        50000.0
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">50K ও ≤60K",
-       "prob": 2.5,
-       "interval": [
-        50000.0,
-        60000.0
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">60K ও ≤70K",
-       "prob": 3.5,
-       "interval": [
-        60000.0,
-        70000.0
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">70K ও ≤80K",
-       "prob": 6.0,
-       "interval": [
-        70000.0,
-        80000.0
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">80K ও ≤90K",
-       "prob": 7.0,
-       "interval": [
-        80000.0,
-        90000.0
-       ],
-       "open": "lo"
-      }
-     ],
-     "kind_detail": "thresholds",
-     "vs_forecast": {
-      "above": 56.5,
-      "inline": 0.5,
-      "below": 43.0
-     },
-     "fed_view": null,
-     "low_liquidity": false,
-     "context_only": false
+     "ok": false,
+     "note": "এই রিলিজের তারিখের সাথে মেলে এমন Kalshi মার্কেট নেই"
     },
     {
      "name": "ForexFactory Forecast (কনসেনসাস)",
      "kind": "consensus",
      "ok": true,
      "headline": "বাজারের সাধারণ প্রত্যাশা: 92K",
-     "updated_at": "2026-12-04T01:55:03Z",
+     "updated_at": "2026-12-04T16:56:34Z",
      "url": "https://www.forexfactory.com/calendar?day=dec4.2026"
     }
    ],
    "verdict": {
     "kind": "data",
-    "probs": {
-     "above": 60.0,
-     "inline": 10.4,
-     "below": 29.6
-    },
+    "probs": null,
     "top": {
-     "key": "above",
-     "label": "Forecast-এর চেয়ে বেশি",
-     "pct": 60.0
+     "key": "inline",
+     "label": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
+     "pct": null
     },
     "second": {
      "key": "below",
      "label": "Forecast-এর চেয়ে কম",
-     "pct": 29.6
+     "pct": null
     },
     "basis": [
-     "Polymarket + Kalshi — Forecast 92K-এর তুলনায়"
+     "বাজার/নাউকাস্ট নেই — শুধু FF Forecast-এর ভিত্তিতে",
+     "Forecast আগের মানের চেয়ে কম — সারপ্রাইজ হলে সেদিকে ঝুঁকি একটু বেশি (শুধু ট্রেন্ড-ঝোঁক)"
     ],
-    "confidence": "মাঝারি",
+    "confidence": "নিম্ন — বাজারের % নেই",
     "context": null,
     "labels": {
      "above": "Forecast-এর চেয়ে বেশি",
@@ -650,40 +428,18 @@
     },
     "baseline": "forecast",
     "baseline_text": "তুলনা: Forecast",
-    "third": {
-     "key": "inline",
-     "label": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
-     "pct": 10.4
-    },
-    "total": 100.0,
-    "summary": "সবচেয়ে সম্ভাব্য: Forecast-এর চেয়ে বেশি — ৬০.০%; দ্বিতীয়: Forecast-এর চেয়ে কম ২৯.৬%"
+    "summary": "ঝোঁক: নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি (বাজারের % নেই — নিশ্চয়তা কম)"
    },
    "prediction": {
     "kind": "data",
     "title": "Non-Farm Employment Change",
-    "value": 112500.0,
-    "value_text": "100K–125K",
-    "compare": "Forecast (92K)-এর চেয়ে বেশি",
-    "value_prob": 18.7,
-    "side": "above",
-    "ev_text": "সব মার্কেট মিলিয়ে গড় প্রত্যাশা 106.7K",
+    "value": 92000.0,
+    "value_text": "92K",
+    "compare": "Forecast-এর কাছাকাছি",
+    "value_prob": null,
+    "side": "inline",
+    "ev_text": null,
     "inputs": [
-     {
-      "name": "Polymarket",
-      "text": "সবচেয়ে সম্ভাব্য 150K (৩০.০%), গড় প্রত্যাশা 110.7K",
-      "value": 150000.0,
-      "ev": 110655.92,
-      "side": "above",
-      "agree": true
-     },
-     {
-      "name": "Kalshi",
-      "text": "সবচেয়ে সম্ভাব্য 112K (২১.৫%), গড় প্রত্যাশা 102.7K",
-      "value": 112500.0,
-      "ev": 102707.5,
-      "side": "above",
-      "agree": true
-     },
      {
       "name": "আগের রিলিজের ধারা",
       "text": "গত ৬ রিলিজে Forecast-এর চেয়ে বেশি ৩ বার, কম ৩, সমান ০; সাম্প্রতিক ধারা উপরের দিকে",
@@ -695,55 +451,55 @@
       "text": "Forecast 92K, Previous 165K",
       "value": 92000.0,
       "side": "inline",
-      "agree": false
+      "agree": true
      }
     ],
-    "confidence": "নিম্ন",
-    "method": "Polymarket + Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘Forecast-এর চেয়ে বেশি’ দিকের (৬০.০%) মধ্যে সবচেয়ে সম্ভাব্য মান",
+    "confidence": "নিম্ন — শুধু Forecast",
+    "method": "শুধু ForexFactory Forecast/Previous আছে — বাজার বা নাউকাস্ট নেই, তাই Forecast-এর কাছাকাছি ধরা হলো",
     "baseline": "forecast",
-    "vs_previous": "আগের মানের (165K) চেয়ে কম",
-    "headline": "Non-Farm Employment Change সম্ভাব্য 100K–125K — Forecast (92K)-এর চেয়ে বেশি",
-    "usd_text": "USD-এর জন্য Bullish ডেটা",
-    "usd_bias": "up"
+    "approx_only": true,
+    "headline": "Non-Farm Employment Change সম্ভাব্য 92K — Forecast-এর কাছাকাছি",
+    "usd_text": "USD-এর জন্য নিউট্রাল ডেটা",
+    "usd_bias": "flat"
    },
    "scenarios": [
     {
-     "key": "above",
+     "key": "inline",
      "rank": 1,
      "role": "most_likely",
-     "title": "সবচেয়ে সম্ভাব্য রেজাল্ট এলে — USD-এর জন্য Bullish ডেটা",
-     "condition": "Actual Forecast (92K)-এর চেয়ে স্পষ্টভাবে বেশি এলে",
-     "usd_bias": "up",
-     "prob": 60.0,
-     "prob_note": null,
-     "approx": false,
+     "title": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি — বেশি সম্ভাব্য (আনুমানিক)",
+     "condition": "Actual Forecast (92K)-এর সমান বা খুব কাছাকাছি এলে",
+     "usd_bias": "flat",
+     "prob": null,
+     "prob_note": "এই ইভেন্টের ফলাফলের সরাসরি বাজার নেই",
+     "approx": true,
      "is_overall_top": true,
-     "note": null,
-     "why": "শ্রমবাজারের ডেটা প্রত্যাশার চেয়ে ভালো (USD-এর জন্য Bullish) → Fed-এর তাড়াহুড়ো করে রেট কাটার দরকার কমে → ইল্ড ও ডলার ওঠে।",
+     "note": "বাজার বা নাউকাস্ট নেই — শুধু ForexFactory Forecast; তাই Forecast-এর কাছাকাছি ধরা হলো, নিশ্চয়তা কম।",
+     "why": "ফলাফল প্রত্যাশার কাছাকাছি হলে বাজারে নতুন তথ্য কম — রিলিজের আগের পজিশন খুলে যাওয়াই মূল মুভ।",
      "markets": {
       "gold": {
-       "dir": "down",
-       "text": "Gold: Bearish — নিচে (আনুমানিক ০.৫–১.৫%); ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।"
+       "dir": "flat",
+       "text": "Gold: নিউট্রাল — সীমিত মুভ; রিলিজের আগের পজিশন খুলে গেলে ছোট উইক, তারপর আগের ট্রেন্ডে ফেরা।"
       },
       "btc": {
-       "dir": "down",
-       "text": "BTC: Bearish — নিচে (আনুমানিক ১–৩%); টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।"
+       "dir": "flat",
+       "text": "BTC: নিউট্রাল — দুই দিকে ছোট স্পাইক (স্টপ-হান্ট) তারপর রেঞ্জ; নিউজ-নির্ভর মুভ ফিকে হয়ে আগের ট্রেন্ড চলতে পারে।"
       },
       "crypto": {
-       "dir": "down",
-       "text": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে (আনুমানিক ২–৫%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+       "dir": "flat",
+       "text": "Altcoin: নিউট্রাল — অল্টকয়েন BTC-কে অনুসরণ করবে; ফান্ডিং/ওপেন ইন্টারেস্টই বেশি দিক ঠিক করবে।"
       },
       "forex": {
-       "dir": "up",
-       "dxy": "↑",
-       "eurusd": "↓",
-       "usdjpy": "↑",
-       "gbpusd": "↓",
-       "text": "DXY: Bullish (আনুমানিক ০.৩–০.৭%) · EUR/USD: Bearish (আনুমানিক ০.৩–০.৮%) · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+       "dir": "flat",
+       "dxy": "→",
+       "eurusd": "→",
+       "usdjpy": "→",
+       "gbpusd": "→",
+       "text": "DXY ও মেজর পেয়ার: নিউট্রাল — রেঞ্জে; প্রথম মিনিটের মুভ ফিরে আসার সম্ভাবনা বেশি।"
       },
       "indices": {
-       "dir": "down",
-       "text": "S&P 500/Nasdaq: Bearish — US 2Y/10Y ইল্ড ↑; টেক বেশি সংবেদনশীল।"
+       "dir": "flat",
+       "text": "S&P 500/Nasdaq: নিউট্রাল — ইল্ড স্থির থাকলে স্বাভাবিক সেশন-ট্রেন্ডে চলবে।"
       }
      },
      "watch": [
@@ -756,12 +512,12 @@
     {
      "key": "below",
      "rank": 2,
-     "role": "opposite",
-     "title": "উল্টো দিকে গেলে — USD-এর জন্য Bearish ডেটা",
+     "role": "likelier_direction",
+     "title": "বেশি সম্ভাব্য দিক (আনুমানিক) — USD-এর জন্য Bearish ডেটা",
      "condition": "Actual Forecast (92K)-এর চেয়ে স্পষ্টভাবে কম এলে",
      "usd_bias": "down",
-     "prob": 29.6,
-     "prob_note": null,
+     "prob": null,
+     "prob_note": "এই ইভেন্টের ফলাফলের সরাসরি বাজার নেই",
      "approx": false,
      "is_overall_top": false,
      "note": null,
@@ -800,42 +556,42 @@
      ]
     },
     {
-     "key": "inline",
+     "key": "above",
      "rank": 3,
-     "role": "neutral",
-     "title": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
-     "condition": "Actual Forecast (92K)-এর সমান বা খুব কাছাকাছি এলে",
-     "usd_bias": "flat",
-     "prob": 10.4,
-     "prob_note": null,
+     "role": "opposite_direction",
+     "title": "উল্টো দিক — USD-এর জন্য Bullish ডেটা",
+     "condition": "Actual Forecast (92K)-এর চেয়ে স্পষ্টভাবে বেশি এলে",
+     "usd_bias": "up",
+     "prob": null,
+     "prob_note": "এই ইভেন্টের ফলাফলের সরাসরি বাজার নেই",
      "approx": false,
      "is_overall_top": false,
      "note": null,
-     "why": "ফলাফল প্রত্যাশার কাছাকাছি হলে বাজারে নতুন তথ্য কম — রিলিজের আগের পজিশন খুলে যাওয়াই মূল মুভ।",
+     "why": "শ্রমবাজারের ডেটা প্রত্যাশার চেয়ে ভালো (USD-এর জন্য Bullish) → Fed-এর তাড়াহুড়ো করে রেট কাটার দরকার কমে → ইল্ড ও ডলার ওঠে।",
      "markets": {
       "gold": {
-       "dir": "flat",
-       "text": "Gold: নিউট্রাল — সীমিত মুভ; রিলিজের আগের পজিশন খুলে গেলে ছোট উইক, তারপর আগের ট্রেন্ডে ফেরা।"
+       "dir": "down",
+       "text": "Gold: Bearish — নিচে (আনুমানিক ০.৫–১.৫%); ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।"
       },
       "btc": {
-       "dir": "flat",
-       "text": "BTC: নিউট্রাল — দুই দিকে ছোট স্পাইক (স্টপ-হান্ট) তারপর রেঞ্জ; নিউজ-নির্ভর মুভ ফিকে হয়ে আগের ট্রেন্ড চলতে পারে।"
+       "dir": "down",
+       "text": "BTC: Bearish — নিচে (আনুমানিক ১–৩%); টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।"
       },
       "crypto": {
-       "dir": "flat",
-       "text": "Altcoin: নিউট্রাল — অল্টকয়েন BTC-কে অনুসরণ করবে; ফান্ডিং/ওপেন ইন্টারেস্টই বেশি দিক ঠিক করবে।"
+       "dir": "down",
+       "text": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে (আনুমানিক ২–৫%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
       },
       "forex": {
-       "dir": "flat",
-       "dxy": "→",
-       "eurusd": "→",
-       "usdjpy": "→",
-       "gbpusd": "→",
-       "text": "DXY ও মেজর পেয়ার: নিউট্রাল — রেঞ্জে; প্রথম মিনিটের মুভ ফিরে আসার সম্ভাবনা বেশি।"
+       "dir": "up",
+       "dxy": "↑",
+       "eurusd": "↓",
+       "usdjpy": "↑",
+       "gbpusd": "↓",
+       "text": "DXY: Bullish (আনুমানিক ০.৩–০.৭%) · EUR/USD: Bearish (আনুমানিক ০.৩–০.৮%) · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
       },
       "indices": {
-       "dir": "flat",
-       "text": "S&P 500/Nasdaq: নিউট্রাল — ইল্ড স্থির থাকলে স্বাভাবিক সেশন-ট্রেন্ডে চলবে।"
+       "dir": "down",
+       "text": "S&P 500/Nasdaq: Bearish — US 2Y/10Y ইল্ড ↑; টেক বেশি সংবেদনশীল।"
       }
      },
      "watch": [
@@ -926,282 +682,37 @@
     {
      "name": "Polymarket",
      "kind": "market",
-     "ok": true,
-     "url": "https://polymarket.com/event/november-unemployment-rate-2026",
-     "title": "November Unemployment Rate",
-     "updated_at": "2026-12-04T06:49:58Z",
-     "closes_utc": "2026-12-04T13:30:00Z",
-     "headline": "সবচেয়ে সম্ভাব্য: 4.1% — ৩৫.৫%",
-     "outcomes": [
-      {
-       "label": "≤3.8%",
-       "prob": 0.2,
-       "interval": [
-        null,
-        3.8
-       ],
-       "volume": 3755
-      },
-      {
-       "label": "3.9%",
-       "prob": 5.5,
-       "interval": [
-        3.9,
-        3.9
-       ],
-       "volume": 5306
-      },
-      {
-       "label": "4.0%",
-       "prob": 29.0,
-       "interval": [
-        4.0,
-        4.0
-       ],
-       "volume": 13039
-      },
-      {
-       "label": "4.1%",
-       "prob": 35.5,
-       "interval": [
-        4.1,
-        4.1
-       ],
-       "volume": 17179
-      },
-      {
-       "label": "4.2%",
-       "prob": 26.0,
-       "interval": [
-        4.2,
-        4.2
-       ],
-       "volume": 11217
-      },
-      {
-       "label": "4.3%",
-       "prob": 2.7,
-       "interval": [
-        4.3,
-        4.3
-       ],
-       "volume": 7264
-      },
-      {
-       "label": "4.4%",
-       "prob": 0.9,
-       "interval": [
-        4.4,
-        4.4
-       ],
-       "volume": 2382
-      },
-      {
-       "label": "4.5%",
-       "prob": 0.1,
-       "interval": [
-        4.5,
-        4.5
-       ],
-       "volume": 1748
-      },
-      {
-       "label": "≥4.6%",
-       "prob": 0.4,
-       "interval": [
-        4.6,
-        null
-       ],
-       "volume": 2093
-      }
-     ],
-     "kind_detail": null,
-     "vs_forecast": {
-      "above": 30.0,
-      "inline": 35.4,
-      "below": 34.6
-     },
-     "fed_view": null,
-     "low_liquidity": false,
-     "context_only": false
+     "ok": false,
+     "note": "মিলে যায় এমন সক্রিয় মার্কেট পাওয়া যায়নি"
     },
     {
      "name": "Kalshi",
      "kind": "market",
-     "ok": true,
-     "url": "https://kalshi.com/markets/kxu3",
-     "title": "Unemployment in November",
-     "updated_at": "2026-12-04T06:49:58Z",
-     "closes_utc": "2026-12-04T13:29:00Z",
-     "headline": "সবচেয়ে সম্ভাব্য: >4% ও ≤4.1% — ৩২.০%",
-     "outcomes": [
-      {
-       "label": "≤ 3.7%",
-       "prob": 0.5,
-       "interval": [
-        null,
-        3.7
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">3.7% ও ≤3.8%",
-       "prob": 1.0,
-       "interval": [
-        3.7,
-        3.8
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">3.8% ও ≤3.9%",
-       "prob": 6.0,
-       "interval": [
-        3.8,
-        3.9
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">3.9% ও ≤4%",
-       "prob": 27.0,
-       "interval": [
-        3.9,
-        4.0
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">4% ও ≤4.1%",
-       "prob": 32.0,
-       "interval": [
-        4.0,
-        4.1
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">4.1% ও ≤4.2%",
-       "prob": 27.5,
-       "interval": [
-        4.1,
-        4.2
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">4.2% ও ≤4.3%",
-       "prob": 4.5,
-       "interval": [
-        4.2,
-        4.3
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">4.3% ও ≤4.4%",
-       "prob": 1.0,
-       "interval": [
-        4.3,
-        4.4
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">4.4% ও ≤4.5%",
-       "prob": 0.0,
-       "interval": [
-        4.4,
-        4.5
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">4.5% ও ≤4.6%",
-       "prob": 0.0,
-       "interval": [
-        4.5,
-        4.6
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">4.6% ও ≤4.7%",
-       "prob": 0.0,
-       "interval": [
-        4.6,
-        4.7
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">4.7% ও ≤4.8%",
-       "prob": 0.0,
-       "interval": [
-        4.7,
-        4.8
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">4.8% ও ≤4.9%",
-       "prob": 0.0,
-       "interval": [
-        4.8,
-        4.9
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">4.9% ও ≤5%",
-       "prob": 0.0,
-       "interval": [
-        4.9,
-        5.0
-       ],
-       "open": "lo"
-      }
-     ],
-     "kind_detail": "thresholds",
-     "vs_forecast": {
-      "above": 33.5,
-      "inline": 32.0,
-      "below": 34.5
-     },
-     "fed_view": null,
-     "low_liquidity": false,
-     "context_only": false
+     "ok": false,
+     "note": "Kalshi-তে এখন খোলা মার্কেট নেই"
     },
     {
      "name": "ForexFactory Forecast (কনসেনসাস)",
      "kind": "consensus",
      "ok": true,
      "headline": "বাজারের সাধারণ প্রত্যাশা: 4.1%",
-     "updated_at": "2026-12-04T01:55:03Z",
+     "updated_at": "2026-12-04T16:56:34Z",
      "url": "https://www.forexfactory.com/calendar?day=dec4.2026"
     }
    ],
    "verdict": {
     "kind": "data",
-    "probs": {
-     "above": 31.8,
-     "inline": 33.7,
-     "below": 34.5
-    },
+    "probs": null,
     "top": {
-     "key": "below",
-     "label": "Forecast-এর চেয়ে কম",
-     "pct": 34.5
-    },
-    "second": {
      "key": "inline",
      "label": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
-     "pct": 33.7
+     "pct": null
     },
+    "second": null,
     "basis": [
-     "Polymarket + Kalshi — Forecast 4.1%-এর তুলনায়"
+     "বাজার/নাউকাস্ট নেই — শুধু FF Forecast-এর ভিত্তিতে"
     ],
-    "confidence": "নিম্ন",
+    "confidence": "নিম্ন — বাজারের % নেই",
     "context": null,
     "labels": {
      "above": "Forecast-এর চেয়ে বেশি",
@@ -1210,40 +721,18 @@
     },
     "baseline": "forecast",
     "baseline_text": "তুলনা: Forecast",
-    "third": {
-     "key": "above",
-     "label": "Forecast-এর চেয়ে বেশি",
-     "pct": 31.8
-    },
-    "total": 100.0,
-    "summary": "সবচেয়ে সম্ভাব্য: Forecast-এর চেয়ে কম — ৩৪.৫%; দ্বিতীয়: নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি ৩৩.৭%"
+    "summary": "ঝোঁক: নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি (বাজারের % নেই — নিশ্চয়তা কম)"
    },
    "prediction": {
     "kind": "data",
     "title": "Unemployment Rate",
-    "value": 4.0,
-    "value_text": "4.0%",
-    "compare": "Forecast (4.1%)-এর চেয়ে কম",
-    "value_prob": 28.0,
-    "side": "below",
-    "ev_text": "সব মার্কেট মিলিয়ে গড় প্রত্যাশা 4.10%",
+    "value": 4.1,
+    "value_text": "4.1%",
+    "compare": "Forecast-এর কাছাকাছি",
+    "value_prob": null,
+    "side": "inline",
+    "ev_text": null,
     "inputs": [
-     {
-      "name": "Polymarket",
-      "text": "সবচেয়ে সম্ভাব্য 4.1% (৩৫.৪%), গড় প্রত্যাশা 4.10%",
-      "value": 4.1,
-      "ev": 4.096,
-      "side": "inline",
-      "agree": false
-     },
-     {
-      "name": "Kalshi",
-      "text": "সবচেয়ে সম্ভাব্য 4.1% (৩২.০%), গড় প্রত্যাশা 4.10%",
-      "value": 4.1,
-      "ev": 4.101,
-      "side": "inline",
-      "agree": false
-     },
      {
       "name": "আগের রিলিজের ধারা",
       "text": "গত ৬ রিলিজে Forecast-এর চেয়ে বেশি ১ বার, কম ৩, সমান ২; সাম্প্রতিক ধারা স্থির",
@@ -1255,55 +744,55 @@
       "text": "Forecast 4.1%, Previous 4.1%",
       "value": 4.1,
       "side": "inline",
-      "agree": false
+      "agree": true
      }
     ],
-    "confidence": "নিম্ন",
-    "method": "Polymarket + Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘Forecast-এর চেয়ে কম’ দিকের (৩৪.৫%) মধ্যে সবচেয়ে সম্ভাব্য মান",
+    "confidence": "নিম্ন — শুধু Forecast",
+    "method": "শুধু ForexFactory Forecast/Previous আছে — বাজার বা নাউকাস্ট নেই, তাই Forecast-এর কাছাকাছি ধরা হলো",
     "baseline": "forecast",
-    "vs_previous": "আগের মানের (4.1%) চেয়ে কম",
-    "headline": "Unemployment Rate সম্ভাব্য 4.0% — Forecast (4.1%)-এর চেয়ে কম",
-    "usd_text": "USD-এর জন্য Bullish ডেটা",
-    "usd_bias": "up"
+    "approx_only": true,
+    "headline": "Unemployment Rate সম্ভাব্য 4.1% — Forecast-এর কাছাকাছি",
+    "usd_text": "USD-এর জন্য নিউট্রাল ডেটা",
+    "usd_bias": "flat"
    },
    "scenarios": [
     {
-     "key": "below",
+     "key": "inline",
      "rank": 1,
      "role": "most_likely",
-     "title": "সবচেয়ে সম্ভাব্য রেজাল্ট এলে — USD-এর জন্য Bullish ডেটা",
-     "condition": "Actual Forecast (4.1%)-এর চেয়ে স্পষ্টভাবে কম এলে",
-     "usd_bias": "up",
-     "prob": 34.5,
-     "prob_note": null,
-     "approx": false,
+     "title": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি — বেশি সম্ভাব্য (আনুমানিক)",
+     "condition": "Actual Forecast (4.1%)-এর সমান বা খুব কাছাকাছি এলে",
+     "usd_bias": "flat",
+     "prob": null,
+     "prob_note": "এই ইভেন্টের ফলাফলের সরাসরি বাজার নেই",
+     "approx": true,
      "is_overall_top": true,
-     "note": null,
-     "why": "শ্রমবাজারের ডেটা প্রত্যাশার চেয়ে ভালো (USD-এর জন্য Bullish) → Fed-এর তাড়াহুড়ো করে রেট কাটার দরকার কমে → ইল্ড ও ডলার ওঠে।",
+     "note": "বাজার বা নাউকাস্ট নেই — শুধু ForexFactory Forecast; তাই Forecast-এর কাছাকাছি ধরা হলো, নিশ্চয়তা কম।",
+     "why": "ফলাফল প্রত্যাশার কাছাকাছি হলে বাজারে নতুন তথ্য কম — রিলিজের আগের পজিশন খুলে যাওয়াই মূল মুভ।",
      "markets": {
       "gold": {
-       "dir": "down",
-       "text": "Gold: Bearish — নিচে (আনুমানিক ০.৫–১.৫%); ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।"
+       "dir": "flat",
+       "text": "Gold: নিউট্রাল — সীমিত মুভ; রিলিজের আগের পজিশন খুলে গেলে ছোট উইক, তারপর আগের ট্রেন্ডে ফেরা।"
       },
       "btc": {
-       "dir": "down",
-       "text": "BTC: Bearish — নিচে (আনুমানিক ১–৩%); টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।"
+       "dir": "flat",
+       "text": "BTC: নিউট্রাল — দুই দিকে ছোট স্পাইক (স্টপ-হান্ট) তারপর রেঞ্জ; নিউজ-নির্ভর মুভ ফিকে হয়ে আগের ট্রেন্ড চলতে পারে।"
       },
       "crypto": {
-       "dir": "down",
-       "text": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে (আনুমানিক ২–৫%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+       "dir": "flat",
+       "text": "Altcoin: নিউট্রাল — অল্টকয়েন BTC-কে অনুসরণ করবে; ফান্ডিং/ওপেন ইন্টারেস্টই বেশি দিক ঠিক করবে।"
       },
       "forex": {
-       "dir": "up",
-       "dxy": "↑",
-       "eurusd": "↓",
-       "usdjpy": "↑",
-       "gbpusd": "↓",
-       "text": "DXY: Bullish (আনুমানিক ০.৩–০.৭%) · EUR/USD: Bearish (আনুমানিক ০.৩–০.৮%) · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+       "dir": "flat",
+       "dxy": "→",
+       "eurusd": "→",
+       "usdjpy": "→",
+       "gbpusd": "→",
+       "text": "DXY ও মেজর পেয়ার: নিউট্রাল — রেঞ্জে; প্রথম মিনিটের মুভ ফিরে আসার সম্ভাবনা বেশি।"
       },
       "indices": {
-       "dir": "down",
-       "text": "S&P 500/Nasdaq: Bearish — US 2Y/10Y ইল্ড ↑; টেক বেশি সংবেদনশীল।"
+       "dir": "flat",
+       "text": "S&P 500/Nasdaq: নিউট্রাল — ইল্ড স্থির থাকলে স্বাভাবিক সেশন-ট্রেন্ডে চলবে।"
       }
      },
      "watch": [
@@ -1316,12 +805,12 @@
     {
      "key": "above",
      "rank": 2,
-     "role": "opposite",
-     "title": "উল্টো দিকে গেলে — USD-এর জন্য Bearish ডেটা",
+     "role": "likelier_direction",
+     "title": "সারপ্রাইজ: দিক ১ — USD-এর জন্য Bearish ডেটা",
      "condition": "Actual Forecast (4.1%)-এর চেয়ে স্পষ্টভাবে বেশি এলে",
      "usd_bias": "down",
-     "prob": 31.8,
-     "prob_note": null,
+     "prob": null,
+     "prob_note": "এই ইভেন্টের ফলাফলের সরাসরি বাজার নেই",
      "approx": false,
      "is_overall_top": false,
      "note": null,
@@ -1360,42 +849,42 @@
      ]
     },
     {
-     "key": "inline",
+     "key": "below",
      "rank": 3,
-     "role": "neutral",
-     "title": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
-     "condition": "Actual Forecast (4.1%)-এর সমান বা খুব কাছাকাছি এলে",
-     "usd_bias": "flat",
-     "prob": 33.7,
-     "prob_note": null,
+     "role": "opposite_direction",
+     "title": "সারপ্রাইজ: দিক ২ — USD-এর জন্য Bullish ডেটা",
+     "condition": "Actual Forecast (4.1%)-এর চেয়ে স্পষ্টভাবে কম এলে",
+     "usd_bias": "up",
+     "prob": null,
+     "prob_note": "এই ইভেন্টের ফলাফলের সরাসরি বাজার নেই",
      "approx": false,
      "is_overall_top": false,
      "note": null,
-     "why": "ফলাফল প্রত্যাশার কাছাকাছি হলে বাজারে নতুন তথ্য কম — রিলিজের আগের পজিশন খুলে যাওয়াই মূল মুভ।",
+     "why": "শ্রমবাজারের ডেটা প্রত্যাশার চেয়ে ভালো (USD-এর জন্য Bullish) → Fed-এর তাড়াহুড়ো করে রেট কাটার দরকার কমে → ইল্ড ও ডলার ওঠে।",
      "markets": {
       "gold": {
-       "dir": "flat",
-       "text": "Gold: নিউট্রাল — সীমিত মুভ; রিলিজের আগের পজিশন খুলে গেলে ছোট উইক, তারপর আগের ট্রেন্ডে ফেরা।"
+       "dir": "down",
+       "text": "Gold: Bearish — নিচে (আনুমানিক ০.৫–১.৫%); ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।"
       },
       "btc": {
-       "dir": "flat",
-       "text": "BTC: নিউট্রাল — দুই দিকে ছোট স্পাইক (স্টপ-হান্ট) তারপর রেঞ্জ; নিউজ-নির্ভর মুভ ফিকে হয়ে আগের ট্রেন্ড চলতে পারে।"
+       "dir": "down",
+       "text": "BTC: Bearish — নিচে (আনুমানিক ১–৩%); টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।"
       },
       "crypto": {
-       "dir": "flat",
-       "text": "Altcoin: নিউট্রাল — অল্টকয়েন BTC-কে অনুসরণ করবে; ফান্ডিং/ওপেন ইন্টারেস্টই বেশি দিক ঠিক করবে।"
+       "dir": "down",
+       "text": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে (আনুমানিক ২–৫%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
       },
       "forex": {
-       "dir": "flat",
-       "dxy": "→",
-       "eurusd": "→",
-       "usdjpy": "→",
-       "gbpusd": "→",
-       "text": "DXY ও মেজর পেয়ার: নিউট্রাল — রেঞ্জে; প্রথম মিনিটের মুভ ফিরে আসার সম্ভাবনা বেশি।"
+       "dir": "up",
+       "dxy": "↑",
+       "eurusd": "↓",
+       "usdjpy": "↑",
+       "gbpusd": "↓",
+       "text": "DXY: Bullish (আনুমানিক ০.৩–০.৭%) · EUR/USD: Bearish (আনুমানিক ০.৩–০.৮%) · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
       },
       "indices": {
-       "dir": "flat",
-       "text": "S&P 500/Nasdaq: নিউট্রাল — ইল্ড স্থির থাকলে স্বাভাবিক সেশন-ট্রেন্ডে চলবে।"
+       "dir": "down",
+       "text": "S&P 500/Nasdaq: Bearish — US 2Y/10Y ইল্ড ↑; টেক বেশি সংবেদনশীল।"
       }
      },
      "watch": [
@@ -1500,7 +989,7 @@
      "kind": "consensus",
      "ok": true,
      "headline": "বাজারের সাধারণ প্রত্যাশা: 53.4",
-     "updated_at": "2026-12-04T01:55:03Z",
+     "updated_at": "2026-12-04T16:56:34Z",
      "url": "https://www.forexfactory.com/calendar?day=dec4.2026"
     }
    ],
