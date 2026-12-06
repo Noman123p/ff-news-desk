@@ -1,6 +1,4060 @@
 {
- "generated_at": "2026-12-05T20:23:40Z",
+ "generated_at": "2026-12-06T08:41:45Z",
  "today_dhaka": "2026-12-06",
- "order": [],
- "events": {}
+ "order": [
+  "d49cc63ed398",
+  "88d36bb4a809",
+  "9bf3b21cfbd9",
+  "17654e798013",
+  "1f7a0791a752",
+  "ba6a7466be4a",
+  "5244674c2054",
+  "c813dc3a3d39",
+  "43142f5f400a"
+ ],
+ "events": {
+  "d49cc63ed398": {
+   "id": "d49cc63ed398",
+   "title": "FOMC Economic Projections",
+   "currency": "USD",
+   "impact": "High",
+   "time_utc": "2026-12-09T19:00:00Z",
+   "time_special": null,
+   "category": "fed_talk",
+   "dir": 1,
+   "explainer": {
+    "key": "generic",
+    "theme": "other",
+    "name_bn": "অর্থনৈতিক ডেটা",
+    "what": "এই সূচকটির জন্য আলাদা বাংলা ব্যাখ্যা এখনো যোগ করা হয়নি — নিচে ForexFactory-এর স্পেক দেখুন।",
+    "publisher": "—",
+    "frequency": "—",
+    "why": "অর্থনৈতিক ডেটা প্রত্যাশা থেকে যত বেশি বিচ্যুত হয়, মুভ তত বড় হয়।",
+    "effect": "সাধারণত Actual > Forecast = সেই মুদ্রার জন্য Bullish (বেকারত্ব/ভাতা আবেদনের ক্ষেত্রে উল্টো)।",
+    "ff_specs": null,
+    "source_url": null
+   },
+   "data": {
+    "actual": "",
+    "forecast": "",
+    "previous": "",
+    "revision": "",
+    "abw": 0,
+    "result": null
+   },
+   "history": [],
+   "sources": [
+    {
+     "name": "Polymarket",
+     "kind": "market",
+     "ok": true,
+     "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+     "title": "Fed Decision in December?",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2026-12-10T04:59:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: 25 bps increase — ৯৭.০%",
+     "outcomes": [
+      {
+       "label": "25 bps increase",
+       "prob": 97.0,
+       "interval": null,
+       "volume": 22687631
+      },
+      {
+       "label": "No change",
+       "prob": 1.6,
+       "interval": null,
+       "volume": 28456116
+      },
+      {
+       "label": "50+ bps increase",
+       "prob": 1.1,
+       "interval": null,
+       "volume": 20156723
+      },
+      {
+       "label": "50+ bps decrease",
+       "prob": 0.1,
+       "interval": null,
+       "volume": 15380298
+      },
+      {
+       "label": "25 bps decrease",
+       "prob": 0.1,
+       "interval": null,
+       "volume": 22489213
+      }
+     ],
+     "kind_detail": null,
+     "vs_forecast": null,
+     "fed_view": {
+      "hike": 98.2,
+      "hold": 1.6,
+      "cut": 0.2
+     },
+     "low_liquidity": false,
+     "context_only": true
+    },
+    {
+     "name": "Kalshi",
+     "kind": "market",
+     "ok": true,
+     "url": "https://kalshi.com/markets/kxfeddecision",
+     "title": "Fed decision in Jan 2027?",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2027-01-27T18:59:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: Hike 25bps — ৫৬.৫%",
+     "outcomes": [
+      {
+       "label": "Hike 25bps",
+       "prob": 56.5,
+       "interval": null
+      },
+      {
+       "label": "Fed maintains rate",
+       "prob": 39.5,
+       "interval": null
+      },
+      {
+       "label": "Hike >25bps",
+       "prob": 2.5,
+       "interval": null
+      },
+      {
+       "label": "Cut >25bps",
+       "prob": 1.5,
+       "interval": null
+      },
+      {
+       "label": "Cut 25bps",
+       "prob": 1.5,
+       "interval": null
+      }
+     ],
+     "kind_detail": "buckets",
+     "vs_forecast": null,
+     "fed_view": {
+      "hike": 58.1,
+      "hold": 38.9,
+      "cut": 3.0
+     },
+     "low_liquidity": false,
+     "context_only": true
+    },
+    {
+     "name": "CME FedWatch",
+     "kind": "link",
+     "ok": false,
+     "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
+     "note": "CME সাইট অটোমেটেড অ্যাক্সেস ব্লক করে (HTTP 403); অফিসিয়াল FedWatch API পেইড। তাই সংখ্যা সরাসরি নেওয়া হয়নি — লিংকে গিয়ে মিলিয়ে নিন।"
+    }
+   ],
+   "verdict": {
+    "kind": "tone",
+    "probs": null,
+    "top": {
+     "key": "hawk",
+     "label": "USD Bullish টোন",
+     "pct": null
+    },
+    "second": null,
+    "basis": [
+     "টোনের সরাসরি কোনো বাজার নেই — রেট-মার্কেট শুধু প্রেক্ষাপট",
+     "হোল্ড প্রত্যাশা প্রবল হলে ভারসাম্যপূর্ণ টোনই স্বাভাবিক; সারপ্রাইজ হলে USD Bullish দিকের ঝুঁকি বেশি দাম পাচ্ছে"
+    ],
+    "confidence": "নিম্ন — টোনের সরাসরি বাজার নেই",
+    "context": {
+     "hike": 78.2,
+     "hold": 20.2,
+     "cut": 1.6,
+     "text": "রেট-মার্কেট প্রসঙ্গ (পরবর্তী FOMC মিটিং): হোল্ড ২০.২% · হাইক ৭৮.২% · কাট ১.৬% — এটি এই ইভেন্টের ফলাফলের সম্ভাবনা নয়, শুধু প্রেক্ষাপট।",
+     "sources": [
+      "Polymarket",
+      "Kalshi"
+     ]
+    },
+    "labels": {
+     "hawk": "USD Bullish টোন",
+     "neutral": "নিউট্রাল — ভারসাম্যপূর্ণ টোন",
+     "dove": "USD Bearish টোন"
+    },
+    "summary": "আনুমানিক ঝোঁক: USD Bullish টোন (টোনের সরাসরি বাজার নেই, % দেওয়া হচ্ছে না)"
+   },
+   "prediction": {
+    "kind": "tone",
+    "title": "FOMC Economic Projections",
+    "inputs": [
+     {
+      "name": "রেট-মার্কেট (প্রেক্ষাপট)",
+      "text": "রেট-মার্কেট প্রসঙ্গ (পরবর্তী FOMC মিটিং): হোল্ড ২০.২% · হাইক ৭৮.২% · কাট ১.৬% — এটি এই ইভেন্টের ফলাফলের সম্ভাবনা নয়, শুধু প্রেক্ষাপট।",
+      "agree": null
+     }
+    ],
+    "value_prob": null,
+    "confidence": "নিম্ন — টোনের সরাসরি বাজার নেই",
+    "value": "hawk",
+    "side": "hawk",
+    "value_text": "USD Bullish টোন",
+    "compare": "আনুমানিক — % নেই",
+    "method": "টোনের সরাসরি বাজার নেই; পরবর্তী FOMC-র রেট-মার্কেট শুধু প্রেক্ষাপট হিসেবে",
+    "headline": "সম্ভাব্য টোন: USD Bullish টোন (আনুমানিক)",
+    "usd_text": "USD-এর জন্য Bullish টোন",
+    "usd_bias": "up"
+   },
+   "scenarios": [
+    {
+     "key": "hawk",
+     "rank": 1,
+     "role": "most_likely",
+     "title": "সম্ভাব্য দিক — ঝোঁক অনুযায়ী (% নেই) — USD-এর জন্য Bullish টোন",
+     "condition": "টোন USD-এর জন্য Bullish হলে (মূল্যস্ফীতি নিয়ে উদ্বেগ, 'রেট বেশি দিন উঁচু' বা হাইকের ইঙ্গিত)",
+     "usd_bias": "up",
+     "prob": null,
+     "prob_note": "বাজারের সরাসরি সম্ভাবনা নেই",
+     "approx": true,
+     "is_overall_top": true,
+     "note": "বাজারের % নেই — Forecast/নাউকাস্টের ঝোঁক অনুযায়ী সাজানো; নিশ্চয়তা কম।",
+     "why": "ডেটা প্রত্যাশার চেয়ে ভালো → USD-এর জন্য Bullish।",
+     "markets": {
+      "gold": {
+       "dir": "down",
+       "text": "Gold: Bearish — নিচে; ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।"
+      },
+      "btc": {
+       "dir": "down",
+       "text": "BTC: Bearish — নিচে; টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।"
+      },
+      "crypto": {
+       "dir": "down",
+       "text": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে; হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "up",
+       "dxy": "↑",
+       "eurusd": "↓",
+       "usdjpy": "↑",
+       "gbpusd": "↓",
+       "text": "DXY: Bullish · EUR/USD: Bearish · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "down",
+       "text": "S&P 500/Nasdaq: Bearish — US 2Y/10Y ইল্ড ↑; টেক বেশি সংবেদনশীল।"
+      }
+     },
+     "watch": [
+      "প্রথম ১৫ মিনিটের দিক টিকে থাকে কিনা দেখুন; স্প্রেড স্বাভাবিক হওয়া পর্যন্ত অপেক্ষা করুন।"
+     ]
+    },
+    {
+     "key": "dove",
+     "rank": 2,
+     "role": "opposite",
+     "title": "উল্টো দিকে গেলে — USD-এর জন্য Bearish টোন",
+     "condition": "টোন USD-এর জন্য Bearish হলে (কাটের ইঙ্গিত, প্রবৃদ্ধি/চাকরি নিয়ে উদ্বেগ)",
+     "usd_bias": "down",
+     "prob": null,
+     "prob_note": "বাজারের সরাসরি সম্ভাবনা নেই",
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "ডেটা প্রত্যাশার চেয়ে খারাপ → USD-এর জন্য Bearish।",
+     "markets": {
+      "gold": {
+       "dir": "up",
+       "text": "Gold: Bullish — উপরে; ডলার ও ইল্ড নামলে গোল্ড সাধারণত সাপোর্ট পায়।"
+      },
+      "btc": {
+       "dir": "up",
+       "text": "BTC: Bullish — উপরে; রেট কাটের আশায় রিস্ক-অন; শর্ট স্কুইজে দ্রুত PUMP হতে পারে।"
+      },
+      "crypto": {
+       "dir": "up",
+       "text": "Altcoin: Bullish — BTC-এর চেয়ে বেশি % উঠতে পারে; হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "down",
+       "dxy": "↓",
+       "eurusd": "↑",
+       "usdjpy": "↓",
+       "gbpusd": "↑",
+       "text": "DXY: Bearish · EUR/USD: Bullish · GBP/USD: Bullish · USD/JPY: Bearish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "up",
+       "text": "S&P 500/Nasdaq: Bullish — US 2Y/10Y ইল্ড ↓ (যদি রিসেশন-ভীতি না আসে)।"
+      }
+     },
+     "watch": [
+      "প্রথম ১৫ মিনিটের দিক টিকে থাকে কিনা দেখুন; স্প্রেড স্বাভাবিক হওয়া পর্যন্ত অপেক্ষা করুন।"
+     ]
+    },
+    {
+     "key": "neutral",
+     "rank": 3,
+     "role": "neutral",
+     "title": "নিউট্রাল — ভারসাম্যপূর্ণ টোন",
+     "condition": "টোন ভারসাম্যপূর্ণ হলে — বর্তমান নীতি বহাল, নতুন কোনো ইঙ্গিত নেই",
+     "usd_bias": "flat",
+     "prob": null,
+     "prob_note": "বাজারের সরাসরি সম্ভাবনা নেই",
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "ফলাফল প্রত্যাশার কাছাকাছি হলে বাজারে নতুন তথ্য কম — রিলিজের আগের পজিশন খুলে যাওয়াই মূল মুভ।",
+     "markets": {
+      "gold": {
+       "dir": "flat",
+       "text": "Gold: নিউট্রাল — সীমিত মুভ; রিলিজের আগের পজিশন খুলে গেলে ছোট উইক, তারপর আগের ট্রেন্ডে ফেরা।"
+      },
+      "btc": {
+       "dir": "flat",
+       "text": "BTC: নিউট্রাল — দুই দিকে ছোট স্পাইক (স্টপ-হান্ট) তারপর রেঞ্জ; নিউজ-নির্ভর মুভ ফিকে হয়ে আগের ট্রেন্ড চলতে পারে।"
+      },
+      "crypto": {
+       "dir": "flat",
+       "text": "Altcoin: নিউট্রাল — অল্টকয়েন BTC-কে অনুসরণ করবে; ফান্ডিং/ওপেন ইন্টারেস্টই বেশি দিক ঠিক করবে।"
+      },
+      "forex": {
+       "dir": "flat",
+       "dxy": "→",
+       "eurusd": "→",
+       "usdjpy": "→",
+       "gbpusd": "→",
+       "text": "DXY ও মেজর পেয়ার: নিউট্রাল — রেঞ্জে; প্রথম মিনিটের মুভ ফিরে আসার সম্ভাবনা বেশি।"
+      },
+      "indices": {
+       "dir": "flat",
+       "text": "S&P 500/Nasdaq: নিউট্রাল — ইল্ড স্থির থাকলে স্বাভাবিক সেশন-ট্রেন্ডে চলবে।"
+      }
+     },
+     "watch": [
+      "প্রথম ১৫ মিনিটের দিক টিকে থাকে কিনা দেখুন; স্প্রেড স্বাভাবিক হওয়া পর্যন্ত অপেক্ষা করুন।"
+     ]
+    }
+   ],
+   "ff_url": "https://www.forexfactory.com/calendar?day=dec9.2026",
+   "disclaimer": "এটি নিয়মভিত্তিক বিশ্লেষণ ও বাজারের সম্ভাবনার সারাংশ — নিশ্চয়তা নয়। রিলিজের সময় স্প্রেড/স্লিপেজ বাড়ে; SL ছাড়া ট্রেড নয়।"
+  },
+  "88d36bb4a809": {
+   "id": "88d36bb4a809",
+   "title": "FOMC Statement",
+   "currency": "USD",
+   "impact": "High",
+   "time_utc": "2026-12-09T19:00:00Z",
+   "time_special": null,
+   "category": "fed_decision",
+   "dir": 1,
+   "explainer": {
+    "key": "fomc_statement",
+    "theme": "fed",
+    "name_bn": "FOMC স্টেটমেন্ট",
+    "what": "রেট সিদ্ধান্তের সাথে প্রকাশিত নীতি বিবৃতি — অর্থনীতির মূল্যায়ন ও ভবিষ্যৎ নির্দেশনা।",
+    "publisher": "Federal Reserve (FOMC)",
+    "frequency": "বছরে ৮ বার — রেট সিদ্ধান্তের সাথে",
+    "why": "শব্দ বদল (যেমন 'further adjustments') থেকেই বাজার পরবর্তী পদক্ষেপ পড়ে নেয়।",
+    "effect": "রেট উঁচু রাখার ভাষা = USD Bullish; রেট কাটের ভাষা = USD Bearish।",
+    "ff_specs": null,
+    "source_url": null
+   },
+   "data": {
+    "actual": "",
+    "forecast": "",
+    "previous": "",
+    "revision": "",
+    "abw": 0,
+    "result": null
+   },
+   "history": [],
+   "sources": [
+    {
+     "name": "Polymarket",
+     "kind": "market",
+     "ok": true,
+     "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+     "title": "Fed Decision in December?",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2026-12-10T04:59:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: 25 bps increase — ৯৭.০%",
+     "outcomes": [
+      {
+       "label": "25 bps increase",
+       "prob": 97.0,
+       "interval": null,
+       "volume": 22687631
+      },
+      {
+       "label": "No change",
+       "prob": 1.6,
+       "interval": null,
+       "volume": 28456116
+      },
+      {
+       "label": "50+ bps increase",
+       "prob": 1.1,
+       "interval": null,
+       "volume": 20156723
+      },
+      {
+       "label": "50+ bps decrease",
+       "prob": 0.1,
+       "interval": null,
+       "volume": 15380298
+      },
+      {
+       "label": "25 bps decrease",
+       "prob": 0.1,
+       "interval": null,
+       "volume": 22489213
+      }
+     ],
+     "kind_detail": null,
+     "vs_forecast": null,
+     "fed_view": {
+      "hike": 98.2,
+      "hold": 1.6,
+      "cut": 0.2
+     },
+     "low_liquidity": false,
+     "context_only": false
+    },
+    {
+     "name": "Kalshi",
+     "kind": "market",
+     "ok": true,
+     "url": "https://kalshi.com/markets/kxfeddecision",
+     "title": "Fed decision in Dec 2026?",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2026-12-09T18:59:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: Hike 25bps — ৯৬.৫%",
+     "outcomes": [
+      {
+       "label": "Hike 25bps",
+       "prob": 96.5,
+       "interval": null
+      },
+      {
+       "label": "Fed maintains rate",
+       "prob": 2.5,
+       "interval": null
+      },
+      {
+       "label": "Hike >25bps",
+       "prob": 1.5,
+       "interval": null
+      },
+      {
+       "label": "Cut >25bps",
+       "prob": 0.5,
+       "interval": null
+      },
+      {
+       "label": "Cut 25bps",
+       "prob": 0.5,
+       "interval": null
+      }
+     ],
+     "kind_detail": "buckets",
+     "vs_forecast": null,
+     "fed_view": {
+      "hike": 96.6,
+      "hold": 2.5,
+      "cut": 1.0
+     },
+     "low_liquidity": false,
+     "context_only": false
+    },
+    {
+     "name": "CME FedWatch",
+     "kind": "link",
+     "ok": false,
+     "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
+     "note": "CME সাইট অটোমেটেড অ্যাক্সেস ব্লক করে (HTTP 403); অফিসিয়াল FedWatch API পেইড। তাই সংখ্যা সরাসরি নেওয়া হয়নি — লিংকে গিয়ে মিলিয়ে নিন।"
+    }
+   ],
+   "verdict": {
+    "kind": "fed",
+    "probs": {
+     "hawk": 97.4,
+     "neutral": 2.0,
+     "dove": 0.6
+    },
+    "top": {
+     "key": "hawk",
+     "label": "রেট হাইক — USD Bullish",
+     "pct": 97.4
+    },
+    "second": {
+     "key": "neutral",
+     "label": "নিউট্রাল — রেট হোল্ড",
+     "pct": 2.0
+    },
+    "basis": [
+     "Polymarket + Kalshi — এই মিটিংয়ের সিদ্ধান্ত-মার্কেট"
+    ],
+    "confidence": "মাঝারি–উচ্চ",
+    "context": null,
+    "labels": {
+     "hawk": "রেট হাইক — USD Bullish",
+     "neutral": "নিউট্রাল — রেট হোল্ড",
+     "dove": "রেট কাট — USD Bearish"
+    },
+    "third": {
+     "key": "dove",
+     "label": "রেট কাট — USD Bearish",
+     "pct": 0.6
+    },
+    "total": 100.0,
+    "summary": "সবচেয়ে সম্ভাব্য: রেট হাইক — USD Bullish — ৯৭.৪%; দ্বিতীয়: নিউট্রাল — রেট হোল্ড ২.০%"
+   },
+   "prediction": {
+    "kind": "fed",
+    "title": "FOMC Statement",
+    "inputs": [
+     {
+      "name": "Polymarket",
+      "text": "সবচেয়ে সম্ভাব্য: ২৫ bps হাইক (৯৭.১%)",
+      "side": "hawk",
+      "agree": true
+     },
+     {
+      "name": "Kalshi",
+      "text": "সবচেয়ে সম্ভাব্য: ২৫ bps হাইক (৯৫.১%)",
+      "side": "hawk",
+      "agree": true
+     }
+    ],
+    "confidence": "মাঝারি–উচ্চ",
+    "value": "hike25",
+    "value_text": "২৫ bps হাইক",
+    "value_prob": 96.1,
+    "side": "hawk",
+    "compare": "রেট হাইক — USD Bullish দিকের মোট সম্ভাবনা ৯৭.৪%",
+    "method": "Kalshi/Polymarket-এর সিদ্ধান্ত-মার্কেট মিলিয়ে; CME FedWatch শুধু লিংক (সরাসরি ডেটা ব্লকড)",
+    "headline": "সম্ভাব্য: ২৫ bps হাইক — ৯৬.১%",
+    "usd_text": "USD-এর জন্য Bullish সিদ্ধান্ত",
+    "usd_bias": "up"
+   },
+   "scenarios": [
+    {
+     "key": "hawk",
+     "rank": 1,
+     "role": "most_likely",
+     "title": "সবচেয়ে সম্ভাব্য রেজাল্ট এলে — USD-এর জন্য Bullish সিদ্ধান্ত",
+     "condition": "Fed-এর সিদ্ধান্ত USD-এর জন্য Bullish হলে (হাইক, বা 'রেট বেশি দিন উঁচু' বার্তা)",
+     "usd_bias": "up",
+     "prob": 97.4,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": true,
+     "note": null,
+     "why": "Fed-এর বার্তা USD-এর জন্য Bullish — রেট বেশি দিন উঁচু থাকবে বা আরও বাড়তে পারে → ইল্ড ও ডলার ওঠে, লিকুইডিটি টাইট হওয়ার ভয়।",
+     "markets": {
+      "gold": {
+       "dir": "down",
+       "text": "Gold: Bearish — নিচে (আনুমানিক ০.৫–২%); ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।"
+      },
+      "btc": {
+       "dir": "down",
+       "text": "BTC: Bearish — নিচে (আনুমানিক ২–৫%); টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।"
+      },
+      "crypto": {
+       "dir": "down",
+       "text": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে (আনুমানিক ৩–৮%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "up",
+       "dxy": "↑",
+       "eurusd": "↓",
+       "usdjpy": "↑",
+       "gbpusd": "↓",
+       "text": "DXY: Bullish (আনুমানিক ০.৩–০.৮%) · EUR/USD: Bearish (আনুমানিক ০.৩–১%) · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "down",
+       "text": "S&P 500/Nasdaq: Bearish — US 2Y/10Y ইল্ড ↑; টেক বেশি সংবেদনশীল।"
+      }
+     },
+     "watch": [
+      "স্টেটমেন্টের শব্দ বদল (অর্থনীতির মূল্যায়ন, ভবিষ্যৎ নির্দেশনা)।",
+      "প্রেস কনফারেন্সে চেয়ারের টোন — প্রথম মুভ প্রায়ই উল্টে যায়, তাই প্রথম ৩০ মিনিট সাবধান।",
+      "ডট-প্লট থাকলে (মার্চ/জুন/সেপ্টেম্বর/ডিসেম্বর) পরের বছরের রেট পথ।",
+      "Kalshi/Polymarket ও CME FedWatch-এ পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    },
+    {
+     "key": "dove",
+     "rank": 2,
+     "role": "opposite",
+     "title": "উল্টো দিকে গেলে — USD-এর জন্য Bearish সিদ্ধান্ত",
+     "condition": "Fed-এর সিদ্ধান্ত USD-এর জন্য Bearish হলে (কাট, বা কাটের স্পষ্ট ইঙ্গিত)",
+     "usd_bias": "down",
+     "prob": 0.6,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "Fed-এর বার্তা USD-এর জন্য Bearish — রেট কাটের পথ খোলা → ইল্ড ও ডলার নামে, লিকুইডিটি বাড়ার প্রত্যাশায় ঝুঁকিপূর্ণ অ্যাসেট ওঠে।",
+     "markets": {
+      "gold": {
+       "dir": "up",
+       "text": "Gold: Bullish — উপরে (আনুমানিক ০.৫–২%); ডলার ও ইল্ড নামলে গোল্ড সাধারণত সাপোর্ট পায়।"
+      },
+      "btc": {
+       "dir": "up",
+       "text": "BTC: Bullish — উপরে (আনুমানিক ২–৫%); রেট কাটের আশায় রিস্ক-অন; শর্ট স্কুইজে দ্রুত PUMP হতে পারে।"
+      },
+      "crypto": {
+       "dir": "up",
+       "text": "Altcoin: Bullish — BTC-এর চেয়ে বেশি % উঠতে পারে (আনুমানিক ৩–৮%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "down",
+       "dxy": "↓",
+       "eurusd": "↑",
+       "usdjpy": "↓",
+       "gbpusd": "↑",
+       "text": "DXY: Bearish (আনুমানিক ০.৩–০.৮%) · EUR/USD: Bullish (আনুমানিক ০.৩–১%) · GBP/USD: Bullish · USD/JPY: Bearish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "up",
+       "text": "S&P 500/Nasdaq: Bullish — US 2Y/10Y ইল্ড ↓ (যদি রিসেশন-ভীতি না আসে)।"
+      }
+     },
+     "watch": [
+      "স্টেটমেন্টের শব্দ বদল (অর্থনীতির মূল্যায়ন, ভবিষ্যৎ নির্দেশনা)।",
+      "প্রেস কনফারেন্সে চেয়ারের টোন — প্রথম মুভ প্রায়ই উল্টে যায়, তাই প্রথম ৩০ মিনিট সাবধান।",
+      "ডট-প্লট থাকলে (মার্চ/জুন/সেপ্টেম্বর/ডিসেম্বর) পরের বছরের রেট পথ।",
+      "Kalshi/Polymarket ও CME FedWatch-এ পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    },
+    {
+     "key": "neutral",
+     "rank": 3,
+     "role": "neutral",
+     "title": "নিউট্রাল — হোল্ড/প্রত্যাশিত বার্তা",
+     "condition": "হোল্ড + প্রত্যাশিত/নিরপেক্ষ ভাষা হলে",
+     "usd_bias": "flat",
+     "prob": 2.0,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "ফলাফল প্রত্যাশার কাছাকাছি হলে বাজারে নতুন তথ্য কম — রিলিজের আগের পজিশন খুলে যাওয়াই মূল মুভ।",
+     "markets": {
+      "gold": {
+       "dir": "flat",
+       "text": "Gold: নিউট্রাল — সীমিত মুভ; রিলিজের আগের পজিশন খুলে গেলে ছোট উইক, তারপর আগের ট্রেন্ডে ফেরা।"
+      },
+      "btc": {
+       "dir": "flat",
+       "text": "BTC: নিউট্রাল — দুই দিকে ছোট স্পাইক (স্টপ-হান্ট) তারপর রেঞ্জ; নিউজ-নির্ভর মুভ ফিকে হয়ে আগের ট্রেন্ড চলতে পারে।"
+      },
+      "crypto": {
+       "dir": "flat",
+       "text": "Altcoin: নিউট্রাল — অল্টকয়েন BTC-কে অনুসরণ করবে; ফান্ডিং/ওপেন ইন্টারেস্টই বেশি দিক ঠিক করবে।"
+      },
+      "forex": {
+       "dir": "flat",
+       "dxy": "→",
+       "eurusd": "→",
+       "usdjpy": "→",
+       "gbpusd": "→",
+       "text": "DXY ও মেজর পেয়ার: নিউট্রাল — রেঞ্জে; প্রথম মিনিটের মুভ ফিরে আসার সম্ভাবনা বেশি।"
+      },
+      "indices": {
+       "dir": "flat",
+       "text": "S&P 500/Nasdaq: নিউট্রাল — ইল্ড স্থির থাকলে স্বাভাবিক সেশন-ট্রেন্ডে চলবে।"
+      }
+     },
+     "watch": [
+      "স্টেটমেন্টের শব্দ বদল (অর্থনীতির মূল্যায়ন, ভবিষ্যৎ নির্দেশনা)।",
+      "প্রেস কনফারেন্সে চেয়ারের টোন — প্রথম মুভ প্রায়ই উল্টে যায়, তাই প্রথম ৩০ মিনিট সাবধান।",
+      "ডট-প্লট থাকলে (মার্চ/জুন/সেপ্টেম্বর/ডিসেম্বর) পরের বছরের রেট পথ।",
+      "Kalshi/Polymarket ও CME FedWatch-এ পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    }
+   ],
+   "ff_url": "https://www.forexfactory.com/calendar?day=dec9.2026",
+   "disclaimer": "এটি নিয়মভিত্তিক বিশ্লেষণ ও বাজারের সম্ভাবনার সারাংশ — নিশ্চয়তা নয়। রিলিজের সময় স্প্রেড/স্লিপেজ বাড়ে; SL ছাড়া ট্রেড নয়।"
+  },
+  "9bf3b21cfbd9": {
+   "id": "9bf3b21cfbd9",
+   "title": "Federal Funds Rate",
+   "currency": "USD",
+   "impact": "High",
+   "time_utc": "2026-12-09T19:00:00Z",
+   "time_special": null,
+   "category": "fed_decision",
+   "dir": 1,
+   "explainer": {
+    "key": "fed_rate",
+    "theme": "fed",
+    "name_bn": "Fed-এর সুদের হার সিদ্ধান্ত",
+    "what": "FOMC ব্যাংকগুলোর রাতারাতি ধারের লক্ষ্য সুদের হার (fed funds target range) নির্ধারণ করে।",
+    "publisher": "Federal Reserve — Federal Open Market Committee (FOMC)",
+    "frequency": "বছরে ৮ বার (প্রতি ~৬ সপ্তাহে)",
+    "why": "সব অ্যাসেটের দামের ভিত্তি এই হার। সাধারণত সিদ্ধান্ত আগেই বাজারে দামে থাকে — তাই আসল মুভ আসে সারপ্রাইজ, স্টেটমেন্টের ভাষা, ডট-প্লট ও প্রেস কনফারেন্স থেকে।",
+    "effect": "প্রত্যাশার চেয়ে বেশি হাইক/কম কাট = USD Bullish; উল্টোটা হলে USD Bearish।",
+    "ff_specs": null,
+    "source_url": null
+   },
+   "data": {
+    "actual": "",
+    "forecast": "4.25%",
+    "previous": "4.00%",
+    "revision": "",
+    "abw": 0,
+    "result": null
+   },
+   "history": [
+    {
+     "date": "2026-10-29",
+     "actual": "4.00%",
+     "forecast": "4.00%",
+     "previous": "4.00%",
+     "abw": 0
+    },
+    {
+     "date": "2026-09-17",
+     "actual": "4.00%",
+     "forecast": "4.00%",
+     "previous": "3.75%",
+     "abw": 0
+    },
+    {
+     "date": "2026-07-30",
+     "actual": "3.75%",
+     "forecast": "3.75%",
+     "previous": "3.75%",
+     "abw": 0
+    },
+    {
+     "date": "2026-06-18",
+     "actual": "3.75%",
+     "forecast": "3.75%",
+     "previous": "3.75%",
+     "abw": 0
+    },
+    {
+     "date": "2026-04-30",
+     "actual": "3.75%",
+     "forecast": "3.75%",
+     "previous": "3.75%",
+     "abw": 0
+    },
+    {
+     "date": "2026-03-19",
+     "actual": "3.75%",
+     "forecast": "3.75%",
+     "previous": "3.75%",
+     "abw": 0
+    }
+   ],
+   "sources": [
+    {
+     "name": "Polymarket",
+     "kind": "market",
+     "ok": true,
+     "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+     "title": "Fed Decision in December?",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2026-12-10T04:59:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: 25 bps increase — ৯৭.০%",
+     "outcomes": [
+      {
+       "label": "25 bps increase",
+       "prob": 97.0,
+       "interval": null,
+       "volume": 22687631
+      },
+      {
+       "label": "No change",
+       "prob": 1.6,
+       "interval": null,
+       "volume": 28456116
+      },
+      {
+       "label": "50+ bps increase",
+       "prob": 1.1,
+       "interval": null,
+       "volume": 20156723
+      },
+      {
+       "label": "50+ bps decrease",
+       "prob": 0.1,
+       "interval": null,
+       "volume": 15380298
+      },
+      {
+       "label": "25 bps decrease",
+       "prob": 0.1,
+       "interval": null,
+       "volume": 22489213
+      }
+     ],
+     "kind_detail": null,
+     "vs_forecast": null,
+     "fed_view": {
+      "hike": 98.2,
+      "hold": 1.6,
+      "cut": 0.2
+     },
+     "low_liquidity": false,
+     "context_only": false
+    },
+    {
+     "name": "Kalshi",
+     "kind": "market",
+     "ok": true,
+     "url": "https://kalshi.com/markets/kxfeddecision",
+     "title": "Fed decision in Dec 2026?",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2026-12-09T18:59:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: Hike 25bps — ৯৬.৫%",
+     "outcomes": [
+      {
+       "label": "Hike 25bps",
+       "prob": 96.5,
+       "interval": null
+      },
+      {
+       "label": "Fed maintains rate",
+       "prob": 2.5,
+       "interval": null
+      },
+      {
+       "label": "Hike >25bps",
+       "prob": 1.5,
+       "interval": null
+      },
+      {
+       "label": "Cut >25bps",
+       "prob": 0.5,
+       "interval": null
+      },
+      {
+       "label": "Cut 25bps",
+       "prob": 0.5,
+       "interval": null
+      }
+     ],
+     "kind_detail": "buckets",
+     "vs_forecast": null,
+     "fed_view": {
+      "hike": 96.6,
+      "hold": 2.5,
+      "cut": 1.0
+     },
+     "low_liquidity": false,
+     "context_only": false
+    },
+    {
+     "name": "CME FedWatch",
+     "kind": "link",
+     "ok": false,
+     "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
+     "note": "CME সাইট অটোমেটেড অ্যাক্সেস ব্লক করে (HTTP 403); অফিসিয়াল FedWatch API পেইড। তাই সংখ্যা সরাসরি নেওয়া হয়নি — লিংকে গিয়ে মিলিয়ে নিন।"
+    },
+    {
+     "name": "ForexFactory Forecast (কনসেনসাস)",
+     "kind": "consensus",
+     "ok": true,
+     "headline": "বাজারের সাধারণ প্রত্যাশা: 4.25%",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "url": "https://www.forexfactory.com/calendar?day=dec9.2026"
+    }
+   ],
+   "verdict": {
+    "kind": "fed",
+    "probs": {
+     "hawk": 97.4,
+     "neutral": 2.0,
+     "dove": 0.6
+    },
+    "top": {
+     "key": "hawk",
+     "label": "রেট হাইক — USD Bullish",
+     "pct": 97.4
+    },
+    "second": {
+     "key": "neutral",
+     "label": "নিউট্রাল — রেট হোল্ড",
+     "pct": 2.0
+    },
+    "basis": [
+     "Polymarket + Kalshi — এই মিটিংয়ের সিদ্ধান্ত-মার্কেট"
+    ],
+    "confidence": "মাঝারি–উচ্চ",
+    "context": null,
+    "labels": {
+     "hawk": "রেট হাইক — USD Bullish",
+     "neutral": "নিউট্রাল — রেট হোল্ড",
+     "dove": "রেট কাট — USD Bearish"
+    },
+    "third": {
+     "key": "dove",
+     "label": "রেট কাট — USD Bearish",
+     "pct": 0.6
+    },
+    "total": 100.0,
+    "summary": "সবচেয়ে সম্ভাব্য: রেট হাইক — USD Bullish — ৯৭.৪%; দ্বিতীয়: নিউট্রাল — রেট হোল্ড ২.০%"
+   },
+   "prediction": {
+    "kind": "fed",
+    "title": "Federal Funds Rate",
+    "inputs": [
+     {
+      "name": "Polymarket",
+      "text": "সবচেয়ে সম্ভাব্য: ২৫ bps হাইক (৯৭.১%)",
+      "side": "hawk",
+      "agree": true
+     },
+     {
+      "name": "Kalshi",
+      "text": "সবচেয়ে সম্ভাব্য: ২৫ bps হাইক (৯৫.১%)",
+      "side": "hawk",
+      "agree": true
+     }
+    ],
+    "confidence": "মাঝারি–উচ্চ",
+    "value": "hike25",
+    "value_text": "২৫ bps হাইক",
+    "value_prob": 96.1,
+    "side": "hawk",
+    "compare": "রেট হাইক — USD Bullish দিকের মোট সম্ভাবনা ৯৭.৪%",
+    "method": "Kalshi/Polymarket-এর সিদ্ধান্ত-মার্কেট মিলিয়ে; CME FedWatch শুধু লিংক (সরাসরি ডেটা ব্লকড)",
+    "headline": "সম্ভাব্য: ২৫ bps হাইক — ৯৬.১%",
+    "usd_text": "USD-এর জন্য Bullish সিদ্ধান্ত",
+    "usd_bias": "up"
+   },
+   "scenarios": [
+    {
+     "key": "hawk",
+     "rank": 1,
+     "role": "most_likely",
+     "title": "সবচেয়ে সম্ভাব্য রেজাল্ট এলে — USD-এর জন্য Bullish সিদ্ধান্ত",
+     "condition": "Fed-এর সিদ্ধান্ত USD-এর জন্য Bullish হলে (হাইক, বা 'রেট বেশি দিন উঁচু' বার্তা)",
+     "usd_bias": "up",
+     "prob": 97.4,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": true,
+     "note": null,
+     "why": "Fed-এর বার্তা USD-এর জন্য Bullish — রেট বেশি দিন উঁচু থাকবে বা আরও বাড়তে পারে → ইল্ড ও ডলার ওঠে, লিকুইডিটি টাইট হওয়ার ভয়।",
+     "markets": {
+      "gold": {
+       "dir": "down",
+       "text": "Gold: Bearish — নিচে (আনুমানিক ০.৫–২%); ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।"
+      },
+      "btc": {
+       "dir": "down",
+       "text": "BTC: Bearish — নিচে (আনুমানিক ২–৫%); টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।"
+      },
+      "crypto": {
+       "dir": "down",
+       "text": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে (আনুমানিক ৩–৮%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "up",
+       "dxy": "↑",
+       "eurusd": "↓",
+       "usdjpy": "↑",
+       "gbpusd": "↓",
+       "text": "DXY: Bullish (আনুমানিক ০.৩–০.৮%) · EUR/USD: Bearish (আনুমানিক ০.৩–১%) · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "down",
+       "text": "S&P 500/Nasdaq: Bearish — US 2Y/10Y ইল্ড ↑; টেক বেশি সংবেদনশীল।"
+      }
+     },
+     "watch": [
+      "স্টেটমেন্টের শব্দ বদল (অর্থনীতির মূল্যায়ন, ভবিষ্যৎ নির্দেশনা)।",
+      "প্রেস কনফারেন্সে চেয়ারের টোন — প্রথম মুভ প্রায়ই উল্টে যায়, তাই প্রথম ৩০ মিনিট সাবধান।",
+      "ডট-প্লট থাকলে (মার্চ/জুন/সেপ্টেম্বর/ডিসেম্বর) পরের বছরের রেট পথ।",
+      "Kalshi/Polymarket ও CME FedWatch-এ পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    },
+    {
+     "key": "dove",
+     "rank": 2,
+     "role": "opposite",
+     "title": "উল্টো দিকে গেলে — USD-এর জন্য Bearish সিদ্ধান্ত",
+     "condition": "Fed-এর সিদ্ধান্ত USD-এর জন্য Bearish হলে (কাট, বা কাটের স্পষ্ট ইঙ্গিত)",
+     "usd_bias": "down",
+     "prob": 0.6,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "Fed-এর বার্তা USD-এর জন্য Bearish — রেট কাটের পথ খোলা → ইল্ড ও ডলার নামে, লিকুইডিটি বাড়ার প্রত্যাশায় ঝুঁকিপূর্ণ অ্যাসেট ওঠে।",
+     "markets": {
+      "gold": {
+       "dir": "up",
+       "text": "Gold: Bullish — উপরে (আনুমানিক ০.৫–২%); ডলার ও ইল্ড নামলে গোল্ড সাধারণত সাপোর্ট পায়।"
+      },
+      "btc": {
+       "dir": "up",
+       "text": "BTC: Bullish — উপরে (আনুমানিক ২–৫%); রেট কাটের আশায় রিস্ক-অন; শর্ট স্কুইজে দ্রুত PUMP হতে পারে।"
+      },
+      "crypto": {
+       "dir": "up",
+       "text": "Altcoin: Bullish — BTC-এর চেয়ে বেশি % উঠতে পারে (আনুমানিক ৩–৮%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "down",
+       "dxy": "↓",
+       "eurusd": "↑",
+       "usdjpy": "↓",
+       "gbpusd": "↑",
+       "text": "DXY: Bearish (আনুমানিক ০.৩–০.৮%) · EUR/USD: Bullish (আনুমানিক ০.৩–১%) · GBP/USD: Bullish · USD/JPY: Bearish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "up",
+       "text": "S&P 500/Nasdaq: Bullish — US 2Y/10Y ইল্ড ↓ (যদি রিসেশন-ভীতি না আসে)।"
+      }
+     },
+     "watch": [
+      "স্টেটমেন্টের শব্দ বদল (অর্থনীতির মূল্যায়ন, ভবিষ্যৎ নির্দেশনা)।",
+      "প্রেস কনফারেন্সে চেয়ারের টোন — প্রথম মুভ প্রায়ই উল্টে যায়, তাই প্রথম ৩০ মিনিট সাবধান।",
+      "ডট-প্লট থাকলে (মার্চ/জুন/সেপ্টেম্বর/ডিসেম্বর) পরের বছরের রেট পথ।",
+      "Kalshi/Polymarket ও CME FedWatch-এ পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    },
+    {
+     "key": "neutral",
+     "rank": 3,
+     "role": "neutral",
+     "title": "নিউট্রাল — হোল্ড/প্রত্যাশিত বার্তা",
+     "condition": "হোল্ড + প্রত্যাশিত/নিরপেক্ষ ভাষা হলে",
+     "usd_bias": "flat",
+     "prob": 2.0,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "ফলাফল প্রত্যাশার কাছাকাছি হলে বাজারে নতুন তথ্য কম — রিলিজের আগের পজিশন খুলে যাওয়াই মূল মুভ।",
+     "markets": {
+      "gold": {
+       "dir": "flat",
+       "text": "Gold: নিউট্রাল — সীমিত মুভ; রিলিজের আগের পজিশন খুলে গেলে ছোট উইক, তারপর আগের ট্রেন্ডে ফেরা।"
+      },
+      "btc": {
+       "dir": "flat",
+       "text": "BTC: নিউট্রাল — দুই দিকে ছোট স্পাইক (স্টপ-হান্ট) তারপর রেঞ্জ; নিউজ-নির্ভর মুভ ফিকে হয়ে আগের ট্রেন্ড চলতে পারে।"
+      },
+      "crypto": {
+       "dir": "flat",
+       "text": "Altcoin: নিউট্রাল — অল্টকয়েন BTC-কে অনুসরণ করবে; ফান্ডিং/ওপেন ইন্টারেস্টই বেশি দিক ঠিক করবে।"
+      },
+      "forex": {
+       "dir": "flat",
+       "dxy": "→",
+       "eurusd": "→",
+       "usdjpy": "→",
+       "gbpusd": "→",
+       "text": "DXY ও মেজর পেয়ার: নিউট্রাল — রেঞ্জে; প্রথম মিনিটের মুভ ফিরে আসার সম্ভাবনা বেশি।"
+      },
+      "indices": {
+       "dir": "flat",
+       "text": "S&P 500/Nasdaq: নিউট্রাল — ইল্ড স্থির থাকলে স্বাভাবিক সেশন-ট্রেন্ডে চলবে।"
+      }
+     },
+     "watch": [
+      "স্টেটমেন্টের শব্দ বদল (অর্থনীতির মূল্যায়ন, ভবিষ্যৎ নির্দেশনা)।",
+      "প্রেস কনফারেন্সে চেয়ারের টোন — প্রথম মুভ প্রায়ই উল্টে যায়, তাই প্রথম ৩০ মিনিট সাবধান।",
+      "ডট-প্লট থাকলে (মার্চ/জুন/সেপ্টেম্বর/ডিসেম্বর) পরের বছরের রেট পথ।",
+      "Kalshi/Polymarket ও CME FedWatch-এ পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    }
+   ],
+   "ff_url": "https://www.forexfactory.com/calendar?day=dec9.2026",
+   "disclaimer": "এটি নিয়মভিত্তিক বিশ্লেষণ ও বাজারের সম্ভাবনার সারাংশ — নিশ্চয়তা নয়। রিলিজের সময় স্প্রেড/স্লিপেজ বাড়ে; SL ছাড়া ট্রেড নয়।"
+  },
+  "17654e798013": {
+   "id": "17654e798013",
+   "title": "FOMC Press Conference",
+   "currency": "USD",
+   "impact": "High",
+   "time_utc": "2026-12-09T19:30:00Z",
+   "time_special": null,
+   "category": "fed_decision",
+   "dir": 1,
+   "explainer": {
+    "key": "fomc_press",
+    "theme": "fed",
+    "name_bn": "FOMC প্রেস কনফারেন্স",
+    "what": "রেট সিদ্ধান্তের ৩০ মিনিট পর Fed চেয়ারের সংবাদ সম্মেলন।",
+    "publisher": "Federal Reserve",
+    "frequency": "বছরে ৮ বার",
+    "why": "প্রশ্নোত্তরে চেয়ারের ইঙ্গিত প্রায়ই স্টেটমেন্টের চেয়েও বড় মুভ আনে; প্রথম মুভ রিভার্স হওয়া সাধারণ।",
+    "effect": "রেট উঁচু রাখার ইঙ্গিত = USD Bullish; কাটের ইঙ্গিত = USD Bearish।",
+    "ff_specs": null,
+    "source_url": null
+   },
+   "data": {
+    "actual": "",
+    "forecast": "",
+    "previous": "",
+    "revision": "",
+    "abw": 0,
+    "result": null
+   },
+   "history": [],
+   "sources": [
+    {
+     "name": "Polymarket",
+     "kind": "market",
+     "ok": true,
+     "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+     "title": "Fed Decision in December?",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2026-12-10T04:59:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: 25 bps increase — ৯৭.০%",
+     "outcomes": [
+      {
+       "label": "25 bps increase",
+       "prob": 97.0,
+       "interval": null,
+       "volume": 22687631
+      },
+      {
+       "label": "No change",
+       "prob": 1.6,
+       "interval": null,
+       "volume": 28456116
+      },
+      {
+       "label": "50+ bps increase",
+       "prob": 1.1,
+       "interval": null,
+       "volume": 20156723
+      },
+      {
+       "label": "50+ bps decrease",
+       "prob": 0.1,
+       "interval": null,
+       "volume": 15380298
+      },
+      {
+       "label": "25 bps decrease",
+       "prob": 0.1,
+       "interval": null,
+       "volume": 22489213
+      }
+     ],
+     "kind_detail": null,
+     "vs_forecast": null,
+     "fed_view": {
+      "hike": 98.2,
+      "hold": 1.6,
+      "cut": 0.2
+     },
+     "low_liquidity": false,
+     "context_only": false
+    },
+    {
+     "name": "Kalshi",
+     "kind": "market",
+     "ok": true,
+     "url": "https://kalshi.com/markets/kxfeddecision",
+     "title": "Fed decision in Dec 2026?",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2026-12-09T18:59:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: Hike 25bps — ৯৬.৫%",
+     "outcomes": [
+      {
+       "label": "Hike 25bps",
+       "prob": 96.5,
+       "interval": null
+      },
+      {
+       "label": "Fed maintains rate",
+       "prob": 2.5,
+       "interval": null
+      },
+      {
+       "label": "Hike >25bps",
+       "prob": 1.5,
+       "interval": null
+      },
+      {
+       "label": "Cut >25bps",
+       "prob": 0.5,
+       "interval": null
+      },
+      {
+       "label": "Cut 25bps",
+       "prob": 0.5,
+       "interval": null
+      }
+     ],
+     "kind_detail": "buckets",
+     "vs_forecast": null,
+     "fed_view": {
+      "hike": 96.6,
+      "hold": 2.5,
+      "cut": 1.0
+     },
+     "low_liquidity": false,
+     "context_only": false
+    },
+    {
+     "name": "CME FedWatch",
+     "kind": "link",
+     "ok": false,
+     "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
+     "note": "CME সাইট অটোমেটেড অ্যাক্সেস ব্লক করে (HTTP 403); অফিসিয়াল FedWatch API পেইড। তাই সংখ্যা সরাসরি নেওয়া হয়নি — লিংকে গিয়ে মিলিয়ে নিন।"
+    }
+   ],
+   "verdict": {
+    "kind": "fed",
+    "probs": {
+     "hawk": 97.4,
+     "neutral": 2.0,
+     "dove": 0.6
+    },
+    "top": {
+     "key": "hawk",
+     "label": "রেট হাইক — USD Bullish",
+     "pct": 97.4
+    },
+    "second": {
+     "key": "neutral",
+     "label": "নিউট্রাল — রেট হোল্ড",
+     "pct": 2.0
+    },
+    "basis": [
+     "Polymarket + Kalshi — এই মিটিংয়ের সিদ্ধান্ত-মার্কেট"
+    ],
+    "confidence": "মাঝারি–উচ্চ",
+    "context": null,
+    "labels": {
+     "hawk": "রেট হাইক — USD Bullish",
+     "neutral": "নিউট্রাল — রেট হোল্ড",
+     "dove": "রেট কাট — USD Bearish"
+    },
+    "third": {
+     "key": "dove",
+     "label": "রেট কাট — USD Bearish",
+     "pct": 0.6
+    },
+    "total": 100.0,
+    "summary": "সবচেয়ে সম্ভাব্য: রেট হাইক — USD Bullish — ৯৭.৪%; দ্বিতীয়: নিউট্রাল — রেট হোল্ড ২.০%"
+   },
+   "prediction": {
+    "kind": "fed",
+    "title": "FOMC Press Conference",
+    "inputs": [
+     {
+      "name": "Polymarket",
+      "text": "সবচেয়ে সম্ভাব্য: ২৫ bps হাইক (৯৭.১%)",
+      "side": "hawk",
+      "agree": true
+     },
+     {
+      "name": "Kalshi",
+      "text": "সবচেয়ে সম্ভাব্য: ২৫ bps হাইক (৯৫.১%)",
+      "side": "hawk",
+      "agree": true
+     }
+    ],
+    "confidence": "মাঝারি–উচ্চ",
+    "value": "hike25",
+    "value_text": "২৫ bps হাইক",
+    "value_prob": 96.1,
+    "side": "hawk",
+    "compare": "রেট হাইক — USD Bullish দিকের মোট সম্ভাবনা ৯৭.৪%",
+    "method": "Kalshi/Polymarket-এর সিদ্ধান্ত-মার্কেট মিলিয়ে; CME FedWatch শুধু লিংক (সরাসরি ডেটা ব্লকড)",
+    "headline": "সম্ভাব্য: ২৫ bps হাইক — ৯৬.১%",
+    "usd_text": "USD-এর জন্য Bullish সিদ্ধান্ত",
+    "usd_bias": "up"
+   },
+   "scenarios": [
+    {
+     "key": "hawk",
+     "rank": 1,
+     "role": "most_likely",
+     "title": "সবচেয়ে সম্ভাব্য রেজাল্ট এলে — USD-এর জন্য Bullish সিদ্ধান্ত",
+     "condition": "Fed-এর সিদ্ধান্ত USD-এর জন্য Bullish হলে (হাইক, বা 'রেট বেশি দিন উঁচু' বার্তা)",
+     "usd_bias": "up",
+     "prob": 97.4,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": true,
+     "note": null,
+     "why": "Fed-এর বার্তা USD-এর জন্য Bullish — রেট বেশি দিন উঁচু থাকবে বা আরও বাড়তে পারে → ইল্ড ও ডলার ওঠে, লিকুইডিটি টাইট হওয়ার ভয়।",
+     "markets": {
+      "gold": {
+       "dir": "down",
+       "text": "Gold: Bearish — নিচে (আনুমানিক ০.৫–২%); ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।"
+      },
+      "btc": {
+       "dir": "down",
+       "text": "BTC: Bearish — নিচে (আনুমানিক ২–৫%); টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।"
+      },
+      "crypto": {
+       "dir": "down",
+       "text": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে (আনুমানিক ৩–৮%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "up",
+       "dxy": "↑",
+       "eurusd": "↓",
+       "usdjpy": "↑",
+       "gbpusd": "↓",
+       "text": "DXY: Bullish (আনুমানিক ০.৩–০.৮%) · EUR/USD: Bearish (আনুমানিক ০.৩–১%) · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "down",
+       "text": "S&P 500/Nasdaq: Bearish — US 2Y/10Y ইল্ড ↑; টেক বেশি সংবেদনশীল।"
+      }
+     },
+     "watch": [
+      "স্টেটমেন্টের শব্দ বদল (অর্থনীতির মূল্যায়ন, ভবিষ্যৎ নির্দেশনা)।",
+      "প্রেস কনফারেন্সে চেয়ারের টোন — প্রথম মুভ প্রায়ই উল্টে যায়, তাই প্রথম ৩০ মিনিট সাবধান।",
+      "ডট-প্লট থাকলে (মার্চ/জুন/সেপ্টেম্বর/ডিসেম্বর) পরের বছরের রেট পথ।",
+      "Kalshi/Polymarket ও CME FedWatch-এ পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    },
+    {
+     "key": "dove",
+     "rank": 2,
+     "role": "opposite",
+     "title": "উল্টো দিকে গেলে — USD-এর জন্য Bearish সিদ্ধান্ত",
+     "condition": "Fed-এর সিদ্ধান্ত USD-এর জন্য Bearish হলে (কাট, বা কাটের স্পষ্ট ইঙ্গিত)",
+     "usd_bias": "down",
+     "prob": 0.6,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "Fed-এর বার্তা USD-এর জন্য Bearish — রেট কাটের পথ খোলা → ইল্ড ও ডলার নামে, লিকুইডিটি বাড়ার প্রত্যাশায় ঝুঁকিপূর্ণ অ্যাসেট ওঠে।",
+     "markets": {
+      "gold": {
+       "dir": "up",
+       "text": "Gold: Bullish — উপরে (আনুমানিক ০.৫–২%); ডলার ও ইল্ড নামলে গোল্ড সাধারণত সাপোর্ট পায়।"
+      },
+      "btc": {
+       "dir": "up",
+       "text": "BTC: Bullish — উপরে (আনুমানিক ২–৫%); রেট কাটের আশায় রিস্ক-অন; শর্ট স্কুইজে দ্রুত PUMP হতে পারে।"
+      },
+      "crypto": {
+       "dir": "up",
+       "text": "Altcoin: Bullish — BTC-এর চেয়ে বেশি % উঠতে পারে (আনুমানিক ৩–৮%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "down",
+       "dxy": "↓",
+       "eurusd": "↑",
+       "usdjpy": "↓",
+       "gbpusd": "↑",
+       "text": "DXY: Bearish (আনুমানিক ০.৩–০.৮%) · EUR/USD: Bullish (আনুমানিক ০.৩–১%) · GBP/USD: Bullish · USD/JPY: Bearish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "up",
+       "text": "S&P 500/Nasdaq: Bullish — US 2Y/10Y ইল্ড ↓ (যদি রিসেশন-ভীতি না আসে)।"
+      }
+     },
+     "watch": [
+      "স্টেটমেন্টের শব্দ বদল (অর্থনীতির মূল্যায়ন, ভবিষ্যৎ নির্দেশনা)।",
+      "প্রেস কনফারেন্সে চেয়ারের টোন — প্রথম মুভ প্রায়ই উল্টে যায়, তাই প্রথম ৩০ মিনিট সাবধান।",
+      "ডট-প্লট থাকলে (মার্চ/জুন/সেপ্টেম্বর/ডিসেম্বর) পরের বছরের রেট পথ।",
+      "Kalshi/Polymarket ও CME FedWatch-এ পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    },
+    {
+     "key": "neutral",
+     "rank": 3,
+     "role": "neutral",
+     "title": "নিউট্রাল — হোল্ড/প্রত্যাশিত বার্তা",
+     "condition": "হোল্ড + প্রত্যাশিত/নিরপেক্ষ ভাষা হলে",
+     "usd_bias": "flat",
+     "prob": 2.0,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "ফলাফল প্রত্যাশার কাছাকাছি হলে বাজারে নতুন তথ্য কম — রিলিজের আগের পজিশন খুলে যাওয়াই মূল মুভ।",
+     "markets": {
+      "gold": {
+       "dir": "flat",
+       "text": "Gold: নিউট্রাল — সীমিত মুভ; রিলিজের আগের পজিশন খুলে গেলে ছোট উইক, তারপর আগের ট্রেন্ডে ফেরা।"
+      },
+      "btc": {
+       "dir": "flat",
+       "text": "BTC: নিউট্রাল — দুই দিকে ছোট স্পাইক (স্টপ-হান্ট) তারপর রেঞ্জ; নিউজ-নির্ভর মুভ ফিকে হয়ে আগের ট্রেন্ড চলতে পারে।"
+      },
+      "crypto": {
+       "dir": "flat",
+       "text": "Altcoin: নিউট্রাল — অল্টকয়েন BTC-কে অনুসরণ করবে; ফান্ডিং/ওপেন ইন্টারেস্টই বেশি দিক ঠিক করবে।"
+      },
+      "forex": {
+       "dir": "flat",
+       "dxy": "→",
+       "eurusd": "→",
+       "usdjpy": "→",
+       "gbpusd": "→",
+       "text": "DXY ও মেজর পেয়ার: নিউট্রাল — রেঞ্জে; প্রথম মিনিটের মুভ ফিরে আসার সম্ভাবনা বেশি।"
+      },
+      "indices": {
+       "dir": "flat",
+       "text": "S&P 500/Nasdaq: নিউট্রাল — ইল্ড স্থির থাকলে স্বাভাবিক সেশন-ট্রেন্ডে চলবে।"
+      }
+     },
+     "watch": [
+      "স্টেটমেন্টের শব্দ বদল (অর্থনীতির মূল্যায়ন, ভবিষ্যৎ নির্দেশনা)।",
+      "প্রেস কনফারেন্সে চেয়ারের টোন — প্রথম মুভ প্রায়ই উল্টে যায়, তাই প্রথম ৩০ মিনিট সাবধান।",
+      "ডট-প্লট থাকলে (মার্চ/জুন/সেপ্টেম্বর/ডিসেম্বর) পরের বছরের রেট পথ।",
+      "Kalshi/Polymarket ও CME FedWatch-এ পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    }
+   ],
+   "ff_url": "https://www.forexfactory.com/calendar?day=dec9.2026",
+   "disclaimer": "এটি নিয়মভিত্তিক বিশ্লেষণ ও বাজারের সম্ভাবনার সারাংশ — নিশ্চয়তা নয়। রিলিজের সময় স্প্রেড/স্লিপেজ বাড়ে; SL ছাড়া ট্রেড নয়।"
+  },
+  "1f7a0791a752": {
+   "id": "1f7a0791a752",
+   "title": "CPI m/m",
+   "currency": "USD",
+   "impact": "High",
+   "time_utc": "2026-12-10T13:30:00Z",
+   "time_special": null,
+   "category": "cpi_mom",
+   "dir": 1,
+   "explainer": {
+    "key": "cpi",
+    "theme": "inflation",
+    "name_bn": "ভোক্তা মূল্যসূচক (CPI)",
+    "what": "গৃহস্থালির কেনা পণ্য ও সেবার (খাদ্য, জ্বালানি, ভাড়া, পরিবহন ইত্যাদি) গড় দামের পরিবর্তন — m/m মানে আগের মাসের তুলনায়, y/y মানে এক বছর আগের তুলনায়।",
+    "publisher": "U.S. Bureau of Labor Statistics (BLS)",
+    "frequency": "মাসিক — সাধারণত মাস শেষ হওয়ার ১০–১৫ দিন পর",
+    "why": "মূল্যস্ফীতিই Fed-এর রেট সিদ্ধান্তের কেন্দ্র। বেশি CPI → রেট বেশি দিন উঁচু থাকার প্রত্যাশা → ইল্ড ও USD ওঠে; কম CPI → রেট কাটের আশা → গোল্ড ও ক্রিপ্টো সাপোর্ট পায়।",
+    "effect": "Actual > Forecast হলে সাধারণত USD Bullish; কম হলে USD Bearish।",
+    "ff_specs": null,
+    "source_url": null
+   },
+   "data": {
+    "actual": "",
+    "forecast": "-0.1%",
+    "previous": "0.4%",
+    "revision": "",
+    "abw": 0,
+    "result": null
+   },
+   "history": [
+    {
+     "date": "2026-11-10",
+     "actual": "0.4%",
+     "forecast": "0.3%",
+     "previous": "0.6%",
+     "abw": 1
+    },
+    {
+     "date": "2026-10-14",
+     "actual": "0.6%",
+     "forecast": "0.6%",
+     "previous": "0.4%",
+     "abw": 0
+    },
+    {
+     "date": "2026-09-11",
+     "actual": "0.4%",
+     "forecast": "0.4%",
+     "previous": "0.1%",
+     "abw": 0
+    },
+    {
+     "date": "2026-08-12",
+     "actual": "0.1%",
+     "forecast": "0.1%",
+     "previous": "-0.4%",
+     "abw": 0
+    },
+    {
+     "date": "2026-07-14",
+     "actual": "-0.4%",
+     "forecast": "-0.1%",
+     "previous": "0.5%",
+     "abw": 2
+    },
+    {
+     "date": "2026-06-10",
+     "actual": "0.5%",
+     "forecast": "0.5%",
+     "previous": "0.6%",
+     "abw": 0
+    }
+   ],
+   "sources": [
+    {
+     "name": "Polymarket",
+     "kind": "market",
+     "ok": true,
+     "url": "https://polymarket.com/event/november-inflation-us-monthly",
+     "title": "November Inflation US - Monthly",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2026-12-11T04:59:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: -0.1% — ৩৬.০%",
+     "outcomes": [
+      {
+       "label": "≤-0.3%",
+       "prob": 5.1,
+       "interval": [
+        null,
+        -0.3
+       ],
+       "volume": 4794
+      },
+      {
+       "label": "-0.2%",
+       "prob": 29.0,
+       "interval": [
+        -0.2,
+        -0.2
+       ],
+       "volume": 6161
+      },
+      {
+       "label": "-0.1%",
+       "prob": 36.0,
+       "interval": [
+        -0.1,
+        -0.1
+       ],
+       "volume": 9765
+      },
+      {
+       "label": "0.0%",
+       "prob": 24.5,
+       "interval": [
+        0.0,
+        0.0
+       ],
+       "volume": 8589
+      },
+      {
+       "label": "0.1%",
+       "prob": 4.6,
+       "interval": [
+        0.1,
+        0.1
+       ],
+       "volume": 10447
+      },
+      {
+       "label": "0.2%",
+       "prob": 0.8,
+       "interval": [
+        0.2,
+        0.2
+       ],
+       "volume": 2753
+      },
+      {
+       "label": "0.3%",
+       "prob": 0.2,
+       "interval": [
+        0.3,
+        0.3
+       ],
+       "volume": 1663
+      },
+      {
+       "label": "0.4%",
+       "prob": 0.1,
+       "interval": [
+        0.4,
+        0.4
+       ],
+       "volume": 614
+      },
+      {
+       "label": "0.5%",
+       "prob": 0.1,
+       "interval": [
+        0.5,
+        0.5
+       ],
+       "volume": 717
+      },
+      {
+       "label": "≥0.6%",
+       "prob": 0.1,
+       "interval": [
+        0.6,
+        null
+       ],
+       "volume": 649
+      }
+     ],
+     "kind_detail": null,
+     "vs_forecast": {
+      "above": 30.2,
+      "inline": 35.8,
+      "below": 33.9
+     },
+     "fed_view": null,
+     "low_liquidity": false,
+     "context_only": false
+    },
+    {
+     "name": "Kalshi",
+     "kind": "market",
+     "ok": true,
+     "url": "https://kalshi.com/markets/kxcpi",
+     "title": "CPI in November",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2026-12-10T13:29:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: >-0.2% ও ≤-0.1% — ৪০.০%",
+     "outcomes": [
+      {
+       "label": "≤ -0.3%",
+       "prob": 5.5,
+       "interval": [
+        null,
+        -0.3
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">-0.3% ও ≤-0.2%",
+       "prob": 26.0,
+       "interval": [
+        -0.3,
+        -0.2
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">-0.2% ও ≤-0.1%",
+       "prob": 40.0,
+       "interval": [
+        -0.2,
+        -0.1
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">-0.1% ও ≤0%",
+       "prob": 23.0,
+       "interval": [
+        -0.1,
+        0.0
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">0% ও ≤0.1%",
+       "prob": 5.0,
+       "interval": [
+        0.0,
+        0.1
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">0.1% ও ≤0.2%",
+       "prob": 0.0,
+       "interval": [
+        0.1,
+        0.2
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">0.2% ও ≤0.3%",
+       "prob": 0.0,
+       "interval": [
+        0.2,
+        0.3
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">0.3% ও ≤0.4%",
+       "prob": 0.0,
+       "interval": [
+        0.3,
+        0.4
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">0.4% ও ≤0.5%",
+       "prob": 0.0,
+       "interval": [
+        0.4,
+        0.5
+       ],
+       "open": "lo"
+      },
+      {
+       "label": "> 0.5%",
+       "prob": 0.5,
+       "interval": [
+        0.5,
+        null
+       ],
+       "open": "lo"
+      }
+     ],
+     "kind_detail": "thresholds",
+     "vs_forecast": {
+      "above": 28.5,
+      "inline": 40.0,
+      "below": 31.5
+     },
+     "fed_view": null,
+     "low_liquidity": false,
+     "context_only": false
+    },
+    {
+     "name": "Cleveland Fed Nowcast",
+     "kind": "nowcast",
+     "ok": true,
+     "source": "Cleveland Fed Inflation Nowcast",
+     "value": -0.06,
+     "unit": "%",
+     "label": "CPI Inflation (m/m) · 2026-11",
+     "as_of": "2026-12-04",
+     "as_of_label": "2026-12-04",
+     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+     "note": "দৈনিক আপডেট হওয়া মডেল-অনুমান (তেল ও পেট্রলের দাম + আগের ডেটা)। বাজারের সম্ভাবনা নয়।"
+    },
+    {
+     "name": "ForexFactory Forecast (কনসেনসাস)",
+     "kind": "consensus",
+     "ok": true,
+     "headline": "বাজারের সাধারণ প্রত্যাশা: -0.1%",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "url": "https://www.forexfactory.com/calendar?day=dec10.2026"
+    }
+   ],
+   "verdict": {
+    "kind": "data",
+    "probs": {
+     "above": 29.4,
+     "inline": 37.9,
+     "below": 32.7
+    },
+    "top": {
+     "key": "inline",
+     "label": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
+     "pct": 37.9
+    },
+    "second": {
+     "key": "below",
+     "label": "Forecast-এর চেয়ে কম",
+     "pct": 32.7
+    },
+    "basis": [
+     "Polymarket + Kalshi — Forecast -0.1%-এর তুলনায়",
+     "Cleveland Fed Inflation Nowcast: -0.06% → Forecast (-0.1%)-এর কাছাকাছি/সমান",
+     "নাউকাস্ট বাজারের সবচেয়ে সম্ভাব্য ফলাফলের সাথে একমত"
+    ],
+    "confidence": "নিম্ন",
+    "context": null,
+    "labels": {
+     "above": "Forecast-এর চেয়ে বেশি",
+     "below": "Forecast-এর চেয়ে কম",
+     "inline": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি"
+    },
+    "baseline": "forecast",
+    "baseline_text": "তুলনা: Forecast",
+    "third": {
+     "key": "above",
+     "label": "Forecast-এর চেয়ে বেশি",
+     "pct": 29.4
+    },
+    "total": 100.0,
+    "summary": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি সবচেয়ে সম্ভাব্য — ৩৭.৯%; সারপ্রাইজ হলে বেশি সম্ভাব্য দিক: Forecast-এর চেয়ে কম ৩২.৭%, উল্টো দিক ২৯.৪%"
+   },
+   "prediction": {
+    "kind": "data",
+    "title": "CPI m/m",
+    "value": -0.1,
+    "value_text": "-0.1%",
+    "compare": "Forecast-এর সমান (-0.1%)",
+    "value_prob": 37.9,
+    "side": "inline",
+    "ev_text": "সব মার্কেট মিলিয়ে গড় প্রত্যাশা -0.10%",
+    "inputs": [
+     {
+      "name": "Polymarket",
+      "text": "সবচেয়ে সম্ভাব্য -0.1% (৩৫.৮%), গড় প্রত্যাশা -0.10%",
+      "value": -0.1,
+      "ev": -0.1,
+      "side": "inline",
+      "agree": true
+     },
+     {
+      "name": "Kalshi",
+      "text": "সবচেয়ে সম্ভাব্য -0.1% (৪০.০%), গড় প্রত্যাশা -0.10%",
+      "value": -0.1,
+      "ev": -0.101,
+      "side": "inline",
+      "agree": true
+     },
+     {
+      "name": "Cleveland Fed Inflation Nowcast",
+      "text": "-0.06% → Forecast-এর সমান (-0.1%)",
+      "value": -0.1,
+      "side": "inline",
+      "agree": true
+     },
+     {
+      "name": "আগের রিলিজের ধারা",
+      "text": "গত ৬ রিলিজে Forecast-এর চেয়ে বেশি ১ বার, কম ১, সমান ৪; সাম্প্রতিক ধারা স্থির",
+      "side": null,
+      "agree": null
+     },
+     {
+      "name": "ForexFactory Forecast/Previous",
+      "text": "Forecast -0.1%, Previous 0.4%",
+      "value": -0.1,
+      "side": "inline",
+      "agree": true
+     }
+    ],
+    "confidence": "নিম্ন",
+    "method": "Polymarket + Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি’ দিকের (৩৭.৯%) মধ্যে সবচেয়ে সম্ভাব্য মান",
+    "baseline": "forecast",
+    "vs_previous": "আগের মানের (0.4%) চেয়ে কম",
+    "headline": "CPI m/m সম্ভাব্য -0.1% — Forecast-এর সমান (-0.1%)",
+    "usd_text": "USD-এর জন্য নিউট্রাল ডেটা",
+    "usd_bias": "flat"
+   },
+   "scenarios": [
+    {
+     "key": "inline",
+     "rank": 1,
+     "role": "most_likely",
+     "title": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি (সবচেয়ে সম্ভাব্য)",
+     "condition": "Actual Forecast (-0.1%)-এর সমান বা খুব কাছাকাছি এলে",
+     "usd_bias": "flat",
+     "prob": 37.9,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": true,
+     "note": null,
+     "why": "ফলাফল প্রত্যাশার কাছাকাছি হলে বাজারে নতুন তথ্য কম — রিলিজের আগের পজিশন খুলে যাওয়াই মূল মুভ।",
+     "markets": {
+      "gold": {
+       "dir": "flat",
+       "text": "Gold: নিউট্রাল — সীমিত মুভ; রিলিজের আগের পজিশন খুলে গেলে ছোট উইক, তারপর আগের ট্রেন্ডে ফেরা।"
+      },
+      "btc": {
+       "dir": "flat",
+       "text": "BTC: নিউট্রাল — দুই দিকে ছোট স্পাইক (স্টপ-হান্ট) তারপর রেঞ্জ; নিউজ-নির্ভর মুভ ফিকে হয়ে আগের ট্রেন্ড চলতে পারে।"
+      },
+      "crypto": {
+       "dir": "flat",
+       "text": "Altcoin: নিউট্রাল — অল্টকয়েন BTC-কে অনুসরণ করবে; ফান্ডিং/ওপেন ইন্টারেস্টই বেশি দিক ঠিক করবে।"
+      },
+      "forex": {
+       "dir": "flat",
+       "dxy": "→",
+       "eurusd": "→",
+       "usdjpy": "→",
+       "gbpusd": "→",
+       "text": "DXY ও মেজর পেয়ার: নিউট্রাল — রেঞ্জে; প্রথম মিনিটের মুভ ফিরে আসার সম্ভাবনা বেশি।"
+      },
+      "indices": {
+       "dir": "flat",
+       "text": "S&P 500/Nasdaq: নিউট্রাল — ইল্ড স্থির থাকলে স্বাভাবিক সেশন-ট্রেন্ডে চলবে।"
+      }
+     },
+     "watch": [
+      "হেডলাইন বনাম কোর — দুটো উল্টো দিকে গেলে কোরকে প্রাধান্য দিন।",
+      "প্রথম ১–৫ মিনিটের স্পাইক প্রায়ই রিভার্স হয় — 2Y ইল্ড ও DXY একই দিকে টিকে থাকছে কিনা দেখুন।",
+      "BTC/অল্টে দুই দিকেই লিকুইডেশন উইক — ১৫ মিনিটের ক্যান্ডেল ক্লোজের আগে এন্ট্রি নয়।",
+      "আগের মাসের রিভিশন বড় হলে হেডলাইনের অর্থ বদলে যায়।",
+      "৩০–৬০ মিনিট পর CME FedWatch/Kalshi-তে পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    },
+    {
+     "key": "below",
+     "rank": 2,
+     "role": "likelier_direction",
+     "title": "বেশি সম্ভাব্য দিক (সারপ্রাইজ হলে) — USD-এর জন্য Bearish ডেটা",
+     "condition": "Actual Forecast (-0.1%)-এর চেয়ে স্পষ্টভাবে কম এলে",
+     "usd_bias": "down",
+     "prob": 32.7,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "মূল্যস্ফীতি প্রত্যাশার চেয়ে কম (USD-এর জন্য Bearish ডেটা) → রেট কাটের আশা বাড়ে → ইল্ড ও ডলার নামে, ঝুঁকিপূর্ণ অ্যাসেট সাপোর্ট পায়।",
+     "markets": {
+      "gold": {
+       "dir": "up",
+       "text": "Gold: Bullish — উপরে (আনুমানিক ০.৫–১.৫%); ডলার ও ইল্ড নামলে গোল্ড সাধারণত সাপোর্ট পায়।"
+      },
+      "btc": {
+       "dir": "up",
+       "text": "BTC: Bullish — উপরে (আনুমানিক ১–৩%); রেট কাটের আশায় রিস্ক-অন; শর্ট স্কুইজে দ্রুত PUMP হতে পারে।"
+      },
+      "crypto": {
+       "dir": "up",
+       "text": "Altcoin: Bullish — BTC-এর চেয়ে বেশি % উঠতে পারে (আনুমানিক ২–৫%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "down",
+       "dxy": "↓",
+       "eurusd": "↑",
+       "usdjpy": "↓",
+       "gbpusd": "↑",
+       "text": "DXY: Bearish (আনুমানিক ০.৩–০.৭%) · EUR/USD: Bullish (আনুমানিক ০.৩–০.৮%) · GBP/USD: Bullish · USD/JPY: Bearish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "up",
+       "text": "S&P 500/Nasdaq: Bullish — US 2Y/10Y ইল্ড ↓ (যদি রিসেশন-ভীতি না আসে)।"
+      }
+     },
+     "watch": [
+      "হেডলাইন বনাম কোর — দুটো উল্টো দিকে গেলে কোরকে প্রাধান্য দিন।",
+      "প্রথম ১–৫ মিনিটের স্পাইক প্রায়ই রিভার্স হয় — 2Y ইল্ড ও DXY একই দিকে টিকে থাকছে কিনা দেখুন।",
+      "BTC/অল্টে দুই দিকেই লিকুইডেশন উইক — ১৫ মিনিটের ক্যান্ডেল ক্লোজের আগে এন্ট্রি নয়।",
+      "আগের মাসের রিভিশন বড় হলে হেডলাইনের অর্থ বদলে যায়।",
+      "৩০–৬০ মিনিট পর CME FedWatch/Kalshi-তে পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    },
+    {
+     "key": "above",
+     "rank": 3,
+     "role": "opposite_direction",
+     "title": "উল্টো দিক — USD-এর জন্য Bullish ডেটা",
+     "condition": "Actual Forecast (-0.1%)-এর চেয়ে স্পষ্টভাবে বেশি এলে",
+     "usd_bias": "up",
+     "prob": 29.4,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "মূল্যস্ফীতি প্রত্যাশার চেয়ে বেশি (USD-এর জন্য Bullish ডেটা) → Fed-এর রেট কাট পিছিয়ে যাওয়ার (বা হাইকের) প্রত্যাশা বাড়ে → 2Y ইল্ড ও ডলার ওঠে।",
+     "markets": {
+      "gold": {
+       "dir": "down",
+       "text": "Gold: Bearish — নিচে (আনুমানিক ০.৫–১.৫%); ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।"
+      },
+      "btc": {
+       "dir": "down",
+       "text": "BTC: Bearish — নিচে (আনুমানিক ১–৩%); টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।"
+      },
+      "crypto": {
+       "dir": "down",
+       "text": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে (আনুমানিক ২–৫%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "up",
+       "dxy": "↑",
+       "eurusd": "↓",
+       "usdjpy": "↑",
+       "gbpusd": "↓",
+       "text": "DXY: Bullish (আনুমানিক ০.৩–০.৭%) · EUR/USD: Bearish (আনুমানিক ০.৩–০.৮%) · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "down",
+       "text": "S&P 500/Nasdaq: Bearish — US 2Y/10Y ইল্ড ↑; টেক বেশি সংবেদনশীল।"
+      }
+     },
+     "watch": [
+      "হেডলাইন বনাম কোর — দুটো উল্টো দিকে গেলে কোরকে প্রাধান্য দিন।",
+      "প্রথম ১–৫ মিনিটের স্পাইক প্রায়ই রিভার্স হয় — 2Y ইল্ড ও DXY একই দিকে টিকে থাকছে কিনা দেখুন।",
+      "BTC/অল্টে দুই দিকেই লিকুইডেশন উইক — ১৫ মিনিটের ক্যান্ডেল ক্লোজের আগে এন্ট্রি নয়।",
+      "আগের মাসের রিভিশন বড় হলে হেডলাইনের অর্থ বদলে যায়।",
+      "৩০–৬০ মিনিট পর CME FedWatch/Kalshi-তে পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    }
+   ],
+   "ff_url": "https://www.forexfactory.com/calendar?day=dec10.2026",
+   "disclaimer": "এটি নিয়মভিত্তিক বিশ্লেষণ ও বাজারের সম্ভাবনার সারাংশ — নিশ্চয়তা নয়। রিলিজের সময় স্প্রেড/স্লিপেজ বাড়ে; SL ছাড়া ট্রেড নয়।"
+  },
+  "ba6a7466be4a": {
+   "id": "ba6a7466be4a",
+   "title": "CPI y/y",
+   "currency": "USD",
+   "impact": "High",
+   "time_utc": "2026-12-10T13:30:00Z",
+   "time_special": null,
+   "category": "cpi_yoy",
+   "dir": 1,
+   "explainer": {
+    "key": "cpi",
+    "theme": "inflation",
+    "name_bn": "ভোক্তা মূল্যসূচক (CPI)",
+    "what": "গৃহস্থালির কেনা পণ্য ও সেবার (খাদ্য, জ্বালানি, ভাড়া, পরিবহন ইত্যাদি) গড় দামের পরিবর্তন — m/m মানে আগের মাসের তুলনায়, y/y মানে এক বছর আগের তুলনায়।",
+    "publisher": "U.S. Bureau of Labor Statistics (BLS)",
+    "frequency": "মাসিক — সাধারণত মাস শেষ হওয়ার ১০–১৫ দিন পর",
+    "why": "মূল্যস্ফীতিই Fed-এর রেট সিদ্ধান্তের কেন্দ্র। বেশি CPI → রেট বেশি দিন উঁচু থাকার প্রত্যাশা → ইল্ড ও USD ওঠে; কম CPI → রেট কাটের আশা → গোল্ড ও ক্রিপ্টো সাপোর্ট পায়।",
+    "effect": "Actual > Forecast হলে সাধারণত USD Bullish; কম হলে USD Bearish।",
+    "ff_specs": null,
+    "source_url": null
+   },
+   "data": {
+    "actual": "",
+    "forecast": "3.7%",
+    "previous": "3.7%",
+    "revision": "",
+    "abw": 0,
+    "result": null
+   },
+   "history": [
+    {
+     "date": "2026-10-14",
+     "actual": "3.7%",
+     "forecast": "3.6%",
+     "previous": "3.4%",
+     "abw": 1
+    },
+    {
+     "date": "2026-09-11",
+     "actual": "3.4%",
+     "forecast": "3.4%",
+     "previous": "3.4%",
+     "abw": 0
+    },
+    {
+     "date": "2026-08-12",
+     "actual": "3.4%",
+     "forecast": "3.4%",
+     "previous": "3.5%",
+     "abw": 0
+    },
+    {
+     "date": "2026-07-14",
+     "actual": "3.5%",
+     "forecast": "3.8%",
+     "previous": "4.2%",
+     "abw": 2
+    },
+    {
+     "date": "2026-06-10",
+     "actual": "4.2%",
+     "forecast": "4.2%",
+     "previous": "3.8%",
+     "abw": 0
+    },
+    {
+     "date": "2026-05-12",
+     "actual": "3.8%",
+     "forecast": "3.7%",
+     "previous": "3.3%",
+     "abw": 1
+    }
+   ],
+   "sources": [
+    {
+     "name": "Polymarket",
+     "kind": "market",
+     "ok": true,
+     "url": "https://polymarket.com/event/november-inflation-us-annual",
+     "title": "November Inflation US - Annual",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2026-12-10T13:30:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: 3.7% — ৪২.৫%",
+     "outcomes": [
+      {
+       "label": "≤3.3%",
+       "prob": 0.2,
+       "interval": [
+        null,
+        3.3
+       ],
+       "volume": 12255
+      },
+      {
+       "label": "3.4%",
+       "prob": 1.0,
+       "interval": [
+        3.4,
+        3.4
+       ],
+       "volume": 12637
+      },
+      {
+       "label": "3.5%",
+       "prob": 8.0,
+       "interval": [
+        3.5,
+        3.5
+       ],
+       "volume": 15483
+      },
+      {
+       "label": "3.6%",
+       "prob": 25.5,
+       "interval": [
+        3.6,
+        3.6
+       ],
+       "volume": 27436
+      },
+      {
+       "label": "3.7%",
+       "prob": 42.5,
+       "interval": [
+        3.7,
+        3.7
+       ],
+       "volume": 18747
+      },
+      {
+       "label": "3.8%",
+       "prob": 18.0,
+       "interval": [
+        3.8,
+        3.8
+       ],
+       "volume": 16342
+      },
+      {
+       "label": "3.9%",
+       "prob": 2.1,
+       "interval": [
+        3.9,
+        3.9
+       ],
+       "volume": 9500
+      },
+      {
+       "label": "4.0%",
+       "prob": 0.4,
+       "interval": [
+        4.0,
+        4.0
+       ],
+       "volume": 8631
+      },
+      {
+       "label": "4.1%",
+       "prob": 0.1,
+       "interval": [
+        4.1,
+        4.1
+       ],
+       "volume": 4743
+      },
+      {
+       "label": "4.2%",
+       "prob": 0.1,
+       "interval": [
+        4.2,
+        4.2
+       ],
+       "volume": 3495
+      },
+      {
+       "label": "4.3%",
+       "prob": 0.1,
+       "interval": [
+        4.3,
+        4.3
+       ],
+       "volume": 3392
+      },
+      {
+       "label": "≥4.4%",
+       "prob": 0.1,
+       "interval": [
+        4.4,
+        null
+       ],
+       "volume": 3669
+      }
+     ],
+     "kind_detail": null,
+     "vs_forecast": {
+      "above": 21.3,
+      "inline": 43.3,
+      "below": 35.4
+     },
+     "fed_view": null,
+     "low_liquidity": false,
+     "context_only": false
+    },
+    {
+     "name": "Kalshi",
+     "kind": "market",
+     "ok": true,
+     "url": "https://kalshi.com/markets/kxcpiyoy",
+     "title": "CPI YoY in November",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2026-12-10T13:29:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: >3.6% ও ≤3.7% — ৪৪.৫%",
+     "outcomes": [
+      {
+       "label": "≤ 3%",
+       "prob": 0.5,
+       "interval": [
+        null,
+        3.0
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">3% ও ≤3.1%",
+       "prob": 0.0,
+       "interval": [
+        3.0,
+        3.1
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">3.1% ও ≤3.2%",
+       "prob": 0.0,
+       "interval": [
+        3.1,
+        3.2
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">3.2% ও ≤3.3%",
+       "prob": 0.0,
+       "interval": [
+        3.2,
+        3.3
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">3.3% ও ≤3.4%",
+       "prob": 1.0,
+       "interval": [
+        3.3,
+        3.4
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">3.4% ও ≤3.5%",
+       "prob": 8.0,
+       "interval": [
+        3.4,
+        3.5
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">3.5% ও ≤3.6%",
+       "prob": 25.0,
+       "interval": [
+        3.5,
+        3.6
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">3.6% ও ≤3.7%",
+       "prob": 44.5,
+       "interval": [
+        3.6,
+        3.7
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">3.7% ও ≤3.8%",
+       "prob": 17.5,
+       "interval": [
+        3.7,
+        3.8
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">3.8% ও ≤3.9%",
+       "prob": 3.0,
+       "interval": [
+        3.8,
+        3.9
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">3.9% ও ≤4%",
+       "prob": 0.0,
+       "interval": [
+        3.9,
+        4.0
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">4% ও ≤4.1%",
+       "prob": 0.0,
+       "interval": [
+        4.0,
+        4.1
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">4.1% ও ≤4.2%",
+       "prob": 0.0,
+       "interval": [
+        4.1,
+        4.2
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">4.2% ও ≤4.3%",
+       "prob": 0.0,
+       "interval": [
+        4.2,
+        4.3
+       ],
+       "open": "lo"
+      }
+     ],
+     "kind_detail": "thresholds",
+     "vs_forecast": {
+      "above": 21.0,
+      "inline": 44.5,
+      "below": 34.5
+     },
+     "fed_view": null,
+     "low_liquidity": false,
+     "context_only": false
+    },
+    {
+     "name": "Cleveland Fed Nowcast",
+     "kind": "nowcast",
+     "ok": true,
+     "source": "Cleveland Fed Inflation Nowcast",
+     "value": 3.73,
+     "unit": "%",
+     "label": "CPI Inflation (y/y) · 2026-11",
+     "as_of": "2026-12-04",
+     "as_of_label": "2026-12-04",
+     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+     "note": "দৈনিক আপডেট হওয়া মডেল-অনুমান (তেল ও পেট্রলের দাম + আগের ডেটা)। বাজারের সম্ভাবনা নয়।"
+    },
+    {
+     "name": "ForexFactory Forecast (কনসেনসাস)",
+     "kind": "consensus",
+     "ok": true,
+     "headline": "বাজারের সাধারণ প্রত্যাশা: 3.7%",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "url": "https://www.forexfactory.com/calendar?day=dec10.2026"
+    }
+   ],
+   "verdict": {
+    "kind": "data",
+    "probs": {
+     "above": 21.1,
+     "inline": 43.9,
+     "below": 35.0
+    },
+    "top": {
+     "key": "inline",
+     "label": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
+     "pct": 43.9
+    },
+    "second": {
+     "key": "below",
+     "label": "Forecast-এর চেয়ে কম",
+     "pct": 35.0
+    },
+    "basis": [
+     "Polymarket + Kalshi — Forecast 3.7%-এর তুলনায়",
+     "Cleveland Fed Inflation Nowcast: 3.73% → Forecast (3.7%)-এর কাছাকাছি/সমান",
+     "নাউকাস্ট বাজারের সবচেয়ে সম্ভাব্য ফলাফলের সাথে একমত"
+    ],
+    "confidence": "নিম্ন",
+    "context": null,
+    "labels": {
+     "above": "Forecast-এর চেয়ে বেশি",
+     "below": "Forecast-এর চেয়ে কম",
+     "inline": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি"
+    },
+    "baseline": "forecast",
+    "baseline_text": "তুলনা: Forecast",
+    "third": {
+     "key": "above",
+     "label": "Forecast-এর চেয়ে বেশি",
+     "pct": 21.1
+    },
+    "total": 100.0,
+    "summary": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি সবচেয়ে সম্ভাব্য — ৪৩.৯%; সারপ্রাইজ হলে বেশি সম্ভাব্য দিক: Forecast-এর চেয়ে কম ৩৫.০%, উল্টো দিক ২১.১%"
+   },
+   "prediction": {
+    "kind": "data",
+    "title": "CPI y/y",
+    "value": 3.7,
+    "value_text": "3.7%",
+    "compare": "Forecast-এর সমান (3.7%)",
+    "value_prob": 43.9,
+    "side": "inline",
+    "ev_text": "সব মার্কেট মিলিয়ে গড় প্রত্যাশা 3.68%",
+    "inputs": [
+     {
+      "name": "Polymarket",
+      "text": "সবচেয়ে সম্ভাব্য 3.7% (৪৩.৩%), গড় প্রত্যাশা 3.68%",
+      "value": 3.7,
+      "ev": 3.68,
+      "side": "inline",
+      "agree": true
+     },
+     {
+      "name": "Kalshi",
+      "text": "সবচেয়ে সম্ভাব্য 3.7% (৪৪.৫%), গড় প্রত্যাশা 3.68%",
+      "value": 3.7,
+      "ev": 3.683,
+      "side": "inline",
+      "agree": true
+     },
+     {
+      "name": "Cleveland Fed Inflation Nowcast",
+      "text": "3.73% → Forecast-এর সমান (3.7%)",
+      "value": 3.7,
+      "side": "inline",
+      "agree": true
+     },
+     {
+      "name": "আগের রিলিজের ধারা",
+      "text": "গত ৬ রিলিজে Forecast-এর চেয়ে বেশি ২ বার, কম ১, সমান ৩; সাম্প্রতিক ধারা উপরের দিকে",
+      "side": null,
+      "agree": null
+     },
+     {
+      "name": "ForexFactory Forecast/Previous",
+      "text": "Forecast 3.7%, Previous 3.7%",
+      "value": 3.7,
+      "side": "inline",
+      "agree": true
+     }
+    ],
+    "confidence": "নিম্ন",
+    "method": "Polymarket + Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি’ দিকের (৪৩.৯%) মধ্যে সবচেয়ে সম্ভাব্য মান",
+    "baseline": "forecast",
+    "vs_previous": "আগের মানের সমান",
+    "headline": "CPI y/y সম্ভাব্য 3.7% — Forecast-এর সমান (3.7%)",
+    "usd_text": "USD-এর জন্য নিউট্রাল ডেটা",
+    "usd_bias": "flat"
+   },
+   "scenarios": [
+    {
+     "key": "inline",
+     "rank": 1,
+     "role": "most_likely",
+     "title": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি (সবচেয়ে সম্ভাব্য)",
+     "condition": "Actual Forecast (3.7%)-এর সমান বা খুব কাছাকাছি এলে",
+     "usd_bias": "flat",
+     "prob": 43.9,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": true,
+     "note": null,
+     "why": "ফলাফল প্রত্যাশার কাছাকাছি হলে বাজারে নতুন তথ্য কম — রিলিজের আগের পজিশন খুলে যাওয়াই মূল মুভ।",
+     "markets": {
+      "gold": {
+       "dir": "flat",
+       "text": "Gold: নিউট্রাল — সীমিত মুভ; রিলিজের আগের পজিশন খুলে গেলে ছোট উইক, তারপর আগের ট্রেন্ডে ফেরা।"
+      },
+      "btc": {
+       "dir": "flat",
+       "text": "BTC: নিউট্রাল — দুই দিকে ছোট স্পাইক (স্টপ-হান্ট) তারপর রেঞ্জ; নিউজ-নির্ভর মুভ ফিকে হয়ে আগের ট্রেন্ড চলতে পারে।"
+      },
+      "crypto": {
+       "dir": "flat",
+       "text": "Altcoin: নিউট্রাল — অল্টকয়েন BTC-কে অনুসরণ করবে; ফান্ডিং/ওপেন ইন্টারেস্টই বেশি দিক ঠিক করবে।"
+      },
+      "forex": {
+       "dir": "flat",
+       "dxy": "→",
+       "eurusd": "→",
+       "usdjpy": "→",
+       "gbpusd": "→",
+       "text": "DXY ও মেজর পেয়ার: নিউট্রাল — রেঞ্জে; প্রথম মিনিটের মুভ ফিরে আসার সম্ভাবনা বেশি।"
+      },
+      "indices": {
+       "dir": "flat",
+       "text": "S&P 500/Nasdaq: নিউট্রাল — ইল্ড স্থির থাকলে স্বাভাবিক সেশন-ট্রেন্ডে চলবে।"
+      }
+     },
+     "watch": [
+      "হেডলাইন বনাম কোর — দুটো উল্টো দিকে গেলে কোরকে প্রাধান্য দিন।",
+      "প্রথম ১–৫ মিনিটের স্পাইক প্রায়ই রিভার্স হয় — 2Y ইল্ড ও DXY একই দিকে টিকে থাকছে কিনা দেখুন।",
+      "BTC/অল্টে দুই দিকেই লিকুইডেশন উইক — ১৫ মিনিটের ক্যান্ডেল ক্লোজের আগে এন্ট্রি নয়।",
+      "আগের মাসের রিভিশন বড় হলে হেডলাইনের অর্থ বদলে যায়।",
+      "৩০–৬০ মিনিট পর CME FedWatch/Kalshi-তে পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    },
+    {
+     "key": "below",
+     "rank": 2,
+     "role": "likelier_direction",
+     "title": "বেশি সম্ভাব্য দিক (সারপ্রাইজ হলে) — USD-এর জন্য Bearish ডেটা",
+     "condition": "Actual Forecast (3.7%)-এর চেয়ে স্পষ্টভাবে কম এলে",
+     "usd_bias": "down",
+     "prob": 35.0,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "মূল্যস্ফীতি প্রত্যাশার চেয়ে কম (USD-এর জন্য Bearish ডেটা) → রেট কাটের আশা বাড়ে → ইল্ড ও ডলার নামে, ঝুঁকিপূর্ণ অ্যাসেট সাপোর্ট পায়।",
+     "markets": {
+      "gold": {
+       "dir": "up",
+       "text": "Gold: Bullish — উপরে (আনুমানিক ০.৫–১.৫%); ডলার ও ইল্ড নামলে গোল্ড সাধারণত সাপোর্ট পায়।"
+      },
+      "btc": {
+       "dir": "up",
+       "text": "BTC: Bullish — উপরে (আনুমানিক ১–৩%); রেট কাটের আশায় রিস্ক-অন; শর্ট স্কুইজে দ্রুত PUMP হতে পারে।"
+      },
+      "crypto": {
+       "dir": "up",
+       "text": "Altcoin: Bullish — BTC-এর চেয়ে বেশি % উঠতে পারে (আনুমানিক ২–৫%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "down",
+       "dxy": "↓",
+       "eurusd": "↑",
+       "usdjpy": "↓",
+       "gbpusd": "↑",
+       "text": "DXY: Bearish (আনুমানিক ০.৩–০.৭%) · EUR/USD: Bullish (আনুমানিক ০.৩–০.৮%) · GBP/USD: Bullish · USD/JPY: Bearish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "up",
+       "text": "S&P 500/Nasdaq: Bullish — US 2Y/10Y ইল্ড ↓ (যদি রিসেশন-ভীতি না আসে)।"
+      }
+     },
+     "watch": [
+      "হেডলাইন বনাম কোর — দুটো উল্টো দিকে গেলে কোরকে প্রাধান্য দিন।",
+      "প্রথম ১–৫ মিনিটের স্পাইক প্রায়ই রিভার্স হয় — 2Y ইল্ড ও DXY একই দিকে টিকে থাকছে কিনা দেখুন।",
+      "BTC/অল্টে দুই দিকেই লিকুইডেশন উইক — ১৫ মিনিটের ক্যান্ডেল ক্লোজের আগে এন্ট্রি নয়।",
+      "আগের মাসের রিভিশন বড় হলে হেডলাইনের অর্থ বদলে যায়।",
+      "৩০–৬০ মিনিট পর CME FedWatch/Kalshi-তে পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    },
+    {
+     "key": "above",
+     "rank": 3,
+     "role": "opposite_direction",
+     "title": "উল্টো দিক — USD-এর জন্য Bullish ডেটা",
+     "condition": "Actual Forecast (3.7%)-এর চেয়ে স্পষ্টভাবে বেশি এলে",
+     "usd_bias": "up",
+     "prob": 21.1,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "মূল্যস্ফীতি প্রত্যাশার চেয়ে বেশি (USD-এর জন্য Bullish ডেটা) → Fed-এর রেট কাট পিছিয়ে যাওয়ার (বা হাইকের) প্রত্যাশা বাড়ে → 2Y ইল্ড ও ডলার ওঠে।",
+     "markets": {
+      "gold": {
+       "dir": "down",
+       "text": "Gold: Bearish — নিচে (আনুমানিক ০.৫–১.৫%); ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।"
+      },
+      "btc": {
+       "dir": "down",
+       "text": "BTC: Bearish — নিচে (আনুমানিক ১–৩%); টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।"
+      },
+      "crypto": {
+       "dir": "down",
+       "text": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে (আনুমানিক ২–৫%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "up",
+       "dxy": "↑",
+       "eurusd": "↓",
+       "usdjpy": "↑",
+       "gbpusd": "↓",
+       "text": "DXY: Bullish (আনুমানিক ০.৩–০.৭%) · EUR/USD: Bearish (আনুমানিক ০.৩–০.৮%) · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "down",
+       "text": "S&P 500/Nasdaq: Bearish — US 2Y/10Y ইল্ড ↑; টেক বেশি সংবেদনশীল।"
+      }
+     },
+     "watch": [
+      "হেডলাইন বনাম কোর — দুটো উল্টো দিকে গেলে কোরকে প্রাধান্য দিন।",
+      "প্রথম ১–৫ মিনিটের স্পাইক প্রায়ই রিভার্স হয় — 2Y ইল্ড ও DXY একই দিকে টিকে থাকছে কিনা দেখুন।",
+      "BTC/অল্টে দুই দিকেই লিকুইডেশন উইক — ১৫ মিনিটের ক্যান্ডেল ক্লোজের আগে এন্ট্রি নয়।",
+      "আগের মাসের রিভিশন বড় হলে হেডলাইনের অর্থ বদলে যায়।",
+      "৩০–৬০ মিনিট পর CME FedWatch/Kalshi-তে পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    }
+   ],
+   "ff_url": "https://www.forexfactory.com/calendar?day=dec10.2026",
+   "disclaimer": "এটি নিয়মভিত্তিক বিশ্লেষণ ও বাজারের সম্ভাবনার সারাংশ — নিশ্চয়তা নয়। রিলিজের সময় স্প্রেড/স্লিপেজ বাড়ে; SL ছাড়া ট্রেড নয়।"
+  },
+  "5244674c2054": {
+   "id": "5244674c2054",
+   "title": "Core CPI m/m",
+   "currency": "USD",
+   "impact": "High",
+   "time_utc": "2026-12-10T13:30:00Z",
+   "time_special": null,
+   "category": "core_cpi_mom",
+   "dir": 1,
+   "explainer": {
+    "key": "core_cpi",
+    "theme": "inflation",
+    "name_bn": "কোর ভোক্তা মূল্যসূচক (Core CPI)",
+    "what": "খাদ্য ও জ্বালানি বাদ দিয়ে ভোক্তারা যে পণ্য ও সেবা কেনেন তার দামের পরিবর্তন। অস্থির দামগুলো বাদ থাকায় এটাকে 'আসল' মূল্যস্ফীতির ট্রেন্ড ধরা হয়।",
+    "publisher": "U.S. Bureau of Labor Statistics (BLS)",
+    "frequency": "মাসিক — সাধারণত মাস শেষ হওয়ার ১০–১৫ দিন পর",
+    "why": "Fed সুদের হার ঠিক করে মূল্যস্ফীতি দেখে। কোর CPI বেশি এলে রেট কাট পিছিয়ে যায় বা হাইকের ঝুঁকি বাড়ে — বন্ড ইল্ড ও ডলার ওঠে, গোল্ড-ক্রিপ্টোর ওপর চাপ পড়ে। মাসের সবচেয়ে বড় মুভারগুলোর একটি।",
+    "effect": "Actual > Forecast হলে সাধারণত USD Bullish; কম হলে USD Bearish।",
+    "ff_specs": null,
+    "source_url": null
+   },
+   "data": {
+    "actual": "",
+    "forecast": "0.2%",
+    "previous": "0.3%",
+    "revision": "",
+    "abw": 0,
+    "result": null
+   },
+   "history": [
+    {
+     "date": "2026-11-10",
+     "actual": "0.3%",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "abw": 1
+    },
+    {
+     "date": "2026-10-14",
+     "actual": "0.3%",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "abw": 1
+    },
+    {
+     "date": "2026-09-11",
+     "actual": "0.3%",
+     "forecast": "0.2%",
+     "previous": "0.2%",
+     "abw": 1
+    },
+    {
+     "date": "2026-08-12",
+     "actual": "0.2%",
+     "forecast": "0.2%",
+     "previous": "0.0%",
+     "abw": 0
+    },
+    {
+     "date": "2026-07-14",
+     "actual": "0.0%",
+     "forecast": "0.2%",
+     "previous": "0.2%",
+     "abw": 2
+    },
+    {
+     "date": "2026-06-10",
+     "actual": "0.2%",
+     "forecast": "0.3%",
+     "previous": "0.4%",
+     "abw": 2
+    }
+   ],
+   "sources": [
+    {
+     "name": "Polymarket",
+     "kind": "market",
+     "ok": true,
+     "url": "https://polymarket.com/event/core-cpi-mom-november-2026",
+     "title": "Core CPI MoM - November 2026",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2026-12-10T13:30:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: 0.3% — ৩৯.০%",
+     "outcomes": [
+      {
+       "label": "≤0.1%",
+       "prob": 15.0,
+       "interval": [
+        null,
+        0.1
+       ],
+       "volume": 3937
+      },
+      {
+       "label": "0.2%",
+       "prob": 36.0,
+       "interval": [
+        0.2,
+        0.2
+       ],
+       "volume": 3911
+      },
+      {
+       "label": "0.3%",
+       "prob": 39.0,
+       "interval": [
+        0.3,
+        0.3
+       ],
+       "volume": 2868
+      },
+      {
+       "label": "0.4%",
+       "prob": 8.0,
+       "interval": [
+        0.4,
+        0.4
+       ],
+       "volume": 1638
+      },
+      {
+       "label": "0.5%",
+       "prob": 1.2,
+       "interval": [
+        0.5,
+        0.5
+       ],
+       "volume": 421
+      },
+      {
+       "label": "0.6%",
+       "prob": 0.8,
+       "interval": [
+        0.6,
+        0.6
+       ],
+       "volume": 448
+      },
+      {
+       "label": "0.7%+",
+       "prob": 0.1,
+       "interval": [
+        0.7,
+        null
+       ],
+       "volume": 404
+      }
+     ],
+     "kind_detail": null,
+     "vs_forecast": {
+      "above": 49.1,
+      "inline": 36.0,
+      "below": 15.0
+     },
+     "fed_view": null,
+     "low_liquidity": false,
+     "context_only": false
+    },
+    {
+     "name": "Kalshi",
+     "kind": "market",
+     "ok": true,
+     "url": "https://kalshi.com/markets/kxcpicore",
+     "title": "Core CPI in November",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2026-12-10T13:25:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: >0.2% ও ≤0.3% — ৩৯.০%",
+     "outcomes": [
+      {
+       "label": "≤ 0%",
+       "prob": 3.5,
+       "interval": [
+        null,
+        0.0
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">0% ও ≤0.1%",
+       "prob": 13.0,
+       "interval": [
+        0.0,
+        0.1
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">0.1% ও ≤0.2%",
+       "prob": 35.0,
+       "interval": [
+        0.1,
+        0.2
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">0.2% ও ≤0.3%",
+       "prob": 39.0,
+       "interval": [
+        0.2,
+        0.3
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">0.3% ও ≤0.4%",
+       "prob": 8.0,
+       "interval": [
+        0.3,
+        0.4
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">0.4% ও ≤0.5%",
+       "prob": 1.0,
+       "interval": [
+        0.4,
+        0.5
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">0.5% ও ≤0.6%",
+       "prob": 0.0,
+       "interval": [
+        0.5,
+        0.6
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">0.6% ও ≤0.7%",
+       "prob": 0.0,
+       "interval": [
+        0.6,
+        0.7
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">0.7% ও ≤0.8%",
+       "prob": 0.0,
+       "interval": [
+        0.7,
+        0.8
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">0.8% ও ≤0.9%",
+       "prob": 0.0,
+       "interval": [
+        0.8,
+        0.9
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">0.9% ও ≤1%",
+       "prob": 0.0,
+       "interval": [
+        0.9,
+        1.0
+       ],
+       "open": "lo"
+      },
+      {
+       "label": "> 1%",
+       "prob": 0.5,
+       "interval": [
+        1.0,
+        null
+       ],
+       "open": "lo"
+      }
+     ],
+     "kind_detail": "thresholds",
+     "vs_forecast": {
+      "above": 48.5,
+      "inline": 35.0,
+      "below": 16.5
+     },
+     "fed_view": null,
+     "low_liquidity": false,
+     "context_only": false
+    },
+    {
+     "name": "Cleveland Fed Nowcast",
+     "kind": "nowcast",
+     "ok": true,
+     "source": "Cleveland Fed Inflation Nowcast",
+     "value": 0.21,
+     "unit": "%",
+     "label": "Core CPI Inflation (m/m) · 2026-11",
+     "as_of": "2026-12-04",
+     "as_of_label": "2026-12-04",
+     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+     "note": "দৈনিক আপডেট হওয়া মডেল-অনুমান (তেল ও পেট্রলের দাম + আগের ডেটা)। বাজারের সম্ভাবনা নয়।"
+    },
+    {
+     "name": "ForexFactory Forecast (কনসেনসাস)",
+     "kind": "consensus",
+     "ok": true,
+     "headline": "বাজারের সাধারণ প্রত্যাশা: 0.2%",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "url": "https://www.forexfactory.com/calendar?day=dec10.2026"
+    }
+   ],
+   "verdict": {
+    "kind": "data",
+    "probs": {
+     "above": 48.7,
+     "inline": 35.5,
+     "below": 15.8
+    },
+    "top": {
+     "key": "above",
+     "label": "Forecast-এর চেয়ে বেশি",
+     "pct": 48.7
+    },
+    "second": {
+     "key": "inline",
+     "label": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
+     "pct": 35.5
+    },
+    "basis": [
+     "Polymarket + Kalshi — Forecast 0.2%-এর তুলনায়",
+     "Cleveland Fed Inflation Nowcast: 0.21% → Forecast (0.2%)-এর কাছাকাছি/সমান",
+     "নাউকাস্ট বাজারের সবচেয়ে সম্ভাব্য ফলাফলের সাথে একমত নয় — সতর্ক থাকুন"
+    ],
+    "confidence": "নিম্ন",
+    "context": null,
+    "labels": {
+     "above": "Forecast-এর চেয়ে বেশি",
+     "below": "Forecast-এর চেয়ে কম",
+     "inline": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি"
+    },
+    "baseline": "forecast",
+    "baseline_text": "তুলনা: Forecast",
+    "third": {
+     "key": "below",
+     "label": "Forecast-এর চেয়ে কম",
+     "pct": 15.8
+    },
+    "total": 100.0,
+    "summary": "সবচেয়ে সম্ভাব্য: Forecast-এর চেয়ে বেশি — ৪৮.৭%; দ্বিতীয়: নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি ৩৫.৫%"
+   },
+   "prediction": {
+    "kind": "data",
+    "title": "Core CPI m/m",
+    "value": 0.3,
+    "value_text": "0.3%",
+    "compare": "Forecast (0.2%)-এর চেয়ে বেশি",
+    "value_prob": 39.0,
+    "side": "above",
+    "ev_text": "সব মার্কেট মিলিয়ে গড় প্রত্যাশা 0.24%",
+    "inputs": [
+     {
+      "name": "Polymarket",
+      "text": "সবচেয়ে সম্ভাব্য 0.3% (৩৯.০%), গড় প্রত্যাশা 0.25%",
+      "value": 0.3,
+      "ev": 0.247,
+      "side": "above",
+      "agree": true
+     },
+     {
+      "name": "Kalshi",
+      "text": "সবচেয়ে সম্ভাব্য 0.3% (৩৯.০%), গড় প্রত্যাশা 0.24%",
+      "value": 0.3,
+      "ev": 0.242,
+      "side": "above",
+      "agree": true
+     },
+     {
+      "name": "Cleveland Fed Inflation Nowcast",
+      "text": "0.21% → Forecast-এর সমান (0.2%)",
+      "value": 0.2,
+      "side": "inline",
+      "agree": false
+     },
+     {
+      "name": "আগের রিলিজের ধারা",
+      "text": "গত ৬ রিলিজে Forecast-এর চেয়ে বেশি ৩ বার, কম ২, সমান ১; সাম্প্রতিক ধারা স্থির",
+      "side": null,
+      "agree": null
+     },
+     {
+      "name": "ForexFactory Forecast/Previous",
+      "text": "Forecast 0.2%, Previous 0.3%",
+      "value": 0.2,
+      "side": "inline",
+      "agree": false
+     }
+    ],
+    "confidence": "নিম্ন",
+    "method": "Polymarket + Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘Forecast-এর চেয়ে বেশি’ দিকের (৪৮.৭%) মধ্যে সবচেয়ে সম্ভাব্য মান",
+    "baseline": "forecast",
+    "vs_previous": "আগের মানের সমান",
+    "headline": "Core CPI m/m সম্ভাব্য 0.3% — Forecast (0.2%)-এর চেয়ে বেশি",
+    "usd_text": "USD-এর জন্য Bullish ডেটা",
+    "usd_bias": "up"
+   },
+   "scenarios": [
+    {
+     "key": "above",
+     "rank": 1,
+     "role": "most_likely",
+     "title": "সবচেয়ে সম্ভাব্য রেজাল্ট এলে — USD-এর জন্য Bullish ডেটা",
+     "condition": "Actual Forecast (0.2%)-এর চেয়ে স্পষ্টভাবে বেশি এলে",
+     "usd_bias": "up",
+     "prob": 48.7,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": true,
+     "note": null,
+     "why": "মূল্যস্ফীতি প্রত্যাশার চেয়ে বেশি (USD-এর জন্য Bullish ডেটা) → Fed-এর রেট কাট পিছিয়ে যাওয়ার (বা হাইকের) প্রত্যাশা বাড়ে → 2Y ইল্ড ও ডলার ওঠে।",
+     "markets": {
+      "gold": {
+       "dir": "down",
+       "text": "Gold: Bearish — নিচে (আনুমানিক ০.৫–১.৫%); ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।"
+      },
+      "btc": {
+       "dir": "down",
+       "text": "BTC: Bearish — নিচে (আনুমানিক ১–৩%); টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।"
+      },
+      "crypto": {
+       "dir": "down",
+       "text": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে (আনুমানিক ২–৫%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "up",
+       "dxy": "↑",
+       "eurusd": "↓",
+       "usdjpy": "↑",
+       "gbpusd": "↓",
+       "text": "DXY: Bullish (আনুমানিক ০.৩–০.৭%) · EUR/USD: Bearish (আনুমানিক ০.৩–০.৮%) · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "down",
+       "text": "S&P 500/Nasdaq: Bearish — US 2Y/10Y ইল্ড ↑; টেক বেশি সংবেদনশীল।"
+      }
+     },
+     "watch": [
+      "হেডলাইন বনাম কোর — দুটো উল্টো দিকে গেলে কোরকে প্রাধান্য দিন।",
+      "প্রথম ১–৫ মিনিটের স্পাইক প্রায়ই রিভার্স হয় — 2Y ইল্ড ও DXY একই দিকে টিকে থাকছে কিনা দেখুন।",
+      "BTC/অল্টে দুই দিকেই লিকুইডেশন উইক — ১৫ মিনিটের ক্যান্ডেল ক্লোজের আগে এন্ট্রি নয়।",
+      "আগের মাসের রিভিশন বড় হলে হেডলাইনের অর্থ বদলে যায়।",
+      "৩০–৬০ মিনিট পর CME FedWatch/Kalshi-তে পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    },
+    {
+     "key": "below",
+     "rank": 2,
+     "role": "opposite",
+     "title": "উল্টো দিকে গেলে — USD-এর জন্য Bearish ডেটা",
+     "condition": "Actual Forecast (0.2%)-এর চেয়ে স্পষ্টভাবে কম এলে",
+     "usd_bias": "down",
+     "prob": 15.8,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "মূল্যস্ফীতি প্রত্যাশার চেয়ে কম (USD-এর জন্য Bearish ডেটা) → রেট কাটের আশা বাড়ে → ইল্ড ও ডলার নামে, ঝুঁকিপূর্ণ অ্যাসেট সাপোর্ট পায়।",
+     "markets": {
+      "gold": {
+       "dir": "up",
+       "text": "Gold: Bullish — উপরে (আনুমানিক ০.৫–১.৫%); ডলার ও ইল্ড নামলে গোল্ড সাধারণত সাপোর্ট পায়।"
+      },
+      "btc": {
+       "dir": "up",
+       "text": "BTC: Bullish — উপরে (আনুমানিক ১–৩%); রেট কাটের আশায় রিস্ক-অন; শর্ট স্কুইজে দ্রুত PUMP হতে পারে।"
+      },
+      "crypto": {
+       "dir": "up",
+       "text": "Altcoin: Bullish — BTC-এর চেয়ে বেশি % উঠতে পারে (আনুমানিক ২–৫%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "down",
+       "dxy": "↓",
+       "eurusd": "↑",
+       "usdjpy": "↓",
+       "gbpusd": "↑",
+       "text": "DXY: Bearish (আনুমানিক ০.৩–০.৭%) · EUR/USD: Bullish (আনুমানিক ০.৩–০.৮%) · GBP/USD: Bullish · USD/JPY: Bearish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "up",
+       "text": "S&P 500/Nasdaq: Bullish — US 2Y/10Y ইল্ড ↓ (যদি রিসেশন-ভীতি না আসে)।"
+      }
+     },
+     "watch": [
+      "হেডলাইন বনাম কোর — দুটো উল্টো দিকে গেলে কোরকে প্রাধান্য দিন।",
+      "প্রথম ১–৫ মিনিটের স্পাইক প্রায়ই রিভার্স হয় — 2Y ইল্ড ও DXY একই দিকে টিকে থাকছে কিনা দেখুন।",
+      "BTC/অল্টে দুই দিকেই লিকুইডেশন উইক — ১৫ মিনিটের ক্যান্ডেল ক্লোজের আগে এন্ট্রি নয়।",
+      "আগের মাসের রিভিশন বড় হলে হেডলাইনের অর্থ বদলে যায়।",
+      "৩০–৬০ মিনিট পর CME FedWatch/Kalshi-তে পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    },
+    {
+     "key": "inline",
+     "rank": 3,
+     "role": "neutral",
+     "title": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
+     "condition": "Actual Forecast (0.2%)-এর সমান বা খুব কাছাকাছি এলে",
+     "usd_bias": "flat",
+     "prob": 35.5,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "ফলাফল প্রত্যাশার কাছাকাছি হলে বাজারে নতুন তথ্য কম — রিলিজের আগের পজিশন খুলে যাওয়াই মূল মুভ।",
+     "markets": {
+      "gold": {
+       "dir": "flat",
+       "text": "Gold: নিউট্রাল — সীমিত মুভ; রিলিজের আগের পজিশন খুলে গেলে ছোট উইক, তারপর আগের ট্রেন্ডে ফেরা।"
+      },
+      "btc": {
+       "dir": "flat",
+       "text": "BTC: নিউট্রাল — দুই দিকে ছোট স্পাইক (স্টপ-হান্ট) তারপর রেঞ্জ; নিউজ-নির্ভর মুভ ফিকে হয়ে আগের ট্রেন্ড চলতে পারে।"
+      },
+      "crypto": {
+       "dir": "flat",
+       "text": "Altcoin: নিউট্রাল — অল্টকয়েন BTC-কে অনুসরণ করবে; ফান্ডিং/ওপেন ইন্টারেস্টই বেশি দিক ঠিক করবে।"
+      },
+      "forex": {
+       "dir": "flat",
+       "dxy": "→",
+       "eurusd": "→",
+       "usdjpy": "→",
+       "gbpusd": "→",
+       "text": "DXY ও মেজর পেয়ার: নিউট্রাল — রেঞ্জে; প্রথম মিনিটের মুভ ফিরে আসার সম্ভাবনা বেশি।"
+      },
+      "indices": {
+       "dir": "flat",
+       "text": "S&P 500/Nasdaq: নিউট্রাল — ইল্ড স্থির থাকলে স্বাভাবিক সেশন-ট্রেন্ডে চলবে।"
+      }
+     },
+     "watch": [
+      "হেডলাইন বনাম কোর — দুটো উল্টো দিকে গেলে কোরকে প্রাধান্য দিন।",
+      "প্রথম ১–৫ মিনিটের স্পাইক প্রায়ই রিভার্স হয় — 2Y ইল্ড ও DXY একই দিকে টিকে থাকছে কিনা দেখুন।",
+      "BTC/অল্টে দুই দিকেই লিকুইডেশন উইক — ১৫ মিনিটের ক্যান্ডেল ক্লোজের আগে এন্ট্রি নয়।",
+      "আগের মাসের রিভিশন বড় হলে হেডলাইনের অর্থ বদলে যায়।",
+      "৩০–৬০ মিনিট পর CME FedWatch/Kalshi-তে পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    }
+   ],
+   "ff_url": "https://www.forexfactory.com/calendar?day=dec10.2026",
+   "disclaimer": "এটি নিয়মভিত্তিক বিশ্লেষণ ও বাজারের সম্ভাবনার সারাংশ — নিশ্চয়তা নয়। রিলিজের সময় স্প্রেড/স্লিপেজ বাড়ে; SL ছাড়া ট্রেড নয়।"
+  },
+  "c813dc3a3d39": {
+   "id": "c813dc3a3d39",
+   "title": "Core CPI y/y",
+   "currency": "USD",
+   "impact": "High",
+   "time_utc": "2026-12-10T13:30:00Z",
+   "time_special": null,
+   "category": "core_cpi_yoy",
+   "dir": 1,
+   "explainer": {
+    "key": "core_cpi",
+    "theme": "inflation",
+    "name_bn": "কোর ভোক্তা মূল্যসূচক (Core CPI)",
+    "what": "খাদ্য ও জ্বালানি বাদ দিয়ে ভোক্তারা যে পণ্য ও সেবা কেনেন তার দামের পরিবর্তন। অস্থির দামগুলো বাদ থাকায় এটাকে 'আসল' মূল্যস্ফীতির ট্রেন্ড ধরা হয়।",
+    "publisher": "U.S. Bureau of Labor Statistics (BLS)",
+    "frequency": "মাসিক — সাধারণত মাস শেষ হওয়ার ১০–১৫ দিন পর",
+    "why": "Fed সুদের হার ঠিক করে মূল্যস্ফীতি দেখে। কোর CPI বেশি এলে রেট কাট পিছিয়ে যায় বা হাইকের ঝুঁকি বাড়ে — বন্ড ইল্ড ও ডলার ওঠে, গোল্ড-ক্রিপ্টোর ওপর চাপ পড়ে। মাসের সবচেয়ে বড় মুভারগুলোর একটি।",
+    "effect": "Actual > Forecast হলে সাধারণত USD Bullish; কম হলে USD Bearish।",
+    "ff_specs": null,
+    "source_url": null
+   },
+   "data": {
+    "actual": "",
+    "forecast": "2.9%",
+    "previous": "2.6%",
+    "revision": "",
+    "abw": 0,
+    "result": null
+   },
+   "history": [
+    {
+     "date": "2026-10-14",
+     "actual": "2.6%",
+     "forecast": "2.5%",
+     "previous": "2.4%",
+     "abw": 1
+    },
+    {
+     "date": "2026-09-11",
+     "actual": "2.4%",
+     "forecast": "2.4%",
+     "previous": "2.5%",
+     "abw": 0
+    },
+    {
+     "date": "2026-08-12",
+     "actual": "2.5%",
+     "forecast": "2.5%",
+     "previous": "2.6%",
+     "abw": 0
+    },
+    {
+     "date": "2026-07-14",
+     "actual": "2.6%",
+     "forecast": "2.8%",
+     "previous": "2.9%",
+     "abw": 2
+    },
+    {
+     "date": "2026-06-10",
+     "actual": "2.9%",
+     "forecast": "2.9%",
+     "previous": "2.8%",
+     "abw": 0
+    },
+    {
+     "date": "2026-05-12",
+     "actual": "2.8%",
+     "forecast": "2.7%",
+     "previous": "2.6%",
+     "abw": 1
+    }
+   ],
+   "sources": [
+    {
+     "name": "Polymarket",
+     "kind": "market",
+     "ok": true,
+     "url": "https://polymarket.com/event/core-cpi-yoy-november-2026",
+     "title": "Core CPI YoY - November 2026",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2026-12-10T13:30:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: 2.9% — ৪২.০%",
+     "outcomes": [
+      {
+       "label": "≤2.3%",
+       "prob": 0.1,
+       "interval": [
+        null,
+        2.3
+       ],
+       "volume": 1227
+      },
+      {
+       "label": "2.4%",
+       "prob": 0.1,
+       "interval": [
+        2.4,
+        2.4
+       ],
+       "volume": 602
+      },
+      {
+       "label": "2.5%",
+       "prob": 0.1,
+       "interval": [
+        2.5,
+        2.5
+       ],
+       "volume": 1099
+      },
+      {
+       "label": "2.6%",
+       "prob": 1.2,
+       "interval": [
+        2.6,
+        2.6
+       ],
+       "volume": 3337
+      },
+      {
+       "label": "2.7%",
+       "prob": 6.5,
+       "interval": [
+        2.7,
+        2.7
+       ],
+       "volume": 1628
+      },
+      {
+       "label": "2.8%",
+       "prob": 22.0,
+       "interval": [
+        2.8,
+        2.8
+       ],
+       "volume": 4931
+      },
+      {
+       "label": "2.9%",
+       "prob": 42.0,
+       "interval": [
+        2.9,
+        2.9
+       ],
+       "volume": 11725
+      },
+      {
+       "label": "3.0%",
+       "prob": 26.5,
+       "interval": [
+        3.0,
+        3.0
+       ],
+       "volume": 6076
+      },
+      {
+       "label": "3.1%",
+       "prob": 1.1,
+       "interval": [
+        3.1,
+        3.1
+       ],
+       "volume": 3114
+      },
+      {
+       "label": "≥3.2%",
+       "prob": 1.2,
+       "interval": [
+        3.2,
+        null
+       ],
+       "volume": 1586
+      }
+     ],
+     "kind_detail": null,
+     "vs_forecast": {
+      "above": 28.6,
+      "inline": 41.7,
+      "below": 29.8
+     },
+     "fed_view": null,
+     "low_liquidity": false,
+     "context_only": false
+    },
+    {
+     "name": "Kalshi",
+     "kind": "market",
+     "ok": true,
+     "url": "https://kalshi.com/markets/kxcpicoreyoy",
+     "title": "Core CPI YoY in November",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2026-12-10T13:25:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: >2.8% ও ≤2.9% — ৪৫.০%",
+     "outcomes": [
+      {
+       "label": "≤ 2%",
+       "prob": 0.5,
+       "interval": [
+        null,
+        2.0
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">2% ও ≤2.1%",
+       "prob": 0.0,
+       "interval": [
+        2.0,
+        2.1
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">2.1% ও ≤2.2%",
+       "prob": 0.0,
+       "interval": [
+        2.1,
+        2.2
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">2.2% ও ≤2.3%",
+       "prob": 0.0,
+       "interval": [
+        2.2,
+        2.3
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">2.3% ও ≤2.4%",
+       "prob": 0.0,
+       "interval": [
+        2.3,
+        2.4
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">2.4% ও ≤2.5%",
+       "prob": 0.0,
+       "interval": [
+        2.4,
+        2.5
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">2.5% ও ≤2.6%",
+       "prob": 0.0,
+       "interval": [
+        2.5,
+        2.6
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">2.6% ও ≤2.7%",
+       "prob": 6.0,
+       "interval": [
+        2.6,
+        2.7
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">2.7% ও ≤2.8%",
+       "prob": 20.0,
+       "interval": [
+        2.7,
+        2.8
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">2.8% ও ≤2.9%",
+       "prob": 45.0,
+       "interval": [
+        2.8,
+        2.9
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">2.9% ও ≤3%",
+       "prob": 27.0,
+       "interval": [
+        2.9,
+        3.0
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">3% ও ≤3.1%",
+       "prob": 1.0,
+       "interval": [
+        3.0,
+        3.1
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">3.1% ও ≤3.2%",
+       "prob": 0.0,
+       "interval": [
+        3.1,
+        3.2
+       ],
+       "open": "lo"
+      },
+      {
+       "label": ">3.2% ও ≤3.3%",
+       "prob": 0.0,
+       "interval": [
+        3.2,
+        3.3
+       ],
+       "open": "lo"
+      }
+     ],
+     "kind_detail": "thresholds",
+     "vs_forecast": {
+      "above": 28.5,
+      "inline": 45.0,
+      "below": 26.5
+     },
+     "fed_view": null,
+     "low_liquidity": false,
+     "context_only": false
+    },
+    {
+     "name": "Cleveland Fed Nowcast",
+     "kind": "nowcast",
+     "ok": true,
+     "source": "Cleveland Fed Inflation Nowcast",
+     "value": 2.87,
+     "unit": "%",
+     "label": "Core CPI Inflation (y/y) · 2026-11",
+     "as_of": "2026-12-04",
+     "as_of_label": "2026-12-04",
+     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
+     "note": "দৈনিক আপডেট হওয়া মডেল-অনুমান (তেল ও পেট্রলের দাম + আগের ডেটা)। বাজারের সম্ভাবনা নয়।"
+    },
+    {
+     "name": "ForexFactory Forecast (কনসেনসাস)",
+     "kind": "consensus",
+     "ok": true,
+     "headline": "বাজারের সাধারণ প্রত্যাশা: 2.9%",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "url": "https://www.forexfactory.com/calendar?day=dec10.2026"
+    }
+   ],
+   "verdict": {
+    "kind": "data",
+    "probs": {
+     "above": 28.6,
+     "inline": 43.3,
+     "below": 28.1
+    },
+    "top": {
+     "key": "inline",
+     "label": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
+     "pct": 43.3
+    },
+    "second": {
+     "key": "above",
+     "label": "Forecast-এর চেয়ে বেশি",
+     "pct": 28.6
+    },
+    "basis": [
+     "Polymarket + Kalshi — Forecast 2.9%-এর তুলনায়",
+     "Cleveland Fed Inflation Nowcast: 2.87% → Forecast (2.9%)-এর কাছাকাছি/সমান",
+     "নাউকাস্ট বাজারের সবচেয়ে সম্ভাব্য ফলাফলের সাথে একমত"
+    ],
+    "confidence": "নিম্ন",
+    "context": null,
+    "labels": {
+     "above": "Forecast-এর চেয়ে বেশি",
+     "below": "Forecast-এর চেয়ে কম",
+     "inline": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি"
+    },
+    "baseline": "forecast",
+    "baseline_text": "তুলনা: Forecast",
+    "third": {
+     "key": "below",
+     "label": "Forecast-এর চেয়ে কম",
+     "pct": 28.1
+    },
+    "total": 100.0,
+    "summary": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি সবচেয়ে সম্ভাব্য — ৪৩.৩%; সারপ্রাইজ হলে বেশি সম্ভাব্য দিক: Forecast-এর চেয়ে বেশি ২৮.৬%, উল্টো দিক ২৮.১%"
+   },
+   "prediction": {
+    "kind": "data",
+    "title": "Core CPI y/y",
+    "value": 2.9,
+    "value_text": "2.9%",
+    "compare": "Forecast-এর সমান (2.9%)",
+    "value_prob": 43.3,
+    "side": "inline",
+    "ev_text": "সব মার্কেট মিলিয়ে গড় প্রত্যাশা 2.89%",
+    "inputs": [
+     {
+      "name": "Polymarket",
+      "text": "সবচেয়ে সম্ভাব্য 2.9% (৪১.৭%), গড় প্রত্যাশা 2.89%",
+      "value": 2.9,
+      "ev": 2.892,
+      "side": "inline",
+      "agree": true
+     },
+     {
+      "name": "Kalshi",
+      "text": "সবচেয়ে সম্ভাব্য 2.9% (৪৫.০%), গড় প্রত্যাশা 2.90%",
+      "value": 2.9,
+      "ev": 2.896,
+      "side": "inline",
+      "agree": true
+     },
+     {
+      "name": "Cleveland Fed Inflation Nowcast",
+      "text": "2.87% → Forecast-এর সমান (2.9%)",
+      "value": 2.9,
+      "side": "inline",
+      "agree": true
+     },
+     {
+      "name": "আগের রিলিজের ধারা",
+      "text": "গত ৬ রিলিজে Forecast-এর চেয়ে বেশি ২ বার, কম ১, সমান ৩; সাম্প্রতিক ধারা উপরের দিকে",
+      "side": null,
+      "agree": null
+     },
+     {
+      "name": "ForexFactory Forecast/Previous",
+      "text": "Forecast 2.9%, Previous 2.6%",
+      "value": 2.9,
+      "side": "inline",
+      "agree": true
+     }
+    ],
+    "confidence": "নিম্ন",
+    "method": "Polymarket + Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি’ দিকের (৪৩.৩%) মধ্যে সবচেয়ে সম্ভাব্য মান",
+    "baseline": "forecast",
+    "vs_previous": "আগের মানের (2.6%) চেয়ে বেশি",
+    "headline": "Core CPI y/y সম্ভাব্য 2.9% — Forecast-এর সমান (2.9%)",
+    "usd_text": "USD-এর জন্য নিউট্রাল ডেটা",
+    "usd_bias": "flat"
+   },
+   "scenarios": [
+    {
+     "key": "inline",
+     "rank": 1,
+     "role": "most_likely",
+     "title": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি (সবচেয়ে সম্ভাব্য)",
+     "condition": "Actual Forecast (2.9%)-এর সমান বা খুব কাছাকাছি এলে",
+     "usd_bias": "flat",
+     "prob": 43.3,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": true,
+     "note": null,
+     "why": "ফলাফল প্রত্যাশার কাছাকাছি হলে বাজারে নতুন তথ্য কম — রিলিজের আগের পজিশন খুলে যাওয়াই মূল মুভ।",
+     "markets": {
+      "gold": {
+       "dir": "flat",
+       "text": "Gold: নিউট্রাল — সীমিত মুভ; রিলিজের আগের পজিশন খুলে গেলে ছোট উইক, তারপর আগের ট্রেন্ডে ফেরা।"
+      },
+      "btc": {
+       "dir": "flat",
+       "text": "BTC: নিউট্রাল — দুই দিকে ছোট স্পাইক (স্টপ-হান্ট) তারপর রেঞ্জ; নিউজ-নির্ভর মুভ ফিকে হয়ে আগের ট্রেন্ড চলতে পারে।"
+      },
+      "crypto": {
+       "dir": "flat",
+       "text": "Altcoin: নিউট্রাল — অল্টকয়েন BTC-কে অনুসরণ করবে; ফান্ডিং/ওপেন ইন্টারেস্টই বেশি দিক ঠিক করবে।"
+      },
+      "forex": {
+       "dir": "flat",
+       "dxy": "→",
+       "eurusd": "→",
+       "usdjpy": "→",
+       "gbpusd": "→",
+       "text": "DXY ও মেজর পেয়ার: নিউট্রাল — রেঞ্জে; প্রথম মিনিটের মুভ ফিরে আসার সম্ভাবনা বেশি।"
+      },
+      "indices": {
+       "dir": "flat",
+       "text": "S&P 500/Nasdaq: নিউট্রাল — ইল্ড স্থির থাকলে স্বাভাবিক সেশন-ট্রেন্ডে চলবে।"
+      }
+     },
+     "watch": [
+      "হেডলাইন বনাম কোর — দুটো উল্টো দিকে গেলে কোরকে প্রাধান্য দিন।",
+      "প্রথম ১–৫ মিনিটের স্পাইক প্রায়ই রিভার্স হয় — 2Y ইল্ড ও DXY একই দিকে টিকে থাকছে কিনা দেখুন।",
+      "BTC/অল্টে দুই দিকেই লিকুইডেশন উইক — ১৫ মিনিটের ক্যান্ডেল ক্লোজের আগে এন্ট্রি নয়।",
+      "আগের মাসের রিভিশন বড় হলে হেডলাইনের অর্থ বদলে যায়।",
+      "৩০–৬০ মিনিট পর CME FedWatch/Kalshi-তে পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    },
+    {
+     "key": "above",
+     "rank": 2,
+     "role": "likelier_direction",
+     "title": "বেশি সম্ভাব্য দিক (সারপ্রাইজ হলে) — USD-এর জন্য Bullish ডেটা",
+     "condition": "Actual Forecast (2.9%)-এর চেয়ে স্পষ্টভাবে বেশি এলে",
+     "usd_bias": "up",
+     "prob": 28.6,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "মূল্যস্ফীতি প্রত্যাশার চেয়ে বেশি (USD-এর জন্য Bullish ডেটা) → Fed-এর রেট কাট পিছিয়ে যাওয়ার (বা হাইকের) প্রত্যাশা বাড়ে → 2Y ইল্ড ও ডলার ওঠে।",
+     "markets": {
+      "gold": {
+       "dir": "down",
+       "text": "Gold: Bearish — নিচে (আনুমানিক ০.৫–১.৫%); ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।"
+      },
+      "btc": {
+       "dir": "down",
+       "text": "BTC: Bearish — নিচে (আনুমানিক ১–৩%); টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।"
+      },
+      "crypto": {
+       "dir": "down",
+       "text": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে (আনুমানিক ২–৫%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "up",
+       "dxy": "↑",
+       "eurusd": "↓",
+       "usdjpy": "↑",
+       "gbpusd": "↓",
+       "text": "DXY: Bullish (আনুমানিক ০.৩–০.৭%) · EUR/USD: Bearish (আনুমানিক ০.৩–০.৮%) · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "down",
+       "text": "S&P 500/Nasdaq: Bearish — US 2Y/10Y ইল্ড ↑; টেক বেশি সংবেদনশীল।"
+      }
+     },
+     "watch": [
+      "হেডলাইন বনাম কোর — দুটো উল্টো দিকে গেলে কোরকে প্রাধান্য দিন।",
+      "প্রথম ১–৫ মিনিটের স্পাইক প্রায়ই রিভার্স হয় — 2Y ইল্ড ও DXY একই দিকে টিকে থাকছে কিনা দেখুন।",
+      "BTC/অল্টে দুই দিকেই লিকুইডেশন উইক — ১৫ মিনিটের ক্যান্ডেল ক্লোজের আগে এন্ট্রি নয়।",
+      "আগের মাসের রিভিশন বড় হলে হেডলাইনের অর্থ বদলে যায়।",
+      "৩০–৬০ মিনিট পর CME FedWatch/Kalshi-তে পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    },
+    {
+     "key": "below",
+     "rank": 3,
+     "role": "opposite_direction",
+     "title": "উল্টো দিক — USD-এর জন্য Bearish ডেটা",
+     "condition": "Actual Forecast (2.9%)-এর চেয়ে স্পষ্টভাবে কম এলে",
+     "usd_bias": "down",
+     "prob": 28.1,
+     "prob_note": null,
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "মূল্যস্ফীতি প্রত্যাশার চেয়ে কম (USD-এর জন্য Bearish ডেটা) → রেট কাটের আশা বাড়ে → ইল্ড ও ডলার নামে, ঝুঁকিপূর্ণ অ্যাসেট সাপোর্ট পায়।",
+     "markets": {
+      "gold": {
+       "dir": "up",
+       "text": "Gold: Bullish — উপরে (আনুমানিক ০.৫–১.৫%); ডলার ও ইল্ড নামলে গোল্ড সাধারণত সাপোর্ট পায়।"
+      },
+      "btc": {
+       "dir": "up",
+       "text": "BTC: Bullish — উপরে (আনুমানিক ১–৩%); রেট কাটের আশায় রিস্ক-অন; শর্ট স্কুইজে দ্রুত PUMP হতে পারে।"
+      },
+      "crypto": {
+       "dir": "up",
+       "text": "Altcoin: Bullish — BTC-এর চেয়ে বেশি % উঠতে পারে (আনুমানিক ২–৫%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "down",
+       "dxy": "↓",
+       "eurusd": "↑",
+       "usdjpy": "↓",
+       "gbpusd": "↑",
+       "text": "DXY: Bearish (আনুমানিক ০.৩–০.৭%) · EUR/USD: Bullish (আনুমানিক ০.৩–০.৮%) · GBP/USD: Bullish · USD/JPY: Bearish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "up",
+       "text": "S&P 500/Nasdaq: Bullish — US 2Y/10Y ইল্ড ↓ (যদি রিসেশন-ভীতি না আসে)।"
+      }
+     },
+     "watch": [
+      "হেডলাইন বনাম কোর — দুটো উল্টো দিকে গেলে কোরকে প্রাধান্য দিন।",
+      "প্রথম ১–৫ মিনিটের স্পাইক প্রায়ই রিভার্স হয় — 2Y ইল্ড ও DXY একই দিকে টিকে থাকছে কিনা দেখুন।",
+      "BTC/অল্টে দুই দিকেই লিকুইডেশন উইক — ১৫ মিনিটের ক্যান্ডেল ক্লোজের আগে এন্ট্রি নয়।",
+      "আগের মাসের রিভিশন বড় হলে হেডলাইনের অর্থ বদলে যায়।",
+      "৩০–৬০ মিনিট পর CME FedWatch/Kalshi-তে পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    }
+   ],
+   "ff_url": "https://www.forexfactory.com/calendar?day=dec10.2026",
+   "disclaimer": "এটি নিয়মভিত্তিক বিশ্লেষণ ও বাজারের সম্ভাবনার সারাংশ — নিশ্চয়তা নয়। রিলিজের সময় স্প্রেড/স্লিপেজ বাড়ে; SL ছাড়া ট্রেড নয়।"
+  },
+  "43142f5f400a": {
+   "id": "43142f5f400a",
+   "title": "FOMC Member Waller Speaks",
+   "currency": "USD",
+   "impact": "Medium",
+   "time_utc": "2026-12-11T19:00:00Z",
+   "time_special": null,
+   "category": "fed_talk",
+   "dir": 1,
+   "explainer": {
+    "key": "fed_speak",
+    "theme": "fed",
+    "name_bn": "Fed কর্মকর্তার বক্তব্য",
+    "what": "Fed চেয়ার বা FOMC সদস্যের প্রকাশ্য বক্তব্য/সাক্ষ্য।",
+    "publisher": "Federal Reserve",
+    "frequency": "অনিয়মিত",
+    "why": "ভোটিং সদস্যের বক্তব্যে ভবিষ্যৎ রেট পথের ইঙ্গিত থাকে; চেয়ারের বক্তব্য সবচেয়ে গুরুত্বপূর্ণ।",
+    "effect": "রেট উঁচু রাখার ইঙ্গিত = USD Bullish; কাটের ইঙ্গিত = USD Bearish।",
+    "ff_specs": null,
+    "source_url": null
+   },
+   "data": {
+    "actual": "",
+    "forecast": "",
+    "previous": "",
+    "revision": "",
+    "abw": 0,
+    "result": null
+   },
+   "history": [],
+   "sources": [
+    {
+     "name": "Polymarket",
+     "kind": "market",
+     "ok": true,
+     "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+     "title": "Fed Decision in January?",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2027-01-28T04:59:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: 25 bps increase — ৫৩.৫%",
+     "outcomes": [
+      {
+       "label": "25 bps increase",
+       "prob": 53.5,
+       "interval": null,
+       "volume": 1949186
+      },
+      {
+       "label": "No change",
+       "prob": 40.5,
+       "interval": null,
+       "volume": 1336082
+      },
+      {
+       "label": "25 bps decrease",
+       "prob": 1.7,
+       "interval": null,
+       "volume": 1327077
+      },
+      {
+       "label": "50+ bps increase",
+       "prob": 1.4,
+       "interval": null,
+       "volume": 924460
+      },
+      {
+       "label": "50+ bps decrease",
+       "prob": 0.9,
+       "interval": null,
+       "volume": 1267145
+      }
+     ],
+     "kind_detail": null,
+     "vs_forecast": null,
+     "fed_view": {
+      "hike": 56.0,
+      "hold": 41.3,
+      "cut": 2.7
+     },
+     "low_liquidity": false,
+     "context_only": true
+    },
+    {
+     "name": "Kalshi",
+     "kind": "market",
+     "ok": true,
+     "url": "https://kalshi.com/markets/kxfeddecision",
+     "title": "Fed decision in Jan 2027?",
+     "updated_at": "2026-12-06T08:41:45Z",
+     "closes_utc": "2027-01-27T18:59:00Z",
+     "headline": "সবচেয়ে সম্ভাব্য: Hike 25bps — ৫৬.৫%",
+     "outcomes": [
+      {
+       "label": "Hike 25bps",
+       "prob": 56.5,
+       "interval": null
+      },
+      {
+       "label": "Fed maintains rate",
+       "prob": 39.5,
+       "interval": null
+      },
+      {
+       "label": "Hike >25bps",
+       "prob": 2.5,
+       "interval": null
+      },
+      {
+       "label": "Cut >25bps",
+       "prob": 1.5,
+       "interval": null
+      },
+      {
+       "label": "Cut 25bps",
+       "prob": 1.5,
+       "interval": null
+      }
+     ],
+     "kind_detail": "buckets",
+     "vs_forecast": null,
+     "fed_view": {
+      "hike": 58.1,
+      "hold": 38.9,
+      "cut": 3.0
+     },
+     "low_liquidity": false,
+     "context_only": true
+    },
+    {
+     "name": "CME FedWatch",
+     "kind": "link",
+     "ok": false,
+     "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
+     "note": "CME সাইট অটোমেটেড অ্যাক্সেস ব্লক করে (HTTP 403); অফিসিয়াল FedWatch API পেইড। তাই সংখ্যা সরাসরি নেওয়া হয়নি — লিংকে গিয়ে মিলিয়ে নিন।"
+    }
+   ],
+   "verdict": {
+    "kind": "tone",
+    "probs": null,
+    "top": {
+     "key": "hawk",
+     "label": "USD Bullish টোন",
+     "pct": null
+    },
+    "second": null,
+    "basis": [
+     "টোনের সরাসরি কোনো বাজার নেই — রেট-মার্কেট শুধু প্রেক্ষাপট",
+     "হোল্ড প্রত্যাশা প্রবল হলে ভারসাম্যপূর্ণ টোনই স্বাভাবিক; সারপ্রাইজ হলে USD Bullish দিকের ঝুঁকি বেশি দাম পাচ্ছে"
+    ],
+    "confidence": "নিম্ন — টোনের সরাসরি বাজার নেই",
+    "context": {
+     "hike": 57.0,
+     "hold": 40.1,
+     "cut": 2.9,
+     "text": "রেট-মার্কেট প্রসঙ্গ (পরবর্তী FOMC মিটিং): হোল্ড ৪০.১% · হাইক ৫৭.০% · কাট ২.৯% — এটি এই ইভেন্টের ফলাফলের সম্ভাবনা নয়, শুধু প্রেক্ষাপট।",
+     "sources": [
+      "Polymarket",
+      "Kalshi"
+     ]
+    },
+    "labels": {
+     "hawk": "USD Bullish টোন",
+     "neutral": "নিউট্রাল — ভারসাম্যপূর্ণ টোন",
+     "dove": "USD Bearish টোন"
+    },
+    "summary": "আনুমানিক ঝোঁক: USD Bullish টোন (টোনের সরাসরি বাজার নেই, % দেওয়া হচ্ছে না)"
+   },
+   "prediction": {
+    "kind": "tone",
+    "title": "FOMC Member Waller Speaks",
+    "inputs": [
+     {
+      "name": "রেট-মার্কেট (প্রেক্ষাপট)",
+      "text": "রেট-মার্কেট প্রসঙ্গ (পরবর্তী FOMC মিটিং): হোল্ড ৪০.১% · হাইক ৫৭.০% · কাট ২.৯% — এটি এই ইভেন্টের ফলাফলের সম্ভাবনা নয়, শুধু প্রেক্ষাপট।",
+      "agree": null
+     }
+    ],
+    "value_prob": null,
+    "confidence": "নিম্ন — টোনের সরাসরি বাজার নেই",
+    "value": "hawk",
+    "side": "hawk",
+    "value_text": "USD Bullish টোন",
+    "compare": "আনুমানিক — % নেই",
+    "method": "টোনের সরাসরি বাজার নেই; পরবর্তী FOMC-র রেট-মার্কেট শুধু প্রেক্ষাপট হিসেবে",
+    "headline": "সম্ভাব্য টোন: USD Bullish টোন (আনুমানিক)",
+    "usd_text": "USD-এর জন্য Bullish টোন",
+    "usd_bias": "up"
+   },
+   "scenarios": [
+    {
+     "key": "hawk",
+     "rank": 1,
+     "role": "most_likely",
+     "title": "সম্ভাব্য দিক — ঝোঁক অনুযায়ী (% নেই) — USD-এর জন্য Bullish টোন",
+     "condition": "টোন USD-এর জন্য Bullish হলে (মূল্যস্ফীতি নিয়ে উদ্বেগ, 'রেট বেশি দিন উঁচু' বা হাইকের ইঙ্গিত)",
+     "usd_bias": "up",
+     "prob": null,
+     "prob_note": "বাজারের সরাসরি সম্ভাবনা নেই",
+     "approx": true,
+     "is_overall_top": true,
+     "note": "বাজারের % নেই — Forecast/নাউকাস্টের ঝোঁক অনুযায়ী সাজানো; নিশ্চয়তা কম।",
+     "why": "Fed-এর বার্তা USD-এর জন্য Bullish — রেট বেশি দিন উঁচু থাকবে বা আরও বাড়তে পারে → ইল্ড ও ডলার ওঠে, লিকুইডিটি টাইট হওয়ার ভয়।",
+     "markets": {
+      "gold": {
+       "dir": "down",
+       "text": "Gold: Bearish — নিচে; ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।"
+      },
+      "btc": {
+       "dir": "down",
+       "text": "BTC: Bearish — নিচে; টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।"
+      },
+      "crypto": {
+       "dir": "down",
+       "text": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে; হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "up",
+       "dxy": "↑",
+       "eurusd": "↓",
+       "usdjpy": "↑",
+       "gbpusd": "↓",
+       "text": "DXY: Bullish · EUR/USD: Bearish · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "down",
+       "text": "S&P 500/Nasdaq: Bearish — US 2Y/10Y ইল্ড ↑; টেক বেশি সংবেদনশীল।"
+      }
+     },
+     "watch": [
+      "স্টেটমেন্টের শব্দ বদল (অর্থনীতির মূল্যায়ন, ভবিষ্যৎ নির্দেশনা)।",
+      "প্রেস কনফারেন্সে চেয়ারের টোন — প্রথম মুভ প্রায়ই উল্টে যায়, তাই প্রথম ৩০ মিনিট সাবধান।",
+      "ডট-প্লট থাকলে (মার্চ/জুন/সেপ্টেম্বর/ডিসেম্বর) পরের বছরের রেট পথ।",
+      "Kalshi/Polymarket ও CME FedWatch-এ পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    },
+    {
+     "key": "dove",
+     "rank": 2,
+     "role": "opposite",
+     "title": "উল্টো দিকে গেলে — USD-এর জন্য Bearish টোন",
+     "condition": "টোন USD-এর জন্য Bearish হলে (কাটের ইঙ্গিত, প্রবৃদ্ধি/চাকরি নিয়ে উদ্বেগ)",
+     "usd_bias": "down",
+     "prob": null,
+     "prob_note": "বাজারের সরাসরি সম্ভাবনা নেই",
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "Fed-এর বার্তা USD-এর জন্য Bearish — রেট কাটের পথ খোলা → ইল্ড ও ডলার নামে, লিকুইডিটি বাড়ার প্রত্যাশায় ঝুঁকিপূর্ণ অ্যাসেট ওঠে।",
+     "markets": {
+      "gold": {
+       "dir": "up",
+       "text": "Gold: Bullish — উপরে; ডলার ও ইল্ড নামলে গোল্ড সাধারণত সাপোর্ট পায়।"
+      },
+      "btc": {
+       "dir": "up",
+       "text": "BTC: Bullish — উপরে; রেট কাটের আশায় রিস্ক-অন; শর্ট স্কুইজে দ্রুত PUMP হতে পারে।"
+      },
+      "crypto": {
+       "dir": "up",
+       "text": "Altcoin: Bullish — BTC-এর চেয়ে বেশি % উঠতে পারে; হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "down",
+       "dxy": "↓",
+       "eurusd": "↑",
+       "usdjpy": "↓",
+       "gbpusd": "↑",
+       "text": "DXY: Bearish · EUR/USD: Bullish · GBP/USD: Bullish · USD/JPY: Bearish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "up",
+       "text": "S&P 500/Nasdaq: Bullish — US 2Y/10Y ইল্ড ↓ (যদি রিসেশন-ভীতি না আসে)।"
+      }
+     },
+     "watch": [
+      "স্টেটমেন্টের শব্দ বদল (অর্থনীতির মূল্যায়ন, ভবিষ্যৎ নির্দেশনা)।",
+      "প্রেস কনফারেন্সে চেয়ারের টোন — প্রথম মুভ প্রায়ই উল্টে যায়, তাই প্রথম ৩০ মিনিট সাবধান।",
+      "ডট-প্লট থাকলে (মার্চ/জুন/সেপ্টেম্বর/ডিসেম্বর) পরের বছরের রেট পথ।",
+      "Kalshi/Polymarket ও CME FedWatch-এ পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    },
+    {
+     "key": "neutral",
+     "rank": 3,
+     "role": "neutral",
+     "title": "নিউট্রাল — ভারসাম্যপূর্ণ টোন",
+     "condition": "টোন ভারসাম্যপূর্ণ হলে — বর্তমান নীতি বহাল, নতুন কোনো ইঙ্গিত নেই",
+     "usd_bias": "flat",
+     "prob": null,
+     "prob_note": "বাজারের সরাসরি সম্ভাবনা নেই",
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "ফলাফল প্রত্যাশার কাছাকাছি হলে বাজারে নতুন তথ্য কম — রিলিজের আগের পজিশন খুলে যাওয়াই মূল মুভ।",
+     "markets": {
+      "gold": {
+       "dir": "flat",
+       "text": "Gold: নিউট্রাল — সীমিত মুভ; রিলিজের আগের পজিশন খুলে গেলে ছোট উইক, তারপর আগের ট্রেন্ডে ফেরা।"
+      },
+      "btc": {
+       "dir": "flat",
+       "text": "BTC: নিউট্রাল — দুই দিকে ছোট স্পাইক (স্টপ-হান্ট) তারপর রেঞ্জ; নিউজ-নির্ভর মুভ ফিকে হয়ে আগের ট্রেন্ড চলতে পারে।"
+      },
+      "crypto": {
+       "dir": "flat",
+       "text": "Altcoin: নিউট্রাল — অল্টকয়েন BTC-কে অনুসরণ করবে; ফান্ডিং/ওপেন ইন্টারেস্টই বেশি দিক ঠিক করবে।"
+      },
+      "forex": {
+       "dir": "flat",
+       "dxy": "→",
+       "eurusd": "→",
+       "usdjpy": "→",
+       "gbpusd": "→",
+       "text": "DXY ও মেজর পেয়ার: নিউট্রাল — রেঞ্জে; প্রথম মিনিটের মুভ ফিরে আসার সম্ভাবনা বেশি।"
+      },
+      "indices": {
+       "dir": "flat",
+       "text": "S&P 500/Nasdaq: নিউট্রাল — ইল্ড স্থির থাকলে স্বাভাবিক সেশন-ট্রেন্ডে চলবে।"
+      }
+     },
+     "watch": [
+      "স্টেটমেন্টের শব্দ বদল (অর্থনীতির মূল্যায়ন, ভবিষ্যৎ নির্দেশনা)।",
+      "প্রেস কনফারেন্সে চেয়ারের টোন — প্রথম মুভ প্রায়ই উল্টে যায়, তাই প্রথম ৩০ মিনিট সাবধান।",
+      "ডট-প্লট থাকলে (মার্চ/জুন/সেপ্টেম্বর/ডিসেম্বর) পরের বছরের রেট পথ।",
+      "Kalshi/Polymarket ও CME FedWatch-এ পরবর্তী মিটিংয়ের সম্ভাবনা কতটা বদলাল।"
+     ]
+    }
+   ],
+   "ff_url": "https://www.forexfactory.com/calendar?day=dec11.2026",
+   "disclaimer": "এটি নিয়মভিত্তিক বিশ্লেষণ ও বাজারের সম্ভাবনার সারাংশ — নিশ্চয়তা নয়। রিলিজের সময় স্প্রেড/স্লিপেজ বাড়ে; SL ছাড়া ট্রেড নয়।"
+  }
+ }
 }
