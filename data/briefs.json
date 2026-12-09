@@ -1,14 +1,139 @@
 {
- "generated_at": "2026-12-08T18:12:15Z",
+ "generated_at": "2026-12-09T03:42:13Z",
  "window_hours": 24,
  "has_major_today": false,
- "has_briefs": false,
- "empty_message": "আজ বড় কোনো USD নিউজ নেই",
+ "has_briefs": true,
+ "empty_message": null,
  "next_high": {
   "id": "d49cc63ed398",
   "title": "FOMC Economic Projections",
   "time_utc": "2026-12-09T19:00:00Z",
   "time_dhaka": "10 Dec, 01:00 AM"
  },
- "briefs": []
+ "briefs": [
+  {
+   "id": "9bf3b21cfbd9",
+   "time_utc": "2026-12-09T19:00:00Z",
+   "time_dhaka": "10 Dec, 01:00 AM",
+   "impact": "High",
+   "title": "Federal Funds Rate",
+   "category_bn": "FOMC রেট সিদ্ধান্ত",
+   "events": [
+    {
+     "id": "d49cc63ed398",
+     "title": "FOMC Economic Projections",
+     "impact": "High",
+     "forecast": "",
+     "previous": "",
+     "actual": ""
+    },
+    {
+     "id": "88d36bb4a809",
+     "title": "FOMC Statement",
+     "impact": "High",
+     "forecast": "",
+     "previous": "",
+     "actual": ""
+    },
+    {
+     "id": "9bf3b21cfbd9",
+     "title": "Federal Funds Rate",
+     "impact": "High",
+     "forecast": "4.25%",
+     "previous": "4.00%",
+     "actual": ""
+    }
+   ],
+   "likely": {
+    "text": "সবচেয়ে সম্ভাব্য: রেট হাইক — USD Bullish — ৯৮.২%; দ্বিতীয়: নিউট্রাল — রেট হোল্ড ১.২%",
+    "usd_bias": "up",
+    "impact": {
+     "gold": "Gold: Bearish — নিচে (আনুমানিক ০.৫–২%); ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।",
+     "btc": "BTC: Bearish — নিচে (আনুমানিক ২–৫%); টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।",
+     "crypto": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে (আনুমানিক ৩–৮%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।",
+     "forex": "DXY: Bullish (আনুমানিক ০.৩–০.৮%) · EUR/USD: Bearish (আনুমানিক ০.৩–১%) · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+    }
+   },
+   "alternative": {
+    "text": "উল্টো দিকে গেলে — USD-এর জন্য Bearish সিদ্ধান্ত: Fed-এর সিদ্ধান্ত USD-এর জন্য Bearish হলে (কাট, বা কাটের স্পষ্ট ইঙ্গিত)",
+    "usd_bias": "down",
+    "prob": 0.6,
+    "impact": {
+     "gold": "Gold: Bullish — উপরে (আনুমানিক ০.৫–২%); ডলার ও ইল্ড নামলে গোল্ড সাধারণত সাপোর্ট পায়।",
+     "btc": "BTC: Bullish — উপরে (আনুমানিক ২–৫%); রেট কাটের আশায় রিস্ক-অন; শর্ট স্কুইজে দ্রুত PUMP হতে পারে।",
+     "crypto": "Altcoin: Bullish — BTC-এর চেয়ে বেশি % উঠতে পারে (আনুমানিক ৩–৮%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।",
+     "forex": "DXY: Bearish (আনুমানিক ০.৩–০.৮%) · EUR/USD: Bullish (আনুমানিক ০.৩–১%) · GBP/USD: Bullish · USD/JPY: Bearish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+    }
+   },
+   "reasons": [
+    "Polymarket + Kalshi — এই মিটিংয়ের সিদ্ধান্ত-মার্কেট"
+   ],
+   "confidence_bn": "মাঝারি–উচ্চ",
+   "typical_range": {
+    "gold": "0.5–2%",
+    "btc": "2–5%",
+    "note": "আনুমানিক ঐতিহাসিক প্রথম-ঘণ্টার মুভ — পূর্বাভাস নয়"
+   },
+   "disclaimer": "এটি সম্ভাবনাভিত্তিক বিশ্লেষণ, কোনো গ্যারান্টি নয়। রিলিজের সময় স্প্রেড ও স্লিপেজ বাড়ে — SL ছাড়া ট্রেড নয়।",
+   "verdict_top": {
+    "key": "hawk",
+    "label": "রেট হাইক — USD Bullish",
+    "pct": 98.2
+   }
+  },
+  {
+   "id": "17654e798013",
+   "time_utc": "2026-12-09T19:30:00Z",
+   "time_dhaka": "10 Dec, 01:30 AM",
+   "impact": "High",
+   "title": "FOMC Press Conference",
+   "category_bn": "FOMC রেট সিদ্ধান্ত",
+   "events": [
+    {
+     "id": "17654e798013",
+     "title": "FOMC Press Conference",
+     "impact": "High",
+     "forecast": "",
+     "previous": "",
+     "actual": ""
+    }
+   ],
+   "likely": {
+    "text": "সবচেয়ে সম্ভাব্য: রেট হাইক — USD Bullish — ৯৮.২%; দ্বিতীয়: নিউট্রাল — রেট হোল্ড ১.২%",
+    "usd_bias": "up",
+    "impact": {
+     "gold": "Gold: Bearish — নিচে (আনুমানিক ০.৫–২%); ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।",
+     "btc": "BTC: Bearish — নিচে (আনুমানিক ২–৫%); টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।",
+     "crypto": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে (আনুমানিক ৩–৮%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।",
+     "forex": "DXY: Bullish (আনুমানিক ০.৩–০.৮%) · EUR/USD: Bearish (আনুমানিক ০.৩–১%) · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+    }
+   },
+   "alternative": {
+    "text": "উল্টো দিকে গেলে — USD-এর জন্য Bearish সিদ্ধান্ত: Fed-এর সিদ্ধান্ত USD-এর জন্য Bearish হলে (কাট, বা কাটের স্পষ্ট ইঙ্গিত)",
+    "usd_bias": "down",
+    "prob": 0.6,
+    "impact": {
+     "gold": "Gold: Bullish — উপরে (আনুমানিক ০.৫–২%); ডলার ও ইল্ড নামলে গোল্ড সাধারণত সাপোর্ট পায়।",
+     "btc": "BTC: Bullish — উপরে (আনুমানিক ২–৫%); রেট কাটের আশায় রিস্ক-অন; শর্ট স্কুইজে দ্রুত PUMP হতে পারে।",
+     "crypto": "Altcoin: Bullish — BTC-এর চেয়ে বেশি % উঠতে পারে (আনুমানিক ৩–৮%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।",
+     "forex": "DXY: Bearish (আনুমানিক ০.৩–০.৮%) · EUR/USD: Bullish (আনুমানিক ০.৩–১%) · GBP/USD: Bullish · USD/JPY: Bearish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+    }
+   },
+   "reasons": [
+    "Polymarket + Kalshi — এই মিটিংয়ের সিদ্ধান্ত-মার্কেট"
+   ],
+   "confidence_bn": "মাঝারি–উচ্চ",
+   "typical_range": {
+    "gold": "0.5–2%",
+    "btc": "2–5%",
+    "note": "আনুমানিক ঐতিহাসিক প্রথম-ঘণ্টার মুভ — পূর্বাভাস নয়"
+   },
+   "disclaimer": "এটি সম্ভাবনাভিত্তিক বিশ্লেষণ, কোনো গ্যারান্টি নয়। রিলিজের সময় স্প্রেড ও স্লিপেজ বাড়ে — SL ছাড়া ট্রেড নয়।",
+   "verdict_top": {
+    "key": "hawk",
+    "label": "রেট হাইক — USD Bullish",
+    "pct": 98.2
+   }
+  }
+ ]
 }
