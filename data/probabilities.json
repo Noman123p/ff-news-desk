@@ -1,107 +1,11 @@
 {
- "generated_at": "2026-12-12T09:28:23Z",
+ "generated_at": "2026-12-12T15:30:38Z",
  "sources": {
   "polymarket": "ok",
   "kalshi": "ok",
   "cme_fedwatch": "CME সাইট অটোমেটেড অ্যাক্সেস ব্লক করে (HTTP 403); অফিসিয়াল FedWatch API পেইড। তাই সংখ্যা সরাসরি নেওয়া হয়নি — লিংকে গিয়ে মিলিয়ে নিন।"
  },
  "by_event": {
-  "1f7a0791a752": {
-   "event_id": "1f7a0791a752",
-   "title": "CPI m/m",
-   "category": "cpi_mom",
-   "category_bn": "মূল্যস্ফীতি (মাসিক)",
-   "usd_dir": 1,
-   "time_utc": "2026-12-10T13:30:00Z",
-   "polymarket": null,
-   "polymarket_note": "মিলে যায় এমন সক্রিয় মার্কেট পাওয়া যায়নি",
-   "kalshi": null,
-   "kalshi_note": "এই রিলিজের তারিখের সাথে মেলে এমন Kalshi মার্কেট নেই",
-   "fedwatch": null,
-   "vs_forecast": {
-    "ref": "forecast",
-    "ref_value": "-0.1%",
-    "polymarket": null,
-    "kalshi": null
-   },
-   "most_likely": {
-    "polymarket": null,
-    "kalshi": null
-   },
-   "fed_view": null
-  },
-  "ba6a7466be4a": {
-   "event_id": "ba6a7466be4a",
-   "title": "CPI y/y",
-   "category": "cpi_yoy",
-   "category_bn": "মূল্যস্ফীতি (বার্ষিক)",
-   "usd_dir": 1,
-   "time_utc": "2026-12-10T13:30:00Z",
-   "polymarket": null,
-   "polymarket_note": "মিলে যায় এমন সক্রিয় মার্কেট পাওয়া যায়নি",
-   "kalshi": null,
-   "kalshi_note": "এই রিলিজের তারিখের সাথে মেলে এমন Kalshi মার্কেট নেই",
-   "fedwatch": null,
-   "vs_forecast": {
-    "ref": "forecast",
-    "ref_value": "3.7%",
-    "polymarket": null,
-    "kalshi": null
-   },
-   "most_likely": {
-    "polymarket": null,
-    "kalshi": null
-   },
-   "fed_view": null
-  },
-  "5244674c2054": {
-   "event_id": "5244674c2054",
-   "title": "Core CPI m/m",
-   "category": "core_cpi_mom",
-   "category_bn": "কোর মূল্যস্ফীতি (মাসিক)",
-   "usd_dir": 1,
-   "time_utc": "2026-12-10T13:30:00Z",
-   "polymarket": null,
-   "polymarket_note": "মিলে যায় এমন সক্রিয় মার্কেট পাওয়া যায়নি",
-   "kalshi": null,
-   "kalshi_note": "এই রিলিজের তারিখের সাথে মেলে এমন Kalshi মার্কেট নেই",
-   "fedwatch": null,
-   "vs_forecast": {
-    "ref": "forecast",
-    "ref_value": "0.2%",
-    "polymarket": null,
-    "kalshi": null
-   },
-   "most_likely": {
-    "polymarket": null,
-    "kalshi": null
-   },
-   "fed_view": null
-  },
-  "c813dc3a3d39": {
-   "event_id": "c813dc3a3d39",
-   "title": "Core CPI y/y",
-   "category": "core_cpi_yoy",
-   "category_bn": "কোর মূল্যস্ফীতি (বার্ষিক)",
-   "usd_dir": 1,
-   "time_utc": "2026-12-10T13:30:00Z",
-   "polymarket": null,
-   "polymarket_note": "মিলে যায় এমন সক্রিয় মার্কেট পাওয়া যায়নি",
-   "kalshi": null,
-   "kalshi_note": "এই রিলিজের তারিখের সাথে মেলে এমন Kalshi মার্কেট নেই",
-   "fedwatch": null,
-   "vs_forecast": {
-    "ref": "forecast",
-    "ref_value": "2.9%",
-    "polymarket": null,
-    "kalshi": null
-   },
-   "most_likely": {
-    "polymarket": null,
-    "kalshi": null
-   },
-   "fed_view": null
-  },
   "43142f5f400a": {
    "event_id": "43142f5f400a",
    "title": "FOMC Member Waller Speaks",
@@ -114,37 +18,37 @@
     "title": "Fed Decision in January?",
     "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
     "closes_utc": "2027-01-28T04:59:00Z",
-    "volume_usd": 12555620,
+    "volume_usd": 12704276,
     "outcomes": [
      {
       "label": "25 bps increase",
       "prob": 74.5,
       "interval": null,
-      "volume": 3385763
+      "volume": 3404407
      },
      {
       "label": "No change",
-      "prob": 23.5,
+      "prob": 22.5,
       "interval": null,
-      "volume": 2894520
+      "volume": 2907726
      },
      {
       "label": "50+ bps increase",
-      "prob": 1.4,
+      "prob": 1.2,
       "interval": null,
-      "volume": 1735058
+      "volume": 1762986
      },
      {
       "label": "50+ bps decrease",
-      "prob": 0.9,
+      "prob": 1.1,
       "interval": null,
-      "volume": 2310310
+      "volume": 2320158
      },
      {
       "label": "25 bps decrease",
       "prob": 0.8,
       "interval": null,
-      "volume": 2244056
+      "volume": 2308998
      }
     ],
     "note": "Yes-দাম = বাজারের আনুমানিক সম্ভাবনা (পরবর্তী FOMC মিটিং)"
@@ -160,12 +64,12 @@
     "outcomes": [
      {
       "label": "Hike 25bps",
-      "prob": 72.5,
+      "prob": 73.5,
       "interval": null
      },
      {
       "label": "Fed maintains rate",
-      "prob": 25.5,
+      "prob": 24.5,
       "interval": null
      },
      {
@@ -198,12 +102,12 @@
     "proxy_outcomes": [
      {
       "label": "Hike 25bps",
-      "prob": 72.5,
+      "prob": 73.5,
       "interval": null
      },
      {
       "label": "Fed maintains rate",
-      "prob": 25.5,
+      "prob": 24.5,
       "interval": null
      },
      {
@@ -224,23 +128,23 @@
      "label": "25 bps increase",
      "prob": 74.5,
      "interval": null,
-     "volume": 3385763
+     "volume": 3404407
     },
     "kalshi": {
      "label": "Hike 25bps",
-     "prob": 72.5,
+     "prob": 73.5,
      "interval": null
     }
    },
    "fed_view": {
     "polymarket": {
-     "hike": 75.1,
-     "hold": 23.2,
-     "cut": 1.7
+     "hike": 75.6,
+     "hold": 22.5,
+     "cut": 1.9
     },
     "kalshi": {
-     "hike": 73.9,
-     "hold": 25.1,
+     "hike": 74.9,
+     "hold": 24.1,
      "cut": 1.0
     }
    }
