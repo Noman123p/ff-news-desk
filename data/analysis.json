@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T06:23:42Z",
+ "generated_at": "2026-12-14T15:29:04Z",
  "today_dhaka": "2026-12-14",
  "order": [
   "d71e59d2b7c7",
@@ -102,7 +102,7 @@
      "kind": "consensus",
      "ok": true,
      "headline": "বাজারের সাধারণ প্রত্যাশা: 0.2%",
-     "updated_at": "2026-12-14T06:23:42Z",
+     "updated_at": "2026-12-14T15:29:04Z",
      "url": "https://www.forexfactory.com/calendar?day=dec15.2026"
     }
    ],
@@ -398,13 +398,13 @@
      "ok": true,
      "url": "https://kalshi.com/markets/kxusppi",
      "title": "PPI MoM in November",
-     "updated_at": "2026-12-14T06:23:42Z",
+     "updated_at": "2026-12-14T15:29:04Z",
      "closes_utc": "2026-12-15T13:29:00Z",
-     "headline": "সবচেয়ে সম্ভাব্য: ≤ -0.1% — ৫৬.০%",
+     "headline": "সবচেয়ে সম্ভাব্য: ≤ -0.1% — ৬৬.৫%",
      "outcomes": [
       {
        "label": "≤ -0.1%",
-       "prob": 56.0,
+       "prob": 66.5,
        "interval": [
         null,
         -0.1
@@ -413,7 +413,7 @@
       },
       {
        "label": ">-0.1% ও ≤0%",
-       "prob": 17.5,
+       "prob": 10.0,
        "interval": [
         -0.1,
         0.0
@@ -431,7 +431,7 @@
       },
       {
        "label": ">0.1% ও ≤0.2%",
-       "prob": 4.5,
+       "prob": 6.5,
        "interval": [
         0.1,
         0.2
@@ -440,7 +440,7 @@
       },
       {
        "label": ">0.2% ও ≤0.3%",
-       "prob": 2.5,
+       "prob": 1.5,
        "interval": [
         0.2,
         0.3
@@ -449,7 +449,7 @@
       },
       {
        "label": ">0.3% ও ≤0.4%",
-       "prob": 3.5,
+       "prob": 0.0,
        "interval": [
         0.3,
         0.4
@@ -458,7 +458,7 @@
       },
       {
        "label": ">0.4% ও ≤0.5%",
-       "prob": 3.0,
+       "prob": 2.5,
        "interval": [
         0.4,
         0.5
@@ -521,7 +521,7 @@
       },
       {
        "label": ">1.1% ও ≤1.2%",
-       "prob": 1.0,
+       "prob": 0.0,
        "interval": [
         1.1,
         1.2
@@ -531,8 +531,8 @@
      ],
      "kind_detail": "thresholds",
      "vs_forecast": {
-      "above": 44.0,
-      "inline": 56.0,
+      "above": 33.5,
+      "inline": 66.5,
       "below": 0.0
      },
      "fed_view": null,
@@ -544,26 +544,26 @@
      "kind": "consensus",
      "ok": true,
      "headline": "বাজারের সাধারণ প্রত্যাশা: -0.2%",
-     "updated_at": "2026-12-14T06:23:42Z",
+     "updated_at": "2026-12-14T15:29:04Z",
      "url": "https://www.forexfactory.com/calendar?day=dec15.2026"
     }
    ],
    "verdict": {
     "kind": "data",
     "probs": {
-     "above": 44.0,
-     "inline": 56.0,
+     "above": 33.5,
+     "inline": 66.5,
      "below": 0.0
     },
     "top": {
      "key": "inline",
      "label": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
-     "pct": 56.0
+     "pct": 66.5
     },
     "second": {
      "key": "above",
      "label": "Forecast-এর চেয়ে বেশি",
-     "pct": 44.0
+     "pct": 33.5
     },
     "basis": [
      "Kalshi — Forecast -0.2%-এর তুলনায়"
@@ -583,7 +583,7 @@
      "pct": 0.0
     },
     "total": 100.0,
-    "summary": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি সবচেয়ে সম্ভাব্য — ৫৬.০%; সারপ্রাইজ হলে বেশি সম্ভাব্য দিক: Forecast-এর চেয়ে বেশি ৪৪.০%, উল্টো দিক ০.০%"
+    "summary": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি সবচেয়ে সম্ভাব্য — ৬৬.৫%; সারপ্রাইজ হলে বেশি সম্ভাব্য দিক: Forecast-এর চেয়ে বেশি ৩৩.৫%, উল্টো দিক ০.০%"
    },
    "prediction": {
     "kind": "data",
@@ -591,15 +591,15 @@
     "value": -0.1,
     "value_text": "≤-0.1%",
     "compare": "Forecast-এর সমান (-0.2%)",
-    "value_prob": 56.0,
+    "value_prob": 66.5,
     "side": "inline",
-    "ev_text": "সব মার্কেট মিলিয়ে গড় প্রত্যাশা 0.09%",
+    "ev_text": "সব মার্কেট মিলিয়ে গড় প্রত্যাশা 0.07%",
     "inputs": [
      {
       "name": "Kalshi",
-      "text": "সবচেয়ে সম্ভাব্য -0.1% (৫৬.০%), গড় প্রত্যাশা 0.09%",
+      "text": "সবচেয়ে সম্ভাব্য -0.1% (৬৬.৫%), গড় প্রত্যাশা 0.07%",
       "value": -0.1,
-      "ev": 0.091,
+      "ev": 0.067,
       "side": "inline",
       "agree": true
      },
@@ -618,7 +618,7 @@
      }
     ],
     "confidence": "নিম্ন",
-    "method": "Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি’ দিকের (৫৬.০%) মধ্যে সবচেয়ে সম্ভাব্য মান",
+    "method": "Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি’ দিকের (৬৬.৫%) মধ্যে সবচেয়ে সম্ভাব্য মান",
     "baseline": "forecast",
     "vs_previous": "আগের মানের (0.3%) চেয়ে কম",
     "headline": "PPI m/m সম্ভাব্য ≤-0.1% — Forecast-এর সমান (-0.2%)",
@@ -633,7 +633,7 @@
      "title": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি (সবচেয়ে সম্ভাব্য)",
      "condition": "Actual Forecast (-0.2%)-এর সমান বা খুব কাছাকাছি এলে",
      "usd_bias": "flat",
-     "prob": 56.0,
+     "prob": 66.5,
      "prob_note": null,
      "approx": false,
      "is_overall_top": true,
@@ -680,7 +680,7 @@
      "title": "বেশি সম্ভাব্য দিক (সারপ্রাইজ হলে) — USD-এর জন্য Bullish ডেটা",
      "condition": "Actual Forecast (-0.2%)-এর চেয়ে স্পষ্টভাবে বেশি এলে",
      "usd_bias": "up",
-     "prob": 44.0,
+     "prob": 33.5,
      "prob_note": null,
      "approx": false,
      "is_overall_top": false,
@@ -862,7 +862,7 @@
      "kind": "consensus",
      "ok": true,
      "headline": "বাজারের সাধারণ প্রত্যাশা: -0.1%",
-     "updated_at": "2026-12-14T06:23:42Z",
+     "updated_at": "2026-12-14T15:29:04Z",
      "url": "https://www.forexfactory.com/calendar?day=dec16.2026"
     }
    ],
@@ -1157,7 +1157,7 @@
      "kind": "consensus",
      "ok": true,
      "headline": "বাজারের সাধারণ প্রত্যাশা: 0.0%",
-     "updated_at": "2026-12-14T06:23:42Z",
+     "updated_at": "2026-12-14T15:29:04Z",
      "url": "https://www.forexfactory.com/calendar?day=dec16.2026"
     }
    ],
@@ -1452,7 +1452,7 @@
      "kind": "consensus",
      "ok": true,
      "headline": "বাজারের সাধারণ প্রত্যাশা: 11.8",
-     "updated_at": "2026-12-14T06:23:42Z",
+     "updated_at": "2026-12-14T15:29:04Z",
      "url": "https://www.forexfactory.com/calendar?day=dec17.2026"
     }
    ],
@@ -1747,7 +1747,7 @@
      "kind": "consensus",
      "ok": true,
      "headline": "বাজারের সাধারণ প্রত্যাশা: 55.8",
-     "updated_at": "2026-12-14T06:23:42Z",
+     "updated_at": "2026-12-14T15:29:04Z",
      "url": "https://www.forexfactory.com/calendar?day=dec18.2026"
     }
    ],
