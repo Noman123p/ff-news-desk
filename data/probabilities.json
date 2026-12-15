@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T15:29:04Z",
+ "generated_at": "2026-12-15T05:00:08Z",
  "sources": {
   "polymarket": "ok",
   "kalshi": "ok",
@@ -49,7 +49,7 @@
     "outcomes": [
      {
       "label": "≤ -0.1%",
-      "prob": 66.5,
+      "prob": 66.0,
       "interval": [
        null,
        -0.1
@@ -58,7 +58,7 @@
      },
      {
       "label": ">-0.1% ও ≤0%",
-      "prob": 10.0,
+      "prob": 18.5,
       "interval": [
        -0.1,
        0.0
@@ -67,7 +67,7 @@
      },
      {
       "label": ">0% ও ≤0.1%",
-      "prob": 3.0,
+      "prob": 0.0,
       "interval": [
        0.0,
        0.1
@@ -76,7 +76,7 @@
      },
      {
       "label": ">0.1% ও ≤0.2%",
-      "prob": 6.5,
+      "prob": 11.0,
       "interval": [
        0.1,
        0.2
@@ -85,7 +85,7 @@
      },
      {
       "label": ">0.2% ও ≤0.3%",
-      "prob": 1.5,
+      "prob": 0.0,
       "interval": [
        0.2,
        0.3
@@ -103,7 +103,7 @@
      },
      {
       "label": ">0.4% ও ≤0.5%",
-      "prob": 2.5,
+      "prob": 0.0,
       "interval": [
        0.4,
        0.5
@@ -112,7 +112,7 @@
      },
      {
       "label": ">0.5% ও ≤0.6%",
-      "prob": 2.0,
+      "prob": 0.0,
       "interval": [
        0.5,
        0.6
@@ -121,7 +121,7 @@
      },
      {
       "label": ">0.6% ও ≤0.7%",
-      "prob": 1.5,
+      "prob": 0.0,
       "interval": [
        0.6,
        0.7
@@ -139,7 +139,7 @@
      },
      {
       "label": ">0.8% ও ≤0.9%",
-      "prob": 1.5,
+      "prob": 0.0,
       "interval": [
        0.8,
        0.9
@@ -157,7 +157,7 @@
      },
      {
       "label": ">1% ও ≤1.1%",
-      "prob": 0.5,
+      "prob": 0.0,
       "interval": [
        1.0,
        1.1
@@ -166,7 +166,7 @@
      },
      {
       "label": ">1.1% ও ≤1.2%",
-      "prob": 0.0,
+      "prob": 1.5,
       "interval": [
        1.1,
        1.2
@@ -175,7 +175,7 @@
      },
      {
       "label": "> 1.2%",
-      "prob": 4.5,
+      "prob": 3.0,
       "interval": [
        1.2,
        null
@@ -186,62 +186,62 @@
     "thresholds": [
      {
       "strike": -0.1,
-      "prob_above": 33.5,
+      "prob_above": 34.0,
       "inclusive": false
      },
      {
       "strike": 0.0,
-      "prob_above": 23.5,
+      "prob_above": 15.5,
       "inclusive": false
      },
      {
       "strike": 0.1,
-      "prob_above": 20.5,
+      "prob_above": 15.5,
       "inclusive": false
      },
      {
       "strike": 0.2,
-      "prob_above": 14.0,
+      "prob_above": 4.5,
       "inclusive": false
      },
      {
       "strike": 0.3,
-      "prob_above": 12.5,
+      "prob_above": 4.5,
       "inclusive": false
      },
      {
       "strike": 0.4,
-      "prob_above": 12.5,
+      "prob_above": 4.5,
       "inclusive": false
      },
      {
       "strike": 0.5,
-      "prob_above": 10.0,
+      "prob_above": 4.5,
       "inclusive": false
      },
      {
       "strike": 0.6,
-      "prob_above": 8.0,
+      "prob_above": 4.5,
       "inclusive": false
      },
      {
       "strike": 0.7,
-      "prob_above": 6.5,
+      "prob_above": 4.5,
       "inclusive": false
      },
      {
       "strike": 0.8,
-      "prob_above": 6.5,
+      "prob_above": 4.5,
       "inclusive": false
      },
      {
       "strike": 0.9,
-      "prob_above": 5.0,
+      "prob_above": 4.5,
       "inclusive": false
      },
      {
       "strike": 1.0,
-      "prob_above": 5.0,
+      "prob_above": 4.5,
       "inclusive": false
      },
      {
@@ -251,7 +251,7 @@
      },
      {
       "strike": 1.2,
-      "prob_above": 4.5,
+      "prob_above": 3.0,
       "inclusive": false
      }
     ],
@@ -262,11 +262,11 @@
    "fedwatch": null,
    "vs_forecast": {
     "ref": "forecast",
-    "ref_value": "-0.2%",
+    "ref_value": "-0.1%",
     "polymarket": null,
     "kalshi": {
-     "above": 33.5,
-     "inline": 66.5,
+     "above": 34.0,
+     "inline": 66.0,
      "below": 0.0
     }
    },
@@ -274,7 +274,7 @@
     "polymarket": null,
     "kalshi": {
      "label": "≤ -0.1%",
-     "prob": 66.5,
+     "prob": 66.0,
      "interval": [
       null,
       -0.1
@@ -346,7 +346,7 @@
    "fedwatch": null,
    "vs_forecast": {
     "ref": "forecast",
-    "ref_value": "11.8",
+    "ref_value": "12.3",
     "polymarket": null,
     "kalshi": null
    },
