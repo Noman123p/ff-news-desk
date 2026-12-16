@@ -1,38 +1,25 @@
 {
- "generated_at": "2026-12-16T12:12:50Z",
+ "generated_at": "2026-12-16T22:10:46Z",
  "window_hours": 24,
  "has_major_today": true,
  "has_briefs": true,
  "empty_message": null,
- "next_high": {
-  "id": "c26c79467d7f",
-  "title": "Core Retail Sales m/m",
-  "time_utc": "2026-12-16T13:30:00Z",
-  "time_dhaka": "16 Dec, 07:30 PM"
- },
+ "next_high": null,
  "briefs": [
   {
-   "id": "c26c79467d7f",
-   "time_utc": "2026-12-16T13:30:00Z",
-   "time_dhaka": "16 Dec, 07:30 PM",
-   "impact": "High",
-   "title": "Core Retail Sales m/m",
-   "category_bn": "কোর খুচরা বিক্রি",
+   "id": "1d37b66e28f3",
+   "time_utc": "2026-12-17T13:30:00Z",
+   "time_dhaka": "17 Dec, 07:30 PM",
+   "impact": "Medium",
+   "title": "Philly Fed Manufacturing Index",
+   "category_bn": "অর্থনৈতিক ডেটা",
    "events": [
     {
-     "id": "c26c79467d7f",
-     "title": "Core Retail Sales m/m",
-     "impact": "High",
-     "forecast": "-0.1%",
-     "previous": "0.6%",
-     "actual": ""
-    },
-    {
-     "id": "a48d7b8c7a84",
-     "title": "Retail Sales m/m",
-     "impact": "High",
-     "forecast": "0.0%",
-     "previous": "0.2%",
+     "id": "1d37b66e28f3",
+     "title": "Philly Fed Manufacturing Index",
+     "impact": "Medium",
+     "forecast": "12.3",
+     "previous": "6.3",
      "actual": ""
     }
    ],
@@ -47,24 +34,24 @@
     }
    },
    "alternative": {
-    "text": "বেশি সম্ভাব্য দিক (আনুমানিক) — USD-এর জন্য Bearish ডেটা: Actual Forecast (-0.1%)-এর চেয়ে স্পষ্টভাবে কম এলে",
-    "usd_bias": "down",
+    "text": "বেশি সম্ভাব্য দিক (আনুমানিক) — USD-এর জন্য Bullish ডেটা: Actual Forecast (12.3)-এর চেয়ে স্পষ্টভাবে বেশি এলে",
+    "usd_bias": "up",
     "prob": null,
     "impact": {
-     "gold": "Gold: Bullish — উপরে (আনুমানিক ০.৫–১.৫%); ডলার ও ইল্ড নামলে গোল্ড সাধারণত সাপোর্ট পায়।",
-     "btc": "BTC: Bullish — উপরে (আনুমানিক ১–৩%); রেট কাটের আশায় রিস্ক-অন; শর্ট স্কুইজে দ্রুত PUMP হতে পারে।",
-     "crypto": "Altcoin: Bullish — BTC-এর চেয়ে বেশি % উঠতে পারে (আনুমানিক ২–৫%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।",
-     "forex": "DXY: Bearish (আনুমানিক ০.৩–০.৭%) · EUR/USD: Bullish (আনুমানিক ০.৩–০.৮%) · GBP/USD: Bullish · USD/JPY: Bearish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+     "gold": "Gold: Bearish — নিচে (আনুমানিক ০.২–০.৬%); ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।",
+     "btc": "BTC: Bearish — নিচে (আনুমানিক ০.৫–১.৫%); টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।",
+     "crypto": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে (আনুমানিক ১–৩%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।",
+     "forex": "DXY: Bullish (আনুমানিক ০.১–০.৩%) · EUR/USD: Bearish (আনুমানিক ০.১–০.৪%) · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
     }
    },
    "reasons": [
     "বাজার/নাউকাস্ট নেই — শুধু FF Forecast-এর ভিত্তিতে",
-    "Forecast আগের মানের চেয়ে কম — সারপ্রাইজ হলে সেদিকে ঝুঁকি একটু বেশি (শুধু ট্রেন্ড-ঝোঁক)"
+    "Forecast আগের মানের চেয়ে বেশি — সারপ্রাইজ হলে সেদিকে ঝুঁকি একটু বেশি (শুধু ট্রেন্ড-ঝোঁক)"
    ],
    "confidence_bn": "নিম্ন — বাজারের % নেই",
    "typical_range": {
-    "gold": "0.2–0.6%",
-    "btc": "0.5–1.5%",
+    "gold": "0.1–0.4%",
+    "btc": "0.3–1%",
     "note": "আনুমানিক ঐতিহাসিক প্রথম-ঘণ্টার মুভ — পূর্বাভাস নয়"
    },
    "disclaimer": "এটি সম্ভাবনাভিত্তিক বিশ্লেষণ, কোনো গ্যারান্টি নয়। রিলিজের সময় স্প্রেড ও স্লিপেজ বাড়ে — SL ছাড়া ট্রেড নয়।",
