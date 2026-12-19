@@ -1,17 +1,17 @@
 {
- "checked_at": "2026-12-18T20:29:42Z",
+ "checked_at": "2026-12-19T14:05:34Z",
  "ff_page_ok": false,
- "ff_feed_ok": true,
+ "ff_feed_ok": false,
  "ff_http_status": 403,
  "ff_reason": "এই সপ্তাহ: HTTP 403 — ব্লক করেছে; আগামী সপ্তাহ: HTTP 403 — ব্লক করেছে",
- "fallback_in_use": "faireconomy JSON ফিড (এই সপ্তাহ) — Actual নেই; আগের রানে পাওয়া Actual রাখা হচ্ছে",
+ "fallback_in_use": "কোনো সোর্স কাজ করেনি — আগের ডেটা দেখানো হচ্ছে",
  "weeks": {
   "this": {
    "page_ok": false,
    "page_reason": "HTTP 403 — ব্লক করেছে",
    "page_http": 403,
-   "feed_ok": true,
-   "feed_reason": "ok"
+   "feed_ok": false,
+   "feed_reason": "HTTP None"
   },
   "next": {
    "page_ok": false,
