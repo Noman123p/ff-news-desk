@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-20T04:52:50Z",
+ "generated_at": "2026-12-20T06:01:37Z",
  "sources": {
   "polymarket": "ok",
   "kalshi": "ok",
   "cme_fedwatch": null
  },
  "by_event": {
-  "28981472f4bb": {
-   "event_id": "28981472f4bb",
-   "title": "Revised UoM Consumer Sentiment",
+  "c2c8c0b51060": {
+   "event_id": "c2c8c0b51060",
+   "title": "CB Consumer Confidence",
    "category": "other",
    "category_bn": "অর্থনৈতিক ডেটা",
    "usd_dir": 1,
-   "time_utc": "2026-12-18T15:00:00Z",
+   "time_utc": "2026-12-22T15:00:00Z",
    "polymarket": null,
    "polymarket_note": "এই ধরনের নিউজের জন্য Polymarket মার্কেট নেই",
    "kalshi": null,
@@ -20,7 +20,7 @@
    "fedwatch": null,
    "vs_forecast": {
     "ref": "forecast",
-    "ref_value": "55.8",
+    "ref_value": "101.6",
     "polymarket": null,
     "kalshi": null
    },
@@ -30,21 +30,173 @@
    },
    "fed_view": null
   },
-  "c50647f2b2a1": {
-   "event_id": "c50647f2b2a1",
-   "title": "Revised UoM Inflation Expectations",
+  "58fadcef60fe": {
+   "event_id": "58fadcef60fe",
+   "title": "Core PCE Price Index m/m",
+   "category": "core_pce",
+   "category_bn": "কোর PCE মূল্যস্ফীতি",
+   "usd_dir": 1,
+   "time_utc": "2026-12-23T13:30:00Z",
+   "polymarket": null,
+   "polymarket_note": "এই ধরনের নিউজের জন্য Polymarket মার্কেট নেই",
+   "kalshi": {
+    "source": "Kalshi",
+    "title": "How much will core PCE increase in Nov 2026?",
+    "url": "https://kalshi.com/markets/kxpcecore",
+    "event_ticker": "KXPCECORE-26NOV",
+    "closes_utc": "2026-12-23T13:25:00Z",
+    "kind": "thresholds",
+    "outcomes": [
+     {
+      "label": "≤ 0%",
+      "prob": 1.5,
+      "interval": [
+       null,
+       0.0
+      ],
+      "open": "lo"
+     },
+     {
+      "label": ">0% ও ≤0.1%",
+      "prob": 0.5,
+      "interval": [
+       0.0,
+       0.1
+      ],
+      "open": "lo"
+     },
+     {
+      "label": ">0.1% ও ≤0.2%",
+      "prob": 53.5,
+      "interval": [
+       0.1,
+       0.2
+      ],
+      "open": "lo"
+     },
+     {
+      "label": ">0.2% ও ≤0.3%",
+      "prob": 42.0,
+      "interval": [
+       0.2,
+       0.3
+      ],
+      "open": "lo"
+     },
+     {
+      "label": ">0.3% ও ≤0.4%",
+      "prob": 2.0,
+      "interval": [
+       0.3,
+       0.4
+      ],
+      "open": "lo"
+     },
+     {
+      "label": "> 0.4%",
+      "prob": 0.5,
+      "interval": [
+       0.4,
+       null
+      ],
+      "open": "lo"
+     }
+    ],
+    "thresholds": [
+     {
+      "strike": 0.0,
+      "prob_above": 98.5,
+      "inclusive": false
+     },
+     {
+      "strike": 0.1,
+      "prob_above": 98.0,
+      "inclusive": false
+     },
+     {
+      "strike": 0.2,
+      "prob_above": 44.5,
+      "inclusive": false
+     },
+     {
+      "strike": 0.3,
+      "prob_above": 2.5,
+      "inclusive": false
+     },
+     {
+      "strike": 0.4,
+      "prob_above": 0.5,
+      "inclusive": false
+     }
+    ],
+    "low_liquidity": false,
+    "note": "bid/ask মাঝামাঝি দাম (স্প্রেড বড় হলে শেষ ট্রেড)"
+   },
+   "kalshi_note": null,
+   "fedwatch": null,
+   "vs_forecast": {
+    "ref": "forecast",
+    "ref_value": "0.2%",
+    "polymarket": null,
+    "kalshi": {
+     "above": 44.5,
+     "inline": 53.5,
+     "below": 2.0
+    }
+   },
+   "most_likely": {
+    "polymarket": null,
+    "kalshi": {
+     "label": ">0.1% ও ≤0.2%",
+     "prob": 53.5,
+     "interval": [
+      0.1,
+      0.2
+     ],
+     "open": "lo"
+    }
+   },
+   "fed_view": null
+  },
+  "ae697abe63d5": {
+   "event_id": "ae697abe63d5",
+   "title": "Final GDP Price Index q/q",
    "category": "other",
    "category_bn": "অর্থনৈতিক ডেটা",
    "usd_dir": 1,
-   "time_utc": "2026-12-18T15:00:00Z",
+   "time_utc": "2026-12-23T13:30:00Z",
    "polymarket": null,
    "polymarket_note": "এই ধরনের নিউজের জন্য Polymarket মার্কেট নেই",
    "kalshi": null,
    "kalshi_note": "এই ধরনের নিউজের জন্য Kalshi মার্কেট নেই",
    "fedwatch": null,
    "vs_forecast": {
-    "ref": "previous",
-    "ref_value": "3.5%",
+    "ref": "forecast",
+    "ref_value": "1.9%",
+    "polymarket": null,
+    "kalshi": null
+   },
+   "most_likely": {
+    "polymarket": null,
+    "kalshi": null
+   },
+   "fed_view": null
+  },
+  "574eb9763a50": {
+   "event_id": "574eb9763a50",
+   "title": "Final GDP q/q",
+   "category": "gdp",
+   "category_bn": "GDP প্রবৃদ্ধি",
+   "usd_dir": 1,
+   "time_utc": "2026-12-23T13:30:00Z",
+   "polymarket": null,
+   "polymarket_note": "মিলে যায় এমন সক্রিয় মার্কেট পাওয়া যায়নি",
+   "kalshi": null,
+   "kalshi_note": "এই রিলিজের তারিখের সাথে মেলে এমন Kalshi মার্কেট নেই",
+   "fedwatch": null,
+   "vs_forecast": {
+    "ref": "forecast",
+    "ref_value": "4.3%",
     "polymarket": null,
     "kalshi": null
    },
