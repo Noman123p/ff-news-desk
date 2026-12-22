@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:47:46Z",
+ "generated_at": "2026-12-22T07:27:40Z",
  "today_dhaka": "2026-12-22",
  "order": [
   "c2c8c0b51060",
@@ -389,9 +389,9 @@
      "ok": true,
      "url": "https://kalshi.com/markets/kxpcecore",
      "title": "How much will core PCE increase in Nov 2026?",
-     "updated_at": "2026-12-21T19:47:46Z",
+     "updated_at": "2026-12-22T07:27:40Z",
      "closes_utc": "2026-12-23T13:25:00Z",
-     "headline": "সবচেয়ে সম্ভাব্য: >0.1% ও ≤0.2% — ৫৩.৫%",
+     "headline": "সবচেয়ে সম্ভাব্য: >0.1% ও ≤0.2% — ৫২.৫%",
      "outcomes": [
       {
        "label": "≤ 0%",
@@ -413,7 +413,7 @@
       },
       {
        "label": ">0.1% ও ≤0.2%",
-       "prob": 53.5,
+       "prob": 52.5,
        "interval": [
         0.1,
         0.2
@@ -422,7 +422,7 @@
       },
       {
        "label": ">0.2% ও ≤0.3%",
-       "prob": 42.0,
+       "prob": 43.5,
        "interval": [
         0.2,
         0.3
@@ -431,7 +431,7 @@
       },
       {
        "label": ">0.3% ও ≤0.4%",
-       "prob": 2.0,
+       "prob": 1.5,
        "interval": [
         0.3,
         0.4
@@ -450,8 +450,8 @@
      ],
      "kind_detail": "thresholds",
      "vs_forecast": {
-      "above": 44.5,
-      "inline": 53.5,
+      "above": 45.5,
+      "inline": 52.5,
       "below": 2.0
      },
      "fed_view": null,
@@ -483,19 +483,19 @@
    "verdict": {
     "kind": "data",
     "probs": {
-     "above": 44.5,
-     "inline": 53.5,
+     "above": 45.5,
+     "inline": 52.5,
      "below": 2.0
     },
     "top": {
      "key": "inline",
      "label": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
-     "pct": 53.5
+     "pct": 52.5
     },
     "second": {
      "key": "above",
      "label": "Forecast-এর চেয়ে বেশি",
-     "pct": 44.5
+     "pct": 45.5
     },
     "basis": [
      "Kalshi — Forecast 0.2%-এর তুলনায়",
@@ -517,7 +517,7 @@
      "pct": 2.0
     },
     "total": 100.0,
-    "summary": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি সবচেয়ে সম্ভাব্য — ৫৩.৫%; সারপ্রাইজ হলে বেশি সম্ভাব্য দিক: Forecast-এর চেয়ে বেশি ৪৪.৫%, উল্টো দিক ২.০%"
+    "summary": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি সবচেয়ে সম্ভাব্য — ৫২.৫%; সারপ্রাইজ হলে বেশি সম্ভাব্য দিক: Forecast-এর চেয়ে বেশি ৪৫.৫%, উল্টো দিক ২.০%"
    },
    "prediction": {
     "kind": "data",
@@ -525,13 +525,13 @@
     "value": 0.2,
     "value_text": "0.2%",
     "compare": "Forecast-এর সমান (0.2%)",
-    "value_prob": 53.5,
+    "value_prob": 52.5,
     "side": "inline",
     "ev_text": "সব মার্কেট মিলিয়ে গড় প্রত্যাশা 0.24%",
     "inputs": [
      {
       "name": "Kalshi",
-      "text": "সবচেয়ে সম্ভাব্য 0.2% (৫৩.৫%), গড় প্রত্যাশা 0.24%",
+      "text": "সবচেয়ে সম্ভাব্য 0.2% (৫২.৫%), গড় প্রত্যাশা 0.24%",
       "value": 0.2,
       "ev": 0.244,
       "side": "inline",
@@ -559,7 +559,7 @@
      }
     ],
     "confidence": "নিম্ন",
-    "method": "Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি’ দিকের (৫৩.৫%) মধ্যে সবচেয়ে সম্ভাব্য মান",
+    "method": "Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি’ দিকের (৫২.৫%) মধ্যে সবচেয়ে সম্ভাব্য মান",
     "baseline": "forecast",
     "vs_previous": "আগের মানের (0.3%) চেয়ে কম",
     "headline": "Core PCE Price Index m/m সম্ভাব্য 0.2% — Forecast-এর সমান (0.2%)",
@@ -574,7 +574,7 @@
      "title": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি (সবচেয়ে সম্ভাব্য)",
      "condition": "Actual Forecast (0.2%)-এর সমান বা খুব কাছাকাছি এলে",
      "usd_bias": "flat",
-     "prob": 53.5,
+     "prob": 52.5,
      "prob_note": null,
      "approx": false,
      "is_overall_top": true,
@@ -621,7 +621,7 @@
      "title": "বেশি সম্ভাব্য দিক (সারপ্রাইজ হলে) — USD-এর জন্য Bullish ডেটা",
      "condition": "Actual Forecast (0.2%)-এর চেয়ে স্পষ্টভাবে বেশি এলে",
      "usd_bias": "up",
-     "prob": 44.5,
+     "prob": 45.5,
      "prob_note": null,
      "approx": false,
      "is_overall_top": false,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:47:46Z",
+ "generated_at": "2026-12-22T07:27:40Z",
  "sources": {
   "polymarket": "ok",
   "kalshi": "ok",
@@ -67,7 +67,7 @@
      },
      {
       "label": ">0.1% ও ≤0.2%",
-      "prob": 53.5,
+      "prob": 52.5,
       "interval": [
        0.1,
        0.2
@@ -76,7 +76,7 @@
      },
      {
       "label": ">0.2% ও ≤0.3%",
-      "prob": 42.0,
+      "prob": 43.5,
       "interval": [
        0.2,
        0.3
@@ -85,7 +85,7 @@
      },
      {
       "label": ">0.3% ও ≤0.4%",
-      "prob": 2.0,
+      "prob": 1.5,
       "interval": [
        0.3,
        0.4
@@ -115,12 +115,12 @@
      },
      {
       "strike": 0.2,
-      "prob_above": 44.5,
+      "prob_above": 45.5,
       "inclusive": false
      },
      {
       "strike": 0.3,
-      "prob_above": 2.5,
+      "prob_above": 2.0,
       "inclusive": false
      },
      {
@@ -139,8 +139,8 @@
     "ref_value": "0.2%",
     "polymarket": null,
     "kalshi": {
-     "above": 44.5,
-     "inline": 53.5,
+     "above": 45.5,
+     "inline": 52.5,
      "below": 2.0
     }
    },
@@ -148,7 +148,7 @@
     "polymarket": null,
     "kalshi": {
      "label": ">0.1% ও ≤0.2%",
-     "prob": 53.5,
+     "prob": 52.5,
      "interval": [
       0.1,
       0.2
