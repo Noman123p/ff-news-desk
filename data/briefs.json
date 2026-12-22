@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T08:48:31Z",
+ "generated_at": "2026-12-22T17:31:27Z",
  "window_hours": 24,
  "has_major_today": true,
  "has_briefs": true,
@@ -12,24 +12,40 @@
  },
  "briefs": [
   {
-   "id": "c2c8c0b51060",
-   "time_utc": "2026-12-22T15:00:00Z",
-   "time_dhaka": "22 Dec, 09:00 PM",
-   "impact": "Medium",
-   "title": "CB Consumer Confidence",
-   "category_bn": "অর্থনৈতিক ডেটা",
+   "id": "58fadcef60fe",
+   "time_utc": "2026-12-23T13:30:00Z",
+   "time_dhaka": "23 Dec, 07:30 PM",
+   "impact": "High",
+   "title": "Core PCE Price Index m/m",
+   "category_bn": "কোর PCE মূল্যস্ফীতি",
    "events": [
     {
-     "id": "c2c8c0b51060",
-     "title": "CB Consumer Confidence",
+     "id": "58fadcef60fe",
+     "title": "Core PCE Price Index m/m",
+     "impact": "High",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "actual": ""
+    },
+    {
+     "id": "ae697abe63d5",
+     "title": "Final GDP Price Index q/q",
      "impact": "Medium",
-     "forecast": "101.6",
-     "previous": "103.3",
+     "forecast": "1.9%",
+     "previous": "1.9%",
+     "actual": ""
+    },
+    {
+     "id": "574eb9763a50",
+     "title": "Final GDP q/q",
+     "impact": "High",
+     "forecast": "4.3%",
+     "previous": "4.3%",
      "actual": ""
     }
    ],
    "likely": {
-    "text": "ঝোঁক: নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি (বাজারের % নেই — নিশ্চয়তা কম)",
+    "text": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি সবচেয়ে সম্ভাব্য — ৫৭.৫%; সারপ্রাইজ হলে বেশি সম্ভাব্য দিক: Forecast-এর চেয়ে বেশি ৪১.০%, উল্টো দিক ১.৫%",
     "usd_bias": "flat",
     "impact": {
      "gold": "Gold: নিউট্রাল — সীমিত মুভ; রিলিজের আগের পজিশন খুলে গেলে ছোট উইক, তারপর আগের ট্রেন্ডে ফেরা।",
@@ -39,31 +55,32 @@
     }
    },
    "alternative": {
-    "text": "বেশি সম্ভাব্য দিক (আনুমানিক) — USD-এর জন্য Bearish ডেটা: Actual Forecast (101.6)-এর চেয়ে স্পষ্টভাবে কম এলে",
-    "usd_bias": "down",
-    "prob": null,
+    "text": "বেশি সম্ভাব্য দিক (সারপ্রাইজ হলে) — USD-এর জন্য Bullish ডেটা: Actual Forecast (0.2%)-এর চেয়ে স্পষ্টভাবে বেশি এলে",
+    "usd_bias": "up",
+    "prob": 41.0,
     "impact": {
-     "gold": "Gold: Bullish — উপরে (আনুমানিক ০.২–০.৬%); ডলার ও ইল্ড নামলে গোল্ড সাধারণত সাপোর্ট পায়।",
-     "btc": "BTC: Bullish — উপরে (আনুমানিক ০.৫–১.৫%); রেট কাটের আশায় রিস্ক-অন; শর্ট স্কুইজে দ্রুত PUMP হতে পারে।",
-     "crypto": "Altcoin: Bullish — BTC-এর চেয়ে বেশি % উঠতে পারে (আনুমানিক ১–৩%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।",
-     "forex": "DXY: Bearish (আনুমানিক ০.১–০.৩%) · EUR/USD: Bullish (আনুমানিক ০.১–০.৪%) · GBP/USD: Bullish · USD/JPY: Bearish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+     "gold": "Gold: Bearish — নিচে (আনুমানিক ০.৫–১.৫%); ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।",
+     "btc": "BTC: Bearish — নিচে (আনুমানিক ১–৩%); টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।",
+     "crypto": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে (আনুমানিক ২–৫%); হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।",
+     "forex": "DXY: Bullish (আনুমানিক ০.৩–০.৭%) · EUR/USD: Bearish (আনুমানিক ০.৩–০.৮%) · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
     }
    },
    "reasons": [
-    "বাজার/নাউকাস্ট নেই — শুধু FF Forecast-এর ভিত্তিতে",
-    "Forecast আগের মানের চেয়ে কম — সারপ্রাইজ হলে সেদিকে ঝুঁকি একটু বেশি (শুধু ট্রেন্ড-ঝোঁক)"
+    "Kalshi — Forecast 0.2%-এর তুলনায়",
+    "Cleveland Fed Inflation Nowcast: 0.25% → Forecast (0.2%)-এর কাছাকাছি/সমান",
+    "নাউকাস্ট বাজারের সবচেয়ে সম্ভাব্য ফলাফলের সাথে একমত"
    ],
-   "confidence_bn": "নিম্ন — বাজারের % নেই",
+   "confidence_bn": "নিম্ন",
    "typical_range": {
-    "gold": "0.1–0.4%",
-    "btc": "0.3–1%",
+    "gold": "0.5–1.5%",
+    "btc": "1–3%",
     "note": "আনুমানিক ঐতিহাসিক প্রথম-ঘণ্টার মুভ — পূর্বাভাস নয়"
    },
    "disclaimer": "এটি সম্ভাবনাভিত্তিক বিশ্লেষণ, কোনো গ্যারান্টি নয়। রিলিজের সময় স্প্রেড ও স্লিপেজ বাড়ে — SL ছাড়া ট্রেড নয়।",
    "verdict_top": {
     "key": "inline",
     "label": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
-    "pct": null
+    "pct": 57.5
    }
   }
  ]

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T08:48:31Z",
+ "generated_at": "2026-12-22T17:31:27Z",
  "today_dhaka": "2026-12-22",
  "order": [
   "c2c8c0b51060",
@@ -389,13 +389,13 @@
      "ok": true,
      "url": "https://kalshi.com/markets/kxpcecore",
      "title": "How much will core PCE increase in Nov 2026?",
-     "updated_at": "2026-12-22T07:27:40Z",
+     "updated_at": "2026-12-22T17:31:27Z",
      "closes_utc": "2026-12-23T13:25:00Z",
-     "headline": "সবচেয়ে সম্ভাব্য: >0.1% ও ≤0.2% — ৫২.৫%",
+     "headline": "সবচেয়ে সম্ভাব্য: >0.1% ও ≤0.2% — ৫৭.৫%",
      "outcomes": [
       {
        "label": "≤ 0%",
-       "prob": 1.5,
+       "prob": 1.0,
        "interval": [
         null,
         0.0
@@ -413,7 +413,7 @@
       },
       {
        "label": ">0.1% ও ≤0.2%",
-       "prob": 52.5,
+       "prob": 57.5,
        "interval": [
         0.1,
         0.2
@@ -422,7 +422,7 @@
       },
       {
        "label": ">0.2% ও ≤0.3%",
-       "prob": 43.5,
+       "prob": 39.5,
        "interval": [
         0.2,
         0.3
@@ -431,7 +431,7 @@
       },
       {
        "label": ">0.3% ও ≤0.4%",
-       "prob": 1.5,
+       "prob": 1.0,
        "interval": [
         0.3,
         0.4
@@ -450,9 +450,9 @@
      ],
      "kind_detail": "thresholds",
      "vs_forecast": {
-      "above": 45.5,
-      "inline": 52.5,
-      "below": 2.0
+      "above": 41.0,
+      "inline": 57.5,
+      "below": 1.5
      },
      "fed_view": null,
      "low_liquidity": false,
@@ -466,8 +466,8 @@
      "value": 0.25,
      "unit": "%",
      "label": "Core PCE Inflation (m/m) · 2026-11",
-     "as_of": "2026-12-21",
-     "as_of_label": "2026-12-21",
+     "as_of": "2026-12-22",
+     "as_of_label": "2026-12-22",
      "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
      "note": "দৈনিক আপডেট হওয়া মডেল-অনুমান (তেল ও পেট্রলের দাম + আগের ডেটা)। বাজারের সম্ভাবনা নয়।"
     },
@@ -483,19 +483,19 @@
    "verdict": {
     "kind": "data",
     "probs": {
-     "above": 45.5,
-     "inline": 52.5,
-     "below": 2.0
+     "above": 41.0,
+     "inline": 57.5,
+     "below": 1.5
     },
     "top": {
      "key": "inline",
      "label": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
-     "pct": 52.5
+     "pct": 57.5
     },
     "second": {
      "key": "above",
      "label": "Forecast-এর চেয়ে বেশি",
-     "pct": 45.5
+     "pct": 41.0
     },
     "basis": [
      "Kalshi — Forecast 0.2%-এর তুলনায়",
@@ -514,10 +514,10 @@
     "third": {
      "key": "below",
      "label": "Forecast-এর চেয়ে কম",
-     "pct": 2.0
+     "pct": 1.5
     },
     "total": 100.0,
-    "summary": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি সবচেয়ে সম্ভাব্য — ৫২.৫%; সারপ্রাইজ হলে বেশি সম্ভাব্য দিক: Forecast-এর চেয়ে বেশি ৪৫.৫%, উল্টো দিক ২.০%"
+    "summary": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি সবচেয়ে সম্ভাব্য — ৫৭.৫%; সারপ্রাইজ হলে বেশি সম্ভাব্য দিক: Forecast-এর চেয়ে বেশি ৪১.০%, উল্টো দিক ১.৫%"
    },
    "prediction": {
     "kind": "data",
@@ -525,15 +525,15 @@
     "value": 0.2,
     "value_text": "0.2%",
     "compare": "Forecast-এর সমান (0.2%)",
-    "value_prob": 52.5,
+    "value_prob": 57.5,
     "side": "inline",
     "ev_text": "সব মার্কেট মিলিয়ে গড় প্রত্যাশা 0.24%",
     "inputs": [
      {
       "name": "Kalshi",
-      "text": "সবচেয়ে সম্ভাব্য 0.2% (৫২.৫%), গড় প্রত্যাশা 0.24%",
+      "text": "সবচেয়ে সম্ভাব্য 0.2% (৫৭.৫%), গড় প্রত্যাশা 0.24%",
       "value": 0.2,
-      "ev": 0.244,
+      "ev": 0.241,
       "side": "inline",
       "agree": true
      },
@@ -559,7 +559,7 @@
      }
     ],
     "confidence": "নিম্ন",
-    "method": "Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি’ দিকের (৫২.৫%) মধ্যে সবচেয়ে সম্ভাব্য মান",
+    "method": "Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি’ দিকের (৫৭.৫%) মধ্যে সবচেয়ে সম্ভাব্য মান",
     "baseline": "forecast",
     "vs_previous": "আগের মানের (0.3%) চেয়ে কম",
     "headline": "Core PCE Price Index m/m সম্ভাব্য 0.2% — Forecast-এর সমান (0.2%)",
@@ -574,7 +574,7 @@
      "title": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি (সবচেয়ে সম্ভাব্য)",
      "condition": "Actual Forecast (0.2%)-এর সমান বা খুব কাছাকাছি এলে",
      "usd_bias": "flat",
-     "prob": 52.5,
+     "prob": 57.5,
      "prob_note": null,
      "approx": false,
      "is_overall_top": true,
@@ -621,7 +621,7 @@
      "title": "বেশি সম্ভাব্য দিক (সারপ্রাইজ হলে) — USD-এর জন্য Bullish ডেটা",
      "condition": "Actual Forecast (0.2%)-এর চেয়ে স্পষ্টভাবে বেশি এলে",
      "usd_bias": "up",
-     "prob": 45.5,
+     "prob": 41.0,
      "prob_note": null,
      "approx": false,
      "is_overall_top": false,
@@ -668,7 +668,7 @@
      "title": "উল্টো দিক — USD-এর জন্য Bearish ডেটা",
      "condition": "Actual Forecast (0.2%)-এর চেয়ে স্পষ্টভাবে কম এলে",
      "usd_bias": "down",
-     "prob": 2.0,
+     "prob": 1.5,
      "prob_note": null,
      "approx": false,
      "is_overall_top": false,
