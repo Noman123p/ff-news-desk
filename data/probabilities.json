@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:31:27Z",
+ "generated_at": "2026-12-23T05:53:59Z",
  "sources": {
   "polymarket": "ok",
   "kalshi": "ok",
@@ -49,7 +49,7 @@
     "outcomes": [
      {
       "label": "≤ 0%",
-      "prob": 1.0,
+      "prob": 0.5,
       "interval": [
        null,
        0.0
@@ -58,7 +58,7 @@
      },
      {
       "label": ">0% ও ≤0.1%",
-      "prob": 0.5,
+      "prob": 1.0,
       "interval": [
        0.0,
        0.1
@@ -67,7 +67,7 @@
      },
      {
       "label": ">0.1% ও ≤0.2%",
-      "prob": 57.5,
+      "prob": 50.0,
       "interval": [
        0.1,
        0.2
@@ -76,7 +76,7 @@
      },
      {
       "label": ">0.2% ও ≤0.3%",
-      "prob": 39.5,
+      "prob": 47.0,
       "interval": [
        0.2,
        0.3
@@ -105,7 +105,7 @@
     "thresholds": [
      {
       "strike": 0.0,
-      "prob_above": 99.0,
+      "prob_above": 99.5,
       "inclusive": false
      },
      {
@@ -115,7 +115,7 @@
      },
      {
       "strike": 0.2,
-      "prob_above": 41.0,
+      "prob_above": 48.5,
       "inclusive": false
      },
      {
@@ -139,8 +139,8 @@
     "ref_value": "0.2%",
     "polymarket": null,
     "kalshi": {
-     "above": 41.0,
-     "inline": 57.5,
+     "above": 48.5,
+     "inline": 50.0,
      "below": 1.5
     }
    },
@@ -148,7 +148,7 @@
     "polymarket": null,
     "kalshi": {
      "label": ">0.1% ও ≤0.2%",
-     "prob": 57.5,
+     "prob": 50.0,
      "interval": [
       0.1,
       0.2

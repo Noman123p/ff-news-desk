@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:59:21Z",
+ "generated_at": "2026-12-23T05:53:59Z",
  "today_dhaka": "2026-12-23",
  "order": [
   "58fadcef60fe",
@@ -93,13 +93,13 @@
      "ok": true,
      "url": "https://kalshi.com/markets/kxpcecore",
      "title": "How much will core PCE increase in Nov 2026?",
-     "updated_at": "2026-12-22T17:31:27Z",
+     "updated_at": "2026-12-23T05:53:59Z",
      "closes_utc": "2026-12-23T13:25:00Z",
-     "headline": "সবচেয়ে সম্ভাব্য: >0.1% ও ≤0.2% — ৫৭.৫%",
+     "headline": "সবচেয়ে সম্ভাব্য: >0.1% ও ≤0.2% — ৫০.০%",
      "outcomes": [
       {
        "label": "≤ 0%",
-       "prob": 1.0,
+       "prob": 0.5,
        "interval": [
         null,
         0.0
@@ -108,7 +108,7 @@
       },
       {
        "label": ">0% ও ≤0.1%",
-       "prob": 0.5,
+       "prob": 1.0,
        "interval": [
         0.0,
         0.1
@@ -117,7 +117,7 @@
       },
       {
        "label": ">0.1% ও ≤0.2%",
-       "prob": 57.5,
+       "prob": 50.0,
        "interval": [
         0.1,
         0.2
@@ -126,7 +126,7 @@
       },
       {
        "label": ">0.2% ও ≤0.3%",
-       "prob": 39.5,
+       "prob": 47.0,
        "interval": [
         0.2,
         0.3
@@ -154,8 +154,8 @@
      ],
      "kind_detail": "thresholds",
      "vs_forecast": {
-      "above": 41.0,
-      "inline": 57.5,
+      "above": 48.5,
+      "inline": 50.0,
       "below": 1.5
      },
      "fed_view": null,
@@ -187,19 +187,19 @@
    "verdict": {
     "kind": "data",
     "probs": {
-     "above": 41.0,
-     "inline": 57.5,
+     "above": 48.5,
+     "inline": 50.0,
      "below": 1.5
     },
     "top": {
      "key": "inline",
      "label": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
-     "pct": 57.5
+     "pct": 50.0
     },
     "second": {
      "key": "above",
      "label": "Forecast-এর চেয়ে বেশি",
-     "pct": 41.0
+     "pct": 48.5
     },
     "basis": [
      "Kalshi — Forecast 0.2%-এর তুলনায়",
@@ -221,7 +221,7 @@
      "pct": 1.5
     },
     "total": 100.0,
-    "summary": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি সবচেয়ে সম্ভাব্য — ৫৭.৫%; সারপ্রাইজ হলে বেশি সম্ভাব্য দিক: Forecast-এর চেয়ে বেশি ৪১.০%, উল্টো দিক ১.৫%"
+    "summary": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি সবচেয়ে সম্ভাব্য — ৫০.০%; সারপ্রাইজ হলে বেশি সম্ভাব্য দিক: Forecast-এর চেয়ে বেশি ৪৮.৫%, উল্টো দিক ১.৫%"
    },
    "prediction": {
     "kind": "data",
@@ -229,15 +229,15 @@
     "value": 0.2,
     "value_text": "0.2%",
     "compare": "Forecast-এর সমান (0.2%)",
-    "value_prob": 57.5,
+    "value_prob": 50.0,
     "side": "inline",
-    "ev_text": "সব মার্কেট মিলিয়ে গড় প্রত্যাশা 0.24%",
+    "ev_text": "সব মার্কেট মিলিয়ে গড় প্রত্যাশা 0.25%",
     "inputs": [
      {
       "name": "Kalshi",
-      "text": "সবচেয়ে সম্ভাব্য 0.2% (৫৭.৫%), গড় প্রত্যাশা 0.24%",
+      "text": "সবচেয়ে সম্ভাব্য 0.2% (৫০.০%), গড় প্রত্যাশা 0.25%",
       "value": 0.2,
-      "ev": 0.241,
+      "ev": 0.249,
       "side": "inline",
       "agree": true
      },
@@ -263,7 +263,7 @@
      }
     ],
     "confidence": "নিম্ন",
-    "method": "Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি’ দিকের (৫৭.৫%) মধ্যে সবচেয়ে সম্ভাব্য মান",
+    "method": "Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি’ দিকের (৫০.০%) মধ্যে সবচেয়ে সম্ভাব্য মান",
     "baseline": "forecast",
     "vs_previous": "আগের মানের (0.3%) চেয়ে কম",
     "headline": "Core PCE Price Index m/m সম্ভাব্য 0.2% — Forecast-এর সমান (0.2%)",
@@ -278,7 +278,7 @@
      "title": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি (সবচেয়ে সম্ভাব্য)",
      "condition": "Actual Forecast (0.2%)-এর সমান বা খুব কাছাকাছি এলে",
      "usd_bias": "flat",
-     "prob": 57.5,
+     "prob": 50.0,
      "prob_note": null,
      "approx": false,
      "is_overall_top": true,
@@ -325,7 +325,7 @@
      "title": "বেশি সম্ভাব্য দিক (সারপ্রাইজ হলে) — USD-এর জন্য Bullish ডেটা",
      "condition": "Actual Forecast (0.2%)-এর চেয়ে স্পষ্টভাবে বেশি এলে",
      "usd_bias": "up",
-     "prob": 41.0,
+     "prob": 48.5,
      "prob_note": null,
      "approx": false,
      "is_overall_top": false,
