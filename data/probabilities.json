@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T05:53:59Z",
+ "generated_at": "2026-12-23T13:39:03Z",
  "sources": {
   "polymarket": "ok",
   "kalshi": "ok",
@@ -39,122 +39,18 @@
    "time_utc": "2026-12-23T13:30:00Z",
    "polymarket": null,
    "polymarket_note": "এই ধরনের নিউজের জন্য Polymarket মার্কেট নেই",
-   "kalshi": {
-    "source": "Kalshi",
-    "title": "How much will core PCE increase in Nov 2026?",
-    "url": "https://kalshi.com/markets/kxpcecore",
-    "event_ticker": "KXPCECORE-26NOV",
-    "closes_utc": "2026-12-23T13:25:00Z",
-    "kind": "thresholds",
-    "outcomes": [
-     {
-      "label": "≤ 0%",
-      "prob": 0.5,
-      "interval": [
-       null,
-       0.0
-      ],
-      "open": "lo"
-     },
-     {
-      "label": ">0% ও ≤0.1%",
-      "prob": 1.0,
-      "interval": [
-       0.0,
-       0.1
-      ],
-      "open": "lo"
-     },
-     {
-      "label": ">0.1% ও ≤0.2%",
-      "prob": 50.0,
-      "interval": [
-       0.1,
-       0.2
-      ],
-      "open": "lo"
-     },
-     {
-      "label": ">0.2% ও ≤0.3%",
-      "prob": 47.0,
-      "interval": [
-       0.2,
-       0.3
-      ],
-      "open": "lo"
-     },
-     {
-      "label": ">0.3% ও ≤0.4%",
-      "prob": 1.0,
-      "interval": [
-       0.3,
-       0.4
-      ],
-      "open": "lo"
-     },
-     {
-      "label": "> 0.4%",
-      "prob": 0.5,
-      "interval": [
-       0.4,
-       null
-      ],
-      "open": "lo"
-     }
-    ],
-    "thresholds": [
-     {
-      "strike": 0.0,
-      "prob_above": 99.5,
-      "inclusive": false
-     },
-     {
-      "strike": 0.1,
-      "prob_above": 98.5,
-      "inclusive": false
-     },
-     {
-      "strike": 0.2,
-      "prob_above": 48.5,
-      "inclusive": false
-     },
-     {
-      "strike": 0.3,
-      "prob_above": 1.5,
-      "inclusive": false
-     },
-     {
-      "strike": 0.4,
-      "prob_above": 0.5,
-      "inclusive": false
-     }
-    ],
-    "low_liquidity": false,
-    "note": "bid/ask মাঝামাঝি দাম (স্প্রেড বড় হলে শেষ ট্রেড)"
-   },
-   "kalshi_note": null,
+   "kalshi": null,
+   "kalshi_note": "Kalshi-তে এখন খোলা মার্কেট নেই",
    "fedwatch": null,
    "vs_forecast": {
     "ref": "forecast",
     "ref_value": "0.2%",
     "polymarket": null,
-    "kalshi": {
-     "above": 48.5,
-     "inline": 50.0,
-     "below": 1.5
-    }
+    "kalshi": null
    },
    "most_likely": {
     "polymarket": null,
-    "kalshi": {
-     "label": ">0.1% ও ≤0.2%",
-     "prob": 50.0,
-     "interval": [
-      0.1,
-      0.2
-     ],
-     "open": "lo"
-    }
+    "kalshi": null
    },
    "fed_view": null
   },

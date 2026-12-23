@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T05:53:59Z",
+ "generated_at": "2026-12-23T13:39:03Z",
  "today_dhaka": "2026-12-23",
  "order": [
   "58fadcef60fe",
@@ -90,77 +90,8 @@
     {
      "name": "Kalshi",
      "kind": "market",
-     "ok": true,
-     "url": "https://kalshi.com/markets/kxpcecore",
-     "title": "How much will core PCE increase in Nov 2026?",
-     "updated_at": "2026-12-23T05:53:59Z",
-     "closes_utc": "2026-12-23T13:25:00Z",
-     "headline": "সবচেয়ে সম্ভাব্য: >0.1% ও ≤0.2% — ৫০.০%",
-     "outcomes": [
-      {
-       "label": "≤ 0%",
-       "prob": 0.5,
-       "interval": [
-        null,
-        0.0
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">0% ও ≤0.1%",
-       "prob": 1.0,
-       "interval": [
-        0.0,
-        0.1
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">0.1% ও ≤0.2%",
-       "prob": 50.0,
-       "interval": [
-        0.1,
-        0.2
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">0.2% ও ≤0.3%",
-       "prob": 47.0,
-       "interval": [
-        0.2,
-        0.3
-       ],
-       "open": "lo"
-      },
-      {
-       "label": ">0.3% ও ≤0.4%",
-       "prob": 1.0,
-       "interval": [
-        0.3,
-        0.4
-       ],
-       "open": "lo"
-      },
-      {
-       "label": "> 0.4%",
-       "prob": 0.5,
-       "interval": [
-        0.4,
-        null
-       ],
-       "open": "lo"
-      }
-     ],
-     "kind_detail": "thresholds",
-     "vs_forecast": {
-      "above": 48.5,
-      "inline": 50.0,
-      "below": 1.5
-     },
-     "fed_view": null,
-     "low_liquidity": false,
-     "context_only": false
+     "ok": false,
+     "note": "Kalshi-তে এখন খোলা মার্কেট নেই"
     },
     {
      "name": "Cleveland Fed Nowcast",
@@ -180,33 +111,23 @@
      "kind": "consensus",
      "ok": true,
      "headline": "বাজারের সাধারণ প্রত্যাশা: 0.2%",
-     "updated_at": "2026-12-22T22:59:21Z",
+     "updated_at": "2026-12-23T13:39:03Z",
      "url": "https://www.forexfactory.com/calendar?day=dec23.2026"
     }
    ],
    "verdict": {
     "kind": "data",
-    "probs": {
-     "above": 48.5,
-     "inline": 50.0,
-     "below": 1.5
-    },
+    "probs": null,
     "top": {
      "key": "inline",
      "label": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি",
-     "pct": 50.0
+     "pct": null
     },
-    "second": {
-     "key": "above",
-     "label": "Forecast-এর চেয়ে বেশি",
-     "pct": 48.5
-    },
+    "second": null,
     "basis": [
-     "Kalshi — Forecast 0.2%-এর তুলনায়",
-     "Cleveland Fed Inflation Nowcast: 0.25% → Forecast (0.2%)-এর কাছাকাছি/সমান",
-     "নাউকাস্ট বাজারের সবচেয়ে সম্ভাব্য ফলাফলের সাথে একমত"
+     "Cleveland Fed Inflation Nowcast: 0.25% → Forecast (0.2%)-এর কাছাকাছি/সমান"
     ],
-    "confidence": "নিম্ন",
+    "confidence": "নিম্ন — বাজারের % নেই",
     "context": null,
     "labels": {
      "above": "Forecast-এর চেয়ে বেশি",
@@ -215,13 +136,7 @@
     },
     "baseline": "forecast",
     "baseline_text": "তুলনা: Forecast",
-    "third": {
-     "key": "below",
-     "label": "Forecast-এর চেয়ে কম",
-     "pct": 1.5
-    },
-    "total": 100.0,
-    "summary": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি সবচেয়ে সম্ভাব্য — ৫০.০%; সারপ্রাইজ হলে বেশি সম্ভাব্য দিক: Forecast-এর চেয়ে বেশি ৪৮.৫%, উল্টো দিক ১.৫%"
+    "summary": "ঝোঁক: নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি (বাজারের % নেই — নিশ্চয়তা কম)"
    },
    "prediction": {
     "kind": "data",
@@ -229,18 +144,10 @@
     "value": 0.2,
     "value_text": "0.2%",
     "compare": "Forecast-এর সমান (0.2%)",
-    "value_prob": 50.0,
+    "value_prob": null,
     "side": "inline",
-    "ev_text": "সব মার্কেট মিলিয়ে গড় প্রত্যাশা 0.25%",
+    "ev_text": null,
     "inputs": [
-     {
-      "name": "Kalshi",
-      "text": "সবচেয়ে সম্ভাব্য 0.2% (৫০.০%), গড় প্রত্যাশা 0.25%",
-      "value": 0.2,
-      "ev": 0.249,
-      "side": "inline",
-      "agree": true
-     },
      {
       "name": "Cleveland Fed Inflation Nowcast",
       "text": "0.25% → Forecast-এর সমান (0.2%)",
@@ -262,8 +169,8 @@
       "agree": true
      }
     ],
-    "confidence": "নিম্ন",
-    "method": "Kalshi-এর ব্র্যাকেট-সম্ভাবনা মিলিয়ে; ‘নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি’ দিকের (৫০.০%) মধ্যে সবচেয়ে সম্ভাব্য মান",
+    "confidence": "নিম্ন — বাজারের % নেই",
+    "method": "প্রেডিকশন মার্কেট নেই — নাউকাস্ট মডেলের মান (রাউন্ড করা)",
     "baseline": "forecast",
     "vs_previous": "আগের মানের (0.3%) চেয়ে কম",
     "headline": "Core PCE Price Index m/m সম্ভাব্য 0.2% — Forecast-এর সমান (0.2%)",
@@ -275,14 +182,14 @@
      "key": "inline",
      "rank": 1,
      "role": "most_likely",
-     "title": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি (সবচেয়ে সম্ভাব্য)",
+     "title": "নিউট্রাল — প্রত্যাশার (Forecast) কাছাকাছি — বেশি সম্ভাব্য (আনুমানিক)",
      "condition": "Actual Forecast (0.2%)-এর সমান বা খুব কাছাকাছি এলে",
      "usd_bias": "flat",
-     "prob": 50.0,
-     "prob_note": null,
-     "approx": false,
+     "prob": null,
+     "prob_note": "এই ইভেন্টের ফলাফলের সরাসরি বাজার নেই",
+     "approx": true,
      "is_overall_top": true,
-     "note": null,
+     "note": "বাজারের % নেই — Cleveland Fed Inflation Nowcast নাউকাস্ট অনুযায়ী আনুমানিক ক্রম।",
      "why": "ফলাফল প্রত্যাশার কাছাকাছি হলে বাজারে নতুন তথ্য কম — রিলিজের আগের পজিশন খুলে যাওয়াই মূল মুভ।",
      "markets": {
       "gold": {
@@ -322,11 +229,11 @@
      "key": "above",
      "rank": 2,
      "role": "likelier_direction",
-     "title": "বেশি সম্ভাব্য দিক (সারপ্রাইজ হলে) — USD-এর জন্য Bullish ডেটা",
+     "title": "সারপ্রাইজ: দিক ১ — USD-এর জন্য Bullish ডেটা",
      "condition": "Actual Forecast (0.2%)-এর চেয়ে স্পষ্টভাবে বেশি এলে",
      "usd_bias": "up",
-     "prob": 48.5,
-     "prob_note": null,
+     "prob": null,
+     "prob_note": "এই ইভেন্টের ফলাফলের সরাসরি বাজার নেই",
      "approx": false,
      "is_overall_top": false,
      "note": null,
@@ -369,11 +276,11 @@
      "key": "below",
      "rank": 3,
      "role": "opposite_direction",
-     "title": "উল্টো দিক — USD-এর জন্য Bearish ডেটা",
+     "title": "সারপ্রাইজ: দিক ২ — USD-এর জন্য Bearish ডেটা",
      "condition": "Actual Forecast (0.2%)-এর চেয়ে স্পষ্টভাবে কম এলে",
      "usd_bias": "down",
-     "prob": 1.5,
-     "prob_note": null,
+     "prob": null,
+     "prob_note": "এই ইভেন্টের ফলাফলের সরাসরি বাজার নেই",
      "approx": false,
      "is_overall_top": false,
      "note": null,
@@ -493,7 +400,7 @@
      "kind": "consensus",
      "ok": true,
      "headline": "বাজারের সাধারণ প্রত্যাশা: 1.9%",
-     "updated_at": "2026-12-22T22:59:21Z",
+     "updated_at": "2026-12-23T13:39:03Z",
      "url": "https://www.forexfactory.com/calendar?day=dec23.2026"
     }
    ],
@@ -781,7 +688,7 @@
      "kind": "consensus",
      "ok": true,
      "headline": "বাজারের সাধারণ প্রত্যাশা: 4.3%",
-     "updated_at": "2026-12-22T22:59:21Z",
+     "updated_at": "2026-12-23T13:39:03Z",
      "url": "https://www.forexfactory.com/calendar?day=dec23.2026"
     }
    ],
