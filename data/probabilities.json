@@ -1,9 +1,153 @@
 {
- "generated_at": "2026-12-26T18:54:17Z",
+ "generated_at": "2026-12-27T06:58:53Z",
  "sources": {
   "polymarket": "ok",
   "kalshi": "ok",
-  "cme_fedwatch": null
+  "cme_fedwatch": "CME সাইট অটোমেটেড অ্যাক্সেস ব্লক করে (HTTP 403); অফিসিয়াল FedWatch API পেইড। তাই সংখ্যা সরাসরি নেওয়া হয়নি — লিংকে গিয়ে মিলিয়ে নিন।"
  },
- "by_event": {}
+ "by_event": {
+  "54b4a7c83d48": {
+   "event_id": "54b4a7c83d48",
+   "title": "FOMC Meeting Minutes",
+   "category": "fed_talk",
+   "category_bn": "Fed বক্তব্য/মিনিটস",
+   "usd_dir": 1,
+   "time_utc": "2026-12-30T19:00:00Z",
+   "polymarket": {
+    "source": "Polymarket",
+    "title": "Fed Decision in January?",
+    "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+    "closes_utc": "2027-01-28T04:59:00Z",
+    "volume_usd": 25507364,
+    "outcomes": [
+     {
+      "label": "25 bps increase",
+      "prob": 88.5,
+      "interval": null,
+      "volume": 7102436
+     },
+     {
+      "label": "No change",
+      "prob": 10.5,
+      "interval": null,
+      "volume": 5718162
+     },
+     {
+      "label": "50+ bps increase",
+      "prob": 0.8,
+      "interval": null,
+      "volume": 3817113
+     },
+     {
+      "label": "50+ bps decrease",
+      "prob": 0.5,
+      "interval": null,
+      "volume": 4171723
+     },
+     {
+      "label": "25 bps decrease",
+      "prob": 0.4,
+      "interval": null,
+      "volume": 4697931
+     }
+    ],
+    "note": "Yes-দাম = বাজারের আনুমানিক সম্ভাবনা (পরবর্তী FOMC মিটিং)"
+   },
+   "polymarket_note": null,
+   "kalshi": {
+    "source": "Kalshi",
+    "title": "Fed decision in Jan 2027?",
+    "url": "https://kalshi.com/markets/kxfeddecision",
+    "event_ticker": "KXFEDDECISION-27JAN",
+    "closes_utc": "2027-01-27T18:59:00Z",
+    "kind": "buckets",
+    "outcomes": [
+     {
+      "label": "Hike 25bps",
+      "prob": 88.5,
+      "interval": null
+     },
+     {
+      "label": "Fed maintains rate",
+      "prob": 10.5,
+      "interval": null
+     },
+     {
+      "label": "Hike >25bps",
+      "prob": 1.5,
+      "interval": null
+     },
+     {
+      "label": "Cut >25bps",
+      "prob": 0.5,
+      "interval": null
+     },
+     {
+      "label": "Cut 25bps",
+      "prob": 0.5,
+      "interval": null
+     }
+    ],
+    "thresholds": null,
+    "low_liquidity": false,
+    "note": "bid/ask মাঝামাঝি দাম (স্প্রেড বড় হলে শেষ ট্রেড) · পরবর্তী FOMC মিটিং"
+   },
+   "kalshi_note": null,
+   "fedwatch": {
+    "source": "CME FedWatch",
+    "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
+    "available": false,
+    "reason": "CME সাইট অটোমেটেড অ্যাক্সেস ব্লক করে (HTTP 403); অফিসিয়াল FedWatch API পেইড। তাই সংখ্যা সরাসরি নেওয়া হয়নি — লিংকে গিয়ে মিলিয়ে নিন।",
+    "proxy_source": "Kalshi",
+    "proxy_outcomes": [
+     {
+      "label": "Hike 25bps",
+      "prob": 88.5,
+      "interval": null
+     },
+     {
+      "label": "Fed maintains rate",
+      "prob": 10.5,
+      "interval": null
+     },
+     {
+      "label": "Hike >25bps",
+      "prob": 1.5,
+      "interval": null
+     }
+    ]
+   },
+   "vs_forecast": {
+    "ref": null,
+    "ref_value": null,
+    "polymarket": null,
+    "kalshi": null
+   },
+   "most_likely": {
+    "polymarket": {
+     "label": "25 bps increase",
+     "prob": 88.5,
+     "interval": null,
+     "volume": 7102436
+    },
+    "kalshi": {
+     "label": "Hike 25bps",
+     "prob": 88.5,
+     "interval": null
+    }
+   },
+   "fed_view": {
+    "polymarket": {
+     "hike": 88.7,
+     "hold": 10.4,
+     "cut": 0.9
+    },
+    "kalshi": {
+     "hike": 88.7,
+     "hold": 10.3,
+     "cut": 1.0
+    }
+   }
+  }
+ }
 }
