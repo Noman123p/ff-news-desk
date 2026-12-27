@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T06:58:53Z",
+ "generated_at": "2026-12-27T18:51:12Z",
  "sources": {
   "polymarket": "ok",
   "kalshi": "ok",
@@ -18,37 +18,37 @@
     "title": "Fed Decision in January?",
     "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
     "closes_utc": "2027-01-28T04:59:00Z",
-    "volume_usd": 25507364,
+    "volume_usd": 26324837,
     "outcomes": [
      {
       "label": "25 bps increase",
-      "prob": 88.5,
+      "prob": 90.5,
       "interval": null,
-      "volume": 7102436
+      "volume": 7341799
      },
      {
       "label": "No change",
-      "prob": 10.5,
+      "prob": 8.5,
       "interval": null,
-      "volume": 5718162
+      "volume": 5824303
      },
      {
       "label": "50+ bps increase",
-      "prob": 0.8,
+      "prob": 0.7,
       "interval": null,
-      "volume": 3817113
+      "volume": 3918635
      },
      {
       "label": "50+ bps decrease",
       "prob": 0.5,
       "interval": null,
-      "volume": 4171723
+      "volume": 4338952
      },
      {
       "label": "25 bps decrease",
       "prob": 0.4,
       "interval": null,
-      "volume": 4697931
+      "volume": 4901150
      }
     ],
     "note": "Yes-দাম = বাজারের আনুমানিক সম্ভাবনা (পরবর্তী FOMC মিটিং)"
@@ -69,7 +69,7 @@
      },
      {
       "label": "Fed maintains rate",
-      "prob": 10.5,
+      "prob": 9.5,
       "interval": null
      },
      {
@@ -107,7 +107,7 @@
      },
      {
       "label": "Fed maintains rate",
-      "prob": 10.5,
+      "prob": 9.5,
       "interval": null
      },
      {
@@ -126,9 +126,9 @@
    "most_likely": {
     "polymarket": {
      "label": "25 bps increase",
-     "prob": 88.5,
+     "prob": 90.5,
      "interval": null,
-     "volume": 7102436
+     "volume": 7341799
     },
     "kalshi": {
      "label": "Hike 25bps",
@@ -138,13 +138,13 @@
    },
    "fed_view": {
     "polymarket": {
-     "hike": 88.7,
-     "hold": 10.4,
+     "hike": 90.7,
+     "hold": 8.4,
      "cut": 0.9
     },
     "kalshi": {
-     "hike": 88.7,
-     "hold": 10.3,
+     "hike": 89.6,
+     "hold": 9.5,
      "cut": 1.0
     }
    }
