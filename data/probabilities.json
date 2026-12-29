@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T01:48:38Z",
+ "generated_at": "2026-12-29T17:56:17Z",
  "sources": {
   "polymarket": "ok",
   "kalshi": "ok",
@@ -42,37 +42,37 @@
     "title": "Fed Decision in January?",
     "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
     "closes_utc": "2027-01-28T04:59:00Z",
-    "volume_usd": 29056613,
+    "volume_usd": 29567569,
     "outcomes": [
      {
       "label": "25 bps increase",
       "prob": 86.5,
       "interval": null,
-      "volume": 7960493
+      "volume": 8339098
      },
      {
       "label": "No change",
-      "prob": 11.5,
+      "prob": 12.5,
       "interval": null,
-      "volume": 6598784
+      "volume": 6697021
      },
      {
       "label": "50+ bps increase",
       "prob": 0.7,
       "interval": null,
-      "volume": 4425244
+      "volume": 4448428
      },
      {
       "label": "50+ bps decrease",
       "prob": 0.4,
       "interval": null,
-      "volume": 4666193
+      "volume": 4668777
      },
      {
       "label": "25 bps decrease",
       "prob": 0.4,
       "interval": null,
-      "volume": 5405898
+      "volume": 5415105
      }
     ],
     "note": "Yes-দাম = বাজারের আনুমানিক সম্ভাবনা (পরবর্তী FOMC মিটিং)"
@@ -88,12 +88,12 @@
     "outcomes": [
      {
       "label": "Hike 25bps",
-      "prob": 88.5,
+      "prob": 86.5,
       "interval": null
      },
      {
       "label": "Fed maintains rate",
-      "prob": 10.5,
+      "prob": 11.5,
       "interval": null
      },
      {
@@ -126,12 +126,12 @@
     "proxy_outcomes": [
      {
       "label": "Hike 25bps",
-      "prob": 88.5,
+      "prob": 86.5,
       "interval": null
      },
      {
       "label": "Fed maintains rate",
-      "prob": 10.5,
+      "prob": 11.5,
       "interval": null
      },
      {
@@ -152,23 +152,23 @@
      "label": "25 bps increase",
      "prob": 86.5,
      "interval": null,
-     "volume": 7960493
+     "volume": 8339098
     },
     "kalshi": {
      "label": "Hike 25bps",
-     "prob": 88.5,
+     "prob": 86.5,
      "interval": null
     }
    },
    "fed_view": {
     "polymarket": {
-     "hike": 87.6,
-     "hold": 11.6,
+     "hike": 86.8,
+     "hold": 12.4,
      "cut": 0.8
     },
     "kalshi": {
-     "hike": 88.7,
-     "hold": 10.3,
+     "hike": 87.6,
+     "hold": 11.4,
      "cut": 1.0
     }
    }
