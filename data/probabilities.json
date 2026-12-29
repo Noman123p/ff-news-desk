@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:36:38Z",
+ "generated_at": "2026-12-29T01:48:38Z",
  "sources": {
   "polymarket": "ok",
   "kalshi": "ok",
@@ -42,37 +42,37 @@
     "title": "Fed Decision in January?",
     "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
     "closes_utc": "2027-01-28T04:59:00Z",
-    "volume_usd": 27955567,
+    "volume_usd": 29056613,
     "outcomes": [
      {
       "label": "25 bps increase",
-      "prob": 88.5,
+      "prob": 86.5,
       "interval": null,
-      "volume": 7721632
+      "volume": 7960493
      },
      {
       "label": "No change",
-      "prob": 10.5,
+      "prob": 11.5,
       "interval": null,
-      "volume": 6205808
+      "volume": 6598784
      },
      {
       "label": "50+ bps increase",
-      "prob": 0.8,
+      "prob": 0.7,
       "interval": null,
-      "volume": 4275566
+      "volume": 4425244
      },
      {
       "label": "50+ bps decrease",
       "prob": 0.4,
       "interval": null,
-      "volume": 4515025
+      "volume": 4666193
      },
      {
       "label": "25 bps decrease",
       "prob": 0.4,
       "interval": null,
-      "volume": 5237536
+      "volume": 5405898
      }
     ],
     "note": "Yes-দাম = বাজারের আনুমানিক সম্ভাবনা (পরবর্তী FOMC মিটিং)"
@@ -150,9 +150,9 @@
    "most_likely": {
     "polymarket": {
      "label": "25 bps increase",
-     "prob": 88.5,
+     "prob": 86.5,
      "interval": null,
-     "volume": 7721632
+     "volume": 7960493
     },
     "kalshi": {
      "label": "Hike 25bps",
@@ -162,8 +162,8 @@
    },
    "fed_view": {
     "polymarket": {
-     "hike": 88.8,
-     "hold": 10.4,
+     "hike": 87.6,
+     "hold": 11.6,
      "cut": 0.8
     },
     "kalshi": {
