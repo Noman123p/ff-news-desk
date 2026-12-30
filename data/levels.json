@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-30T14:11:58Z",
+ "generated_at": "2026-12-30T23:53:10Z",
  "markets": {
   "gold": {
    "label": "Gold (XAU/USD)",
    "ok": true,
    "symbol": "GC=F",
    "source": "Yahoo Finance (GC=F)",
-   "price": 3553.3,
-   "price_time": "2026-12-30T14:01:59Z",
-   "atr": 13.531,
+   "price": 3534.5,
+   "price_time": "2026-12-30T23:04:54Z",
+   "atr": 13.48,
    "dec": 1,
    "note": "COMEX গোল্ড ফিউচার (GC=F) — স্পট XAU/USD থেকে কয়েক ডলার আলাদা হতে পারে"
   },
@@ -17,9 +17,9 @@
    "ok": true,
    "symbol": "DX-Y.NYB",
    "source": "Yahoo Finance (DX-Y.NYB)",
-   "price": 106.9,
-   "price_time": "2026-12-30T14:01:59Z",
-   "atr": 0.0841,
+   "price": 106.98,
+   "price_time": "2026-12-30T23:04:56Z",
+   "atr": 0.0839,
    "dec": 2,
    "note": null
   },
@@ -28,9 +28,9 @@
    "ok": true,
    "symbol": "EURUSD=X",
    "source": "Yahoo Finance (EURUSD=X)",
-   "price": 1.0612,
-   "price_time": "2026-12-30T14:11:45Z",
-   "atr": 0.000851,
+   "price": 1.0599,
+   "price_time": "2026-12-30T23:52:41Z",
+   "atr": 0.000873,
    "dec": 4,
    "note": null
   },
@@ -39,9 +39,9 @@
    "ok": true,
    "symbol": "JPY=X",
    "source": "Yahoo Finance (JPY=X)",
-   "price": 162.4,
-   "price_time": "2026-12-30T14:12:01Z",
-   "atr": 0.1248,
+   "price": 162.45,
+   "price_time": "2026-12-30T23:53:12Z",
+   "atr": 0.1304,
    "dec": 2,
    "note": null
   },
@@ -50,9 +50,9 @@
    "ok": true,
    "symbol": "GBPUSD=X",
    "source": "Yahoo Finance (GBPUSD=X)",
-   "price": 1.2717,
-   "price_time": "2026-12-30T14:11:45Z",
-   "atr": 0.001191,
+   "price": 1.2699,
+   "price_time": "2026-12-30T23:52:41Z",
+   "atr": 0.001203,
    "dec": 4,
    "note": null
   },
@@ -61,9 +61,9 @@
    "ok": true,
    "symbol": "BTC-USD",
    "source": "Yahoo Finance (BTC-USD)",
-   "price": 48761.0,
-   "price_time": "2026-12-30T14:12:02Z",
-   "atr": 321.8,
+   "price": 49829.0,
+   "price_time": "2026-12-30T23:53:15Z",
+   "atr": 340.1,
    "dec": 0,
    "note": null
   },
@@ -72,9 +72,9 @@
    "ok": true,
    "symbol": "ETH-USD",
    "source": "Yahoo Finance (ETH-USD)",
-   "price": 1579.7,
-   "price_time": "2026-12-30T14:12:04Z",
-   "atr": 10.979,
+   "price": 1589.8,
+   "price_time": "2026-12-30T23:53:13Z",
+   "atr": 11.627,
    "dec": 1,
    "note": null
   },
@@ -83,9 +83,9 @@
    "ok": true,
    "symbol": "ES=F",
    "source": "Yahoo Finance (ES=F)",
-   "price": 7463.5,
-   "price_time": "2026-12-30T14:02:04Z",
-   "atr": 13.1813,
+   "price": 7387.5,
+   "price_time": "2026-12-30T23:04:59Z",
+   "atr": 14.0292,
    "dec": 2,
    "note": null
   },
@@ -94,16 +94,16 @@
    "ok": true,
    "symbol": "NQ=F",
    "source": "Yahoo Finance (NQ=F)",
-   "price": 28154.25,
-   "price_time": "2026-12-30T14:02:05Z",
-   "atr": 88.4542,
+   "price": 27807.25,
+   "price_time": "2026-12-30T23:04:59Z",
+   "atr": 91.4,
    "dec": 2,
    "note": null
   }
  },
  "events": {
   "54b4a7c83d48": {
-   "status": "pre",
+   "status": "released",
    "scenarios": {
     "hawk": {
      "gold": {
@@ -583,7 +583,8 @@
     "eth": "গত ৬০ দিনের ৫টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ০%",
     "es": "গত ৬০ দিনের ৭টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ৫৭%",
     "nq": "গত ৬০ দিনের ৭টা হাই-ইমপ্যাক্ট রিলিজে প্রথম ১৫ মিনিটে উল্টো ঝাঁকুনি ৫৭%"
-   }
+   },
+   "happened": null
   }
  },
  "health": {
