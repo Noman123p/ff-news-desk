@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:49:34Z",
+ "generated_at": "2027-01-01T08:00:12Z",
  "sources": {
   "polymarket": "ok",
   "kalshi": "ok",
@@ -18,37 +18,37 @@
     "title": "Fed Decision in January?",
     "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
     "closes_utc": "2027-01-28T04:59:00Z",
-    "volume_usd": 33561067,
+    "volume_usd": 33907507,
     "outcomes": [
      {
       "label": "25 bps increase",
-      "prob": 90.5,
+      "prob": 91.5,
       "interval": null,
-      "volume": 9526302
+      "volume": 9713341
      },
      {
       "label": "No change",
-      "prob": 8.5,
+      "prob": 7.5,
       "interval": null,
-      "volume": 7209775
+      "volume": 7254506
      },
      {
       "label": "50+ bps increase",
       "prob": 1.1,
       "interval": null,
-      "volume": 5350606
+      "volume": 5383736
      },
      {
       "label": "50+ bps decrease",
       "prob": 0.4,
       "interval": null,
-      "volume": 5356813
+      "volume": 5421681
      },
      {
       "label": "25 bps decrease",
       "prob": 0.2,
       "interval": null,
-      "volume": 6117571
+      "volume": 6134242
      }
     ],
     "note": "Yes-দাম = বাজারের আনুমানিক সম্ভাবনা (পরবর্তী FOMC মিটিং)"
@@ -69,7 +69,7 @@
      },
      {
       "label": "Fed maintains rate",
-      "prob": 9.5,
+      "prob": 8.5,
       "interval": null
      },
      {
@@ -107,7 +107,7 @@
      },
      {
       "label": "Fed maintains rate",
-      "prob": 9.5,
+      "prob": 8.5,
       "interval": null
      },
      {
@@ -126,9 +126,9 @@
    "most_likely": {
     "polymarket": {
      "label": "25 bps increase",
-     "prob": 90.5,
+     "prob": 91.5,
      "interval": null,
-     "volume": 9526302
+     "volume": 9713341
     },
     "kalshi": {
      "label": "Hike 25bps",
@@ -138,13 +138,13 @@
    },
    "fed_view": {
     "polymarket": {
-     "hike": 91.0,
-     "hold": 8.4,
+     "hike": 92.0,
+     "hold": 7.4,
      "cut": 0.6
     },
     "kalshi": {
-     "hike": 89.7,
-     "hold": 9.4,
+     "hike": 90.5,
+     "hold": 8.5,
      "cut": 1.0
     }
    }
