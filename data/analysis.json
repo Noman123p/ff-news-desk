@@ -1,6 +1,218 @@
 {
- "generated_at": "2027-01-01T18:09:51Z",
+ "generated_at": "2027-01-02T05:59:38Z",
  "today_dhaka": "2027-01-02",
- "order": [],
- "events": {}
+ "order": [
+  "3ba167f7ac4f"
+ ],
+ "events": {
+  "3ba167f7ac4f": {
+   "id": "3ba167f7ac4f",
+   "title": "President Trump Speaks",
+   "currency": "USD",
+   "impact": "Medium",
+   "time_utc": "2027-01-02T14:00:00Z",
+   "time_special": null,
+   "category": "speech",
+   "dir": 0,
+   "explainer": {
+    "key": "president",
+    "theme": "speech",
+    "name_bn": "প্রেসিডেন্টের বক্তব্য",
+    "what": "মার্কিন প্রেসিডেন্টের প্রকাশ্য বক্তব্য বা সংবাদ সম্মেলন।",
+    "publisher": "White House",
+    "frequency": "অনিয়মিত",
+    "why": "ট্যারিফ, Fed, ডলার বা ভূরাজনীতি নিয়ে অপ্রত্যাশিত মন্তব্যে মুহূর্তে বড় মুভ হতে পারে।",
+    "effect": "নির্দিষ্ট দিক নেই — মন্তব্যের ওপর নির্ভর করে।",
+    "ff_specs": null,
+    "source_url": null
+   },
+   "data": {
+    "actual": "",
+    "forecast": "",
+    "previous": "",
+    "revision": "",
+    "abw": 0,
+    "result": null
+   },
+   "history": [],
+   "sources": [
+    {
+     "name": "Polymarket",
+     "kind": "market",
+     "ok": false,
+     "note": "এই ধরনের নিউজের জন্য Polymarket মার্কেট নেই"
+    },
+    {
+     "name": "Kalshi",
+     "kind": "market",
+     "ok": false,
+     "note": "এই ধরনের নিউজের জন্য Kalshi মার্কেট নেই"
+    }
+   ],
+   "verdict": {
+    "kind": "speech",
+    "probs": null,
+    "top": null,
+    "second": null,
+    "basis": [],
+    "confidence": "ডেটা নেই",
+    "context": null,
+    "labels": {
+     "hawk": "USD Bullish মন্তব্য",
+     "neutral": "নিউট্রাল — নতুন কিছু নয়",
+     "dove": "USD Bearish মন্তব্য"
+    },
+    "summary": "বাজারের সম্ভাবনা-ডেটা নেই — দুই দিকেই মুভ হতে পারে; রিলিজের পর প্রথম ক্যান্ডেল দেখে সিদ্ধান্ত নিন"
+   },
+   "prediction": {
+    "kind": "speech",
+    "title": "President Trump Speaks",
+    "value_text": null,
+    "inputs": [],
+    "confidence": "ডেটা নেই",
+    "method": "বক্তব্যের ফলাফলের আগাম বাজার বা মডেল নেই — নির্দিষ্ট প্রেডিকশন দেওয়া হচ্ছে না",
+    "usd_text": null,
+    "usd_bias": null
+   },
+   "scenarios": [
+    {
+     "key": "hawk",
+     "rank": 1,
+     "role": "direction_1",
+     "title": "দিক ১ — USD-এর জন্য Bullish মন্তব্য",
+     "condition": "USD-এর জন্য Bullish (বা ঝুঁকি-বিমুখ) মন্তব্য এলে",
+     "usd_bias": "up",
+     "prob": null,
+     "prob_note": "সম্ভাবনা-ডেটা নেই",
+     "approx": false,
+     "is_overall_top": false,
+     "note": "সম্ভাবনা-ডেটা নেই — কোনো দিককে 'সবচেয়ে সম্ভাব্য' বলা হচ্ছে না; ক্রমটি শুধু সাজানোর জন্য।",
+     "why": "বক্তব্য USD-এর জন্য Bullish বা ঝুঁকি-বিমুখ (যেমন নতুন ট্যারিফ হুমকি, উঁচু ডলারের পক্ষে মন্তব্য) → সেফ-হেভেন হিসেবে USD ওঠে।",
+     "markets": {
+      "gold": {
+       "dir": "down",
+       "text": "Gold: Bearish — নিচে; ডলার ও রিয়েল ইল্ড বাড়লে সুদ-না-দেওয়া গোল্ডের আকর্ষণ কমে।"
+      },
+      "btc": {
+       "dir": "down",
+       "text": "BTC: Bearish — নিচে; টাইট লিকুইডিটি ও রিস্ক-অফে লিভারেজড লং লিকুইডেট হতে পারে।"
+      },
+      "crypto": {
+       "dir": "down",
+       "text": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়তে পারে; হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "up",
+       "dxy": "↑",
+       "eurusd": "↓",
+       "usdjpy": "↑",
+       "gbpusd": "↓",
+       "text": "DXY: Bullish · EUR/USD: Bearish · GBP/USD: Bearish · USD/JPY: Bullish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "down",
+       "text": "S&P 500/Nasdaq: Bearish — US 2Y/10Y ইল্ড ↑; টেক বেশি সংবেদনশীল।"
+      }
+     },
+     "watch": [
+      "হেডলাইন স্ক্যানারে (Tree News, Bloomberg ইত্যাদি) মূল উক্তি — গুজব নয়, সরাসরি উদ্ধৃতি।",
+      "ট্যারিফ বা Fed উল্লেখে USD/JPY, গোল্ড ও BTC সবার আগে প্রতিক্রিয়া দেখায়।",
+      "বক্তব্য শেষ হওয়ার আগে বড় পজিশন নয় — পরের বাক্যেই দিক বদলাতে পারে।"
+     ]
+    },
+    {
+     "key": "dove",
+     "rank": 2,
+     "role": "direction_2",
+     "title": "দিক ২ — USD-এর জন্য Bearish মন্তব্য",
+     "condition": "USD-এর জন্য Bearish মন্তব্য এলে (যেমন Fed-কে রেট কমাতে চাপ)",
+     "usd_bias": "down",
+     "prob": null,
+     "prob_note": "সম্ভাবনা-ডেটা নেই",
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "বক্তব্য USD-এর জন্য Bearish (যেমন Fed-কে রেট কমাতে চাপ, নিচু ডলারের পক্ষে মন্তব্য) → USD নামে।",
+     "markets": {
+      "gold": {
+       "dir": "up",
+       "text": "Gold: Bullish — উপরে; ডলার ও ইল্ড নামলে গোল্ড সাধারণত সাপোর্ট পায়।"
+      },
+      "btc": {
+       "dir": "up",
+       "text": "BTC: Bullish — উপরে; রেট কাটের আশায় রিস্ক-অন; শর্ট স্কুইজে দ্রুত PUMP হতে পারে।"
+      },
+      "crypto": {
+       "dir": "up",
+       "text": "Altcoin: Bullish — BTC-এর চেয়ে বেশি % উঠতে পারে; হাই-বিটা অ্যাসেট, লিকুইডেশন ক্যাসকেডের ঝুঁকি বেশি।"
+      },
+      "forex": {
+       "dir": "down",
+       "dxy": "↓",
+       "eurusd": "↑",
+       "usdjpy": "↓",
+       "gbpusd": "↑",
+       "text": "DXY: Bearish · EUR/USD: Bullish · GBP/USD: Bullish · USD/JPY: Bearish। ইল্ড-পার্থক্যের কারণে USD/JPY সাধারণত সবচেয়ে বেশি সাড়া দেয়।"
+      },
+      "indices": {
+       "dir": "up",
+       "text": "S&P 500/Nasdaq: Bullish — US 2Y/10Y ইল্ড ↓ (যদি রিসেশন-ভীতি না আসে)।"
+      }
+     },
+     "watch": [
+      "হেডলাইন স্ক্যানারে (Tree News, Bloomberg ইত্যাদি) মূল উক্তি — গুজব নয়, সরাসরি উদ্ধৃতি।",
+      "ট্যারিফ বা Fed উল্লেখে USD/JPY, গোল্ড ও BTC সবার আগে প্রতিক্রিয়া দেখায়।",
+      "বক্তব্য শেষ হওয়ার আগে বড় পজিশন নয় — পরের বাক্যেই দিক বদলাতে পারে।"
+     ]
+    },
+    {
+     "key": "neutral",
+     "rank": 3,
+     "role": "neutral",
+     "title": "নিউট্রাল — নতুন কিছু নয়",
+     "condition": "নতুন বা চমকপ্রদ কিছু না বললে",
+     "usd_bias": "flat",
+     "prob": null,
+     "prob_note": "সম্ভাবনা-ডেটা নেই",
+     "approx": false,
+     "is_overall_top": false,
+     "note": null,
+     "why": "ফলাফল প্রত্যাশার কাছাকাছি হলে বাজারে নতুন তথ্য কম — রিলিজের আগের পজিশন খুলে যাওয়াই মূল মুভ।",
+     "markets": {
+      "gold": {
+       "dir": "flat",
+       "text": "Gold: নিউট্রাল — সীমিত মুভ; রিলিজের আগের পজিশন খুলে গেলে ছোট উইক, তারপর আগের ট্রেন্ডে ফেরা।"
+      },
+      "btc": {
+       "dir": "flat",
+       "text": "BTC: নিউট্রাল — দুই দিকে ছোট স্পাইক (স্টপ-হান্ট) তারপর রেঞ্জ; নিউজ-নির্ভর মুভ ফিকে হয়ে আগের ট্রেন্ড চলতে পারে।"
+      },
+      "crypto": {
+       "dir": "flat",
+       "text": "Altcoin: নিউট্রাল — অল্টকয়েন BTC-কে অনুসরণ করবে; ফান্ডিং/ওপেন ইন্টারেস্টই বেশি দিক ঠিক করবে।"
+      },
+      "forex": {
+       "dir": "flat",
+       "dxy": "→",
+       "eurusd": "→",
+       "usdjpy": "→",
+       "gbpusd": "→",
+       "text": "DXY ও মেজর পেয়ার: নিউট্রাল — রেঞ্জে; প্রথম মিনিটের মুভ ফিরে আসার সম্ভাবনা বেশি।"
+      },
+      "indices": {
+       "dir": "flat",
+       "text": "S&P 500/Nasdaq: নিউট্রাল — ইল্ড স্থির থাকলে স্বাভাবিক সেশন-ট্রেন্ডে চলবে।"
+      }
+     },
+     "watch": [
+      "হেডলাইন স্ক্যানারে (Tree News, Bloomberg ইত্যাদি) মূল উক্তি — গুজব নয়, সরাসরি উদ্ধৃতি।",
+      "ট্যারিফ বা Fed উল্লেখে USD/JPY, গোল্ড ও BTC সবার আগে প্রতিক্রিয়া দেখায়।",
+      "বক্তব্য শেষ হওয়ার আগে বড় পজিশন নয় — পরের বাক্যেই দিক বদলাতে পারে।"
+     ]
+    }
+   ],
+   "ff_url": "https://www.forexfactory.com/calendar?day=jan2.2027",
+   "disclaimer": "এটি নিয়মভিত্তিক বিশ্লেষণ ও বাজারের সম্ভাবনার সারাংশ — নিশ্চয়তা নয়। রিলিজের সময় স্প্রেড/স্লিপেজ বাড়ে; SL ছাড়া ট্রেড নয়।"
+  }
+ }
 }

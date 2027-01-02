@@ -1,9 +1,65 @@
 {
- "generated_at": "2027-01-01T23:31:37Z",
+ "generated_at": "2027-01-02T05:59:38Z",
  "window_hours": 24,
- "has_major_today": false,
- "has_briefs": false,
- "empty_message": "আজ বড় কোনো USD নিউজ নেই",
+ "has_major_today": true,
+ "has_briefs": true,
+ "empty_message": null,
  "next_high": null,
- "briefs": []
+ "briefs": [
+  {
+   "id": "3ba167f7ac4f",
+   "time_utc": "2027-01-02T14:00:00Z",
+   "time_dhaka": "02 Jan, 08:00 PM",
+   "impact": "Medium",
+   "title": "President Trump Speaks",
+   "category_bn": "বক্তব্য",
+   "events": [
+    {
+     "id": "3ba167f7ac4f",
+     "title": "President Trump Speaks",
+     "impact": "Medium",
+     "forecast": "",
+     "previous": "",
+     "actual": ""
+    }
+   ],
+   "likely": {
+    "text": "বাজারের সম্ভাবনা-ডেটা নেই — দুই দিকেই মুভ হতে পারে; রিলিজের পর প্রথম ক্যান্ডেল দেখে সিদ্ধান্ত নিন",
+    "usd_bias": null,
+    "impact": {
+     "gold": "Gold: দিক অনিশ্চিত — দুই দিকেই স্পাইক হতে পারে, রিলিজের পর প্রথম ক্যান্ডেল দেখে সিদ্ধান্ত নিন।",
+     "btc": "BTC: দিক অনিশ্চিত — লিকুইডেশন উইক দুই দিকেই সম্ভব।",
+     "crypto": "Altcoin: দিক অনিশ্চিত — BTC-কে ফলো করবে, বেশি দুলতে পারে।",
+     "forex": "DXY ও মেজর পেয়ার: দিক অনিশ্চিত — সাময়িক হুইপস।"
+    }
+   },
+   "alternative": {
+    "text": "অপ্রত্যাশিত মন্তব্য (ট্যারিফ, Fed, ডলার নিয়ে) এলে — দিক অনুযায়ী",
+    "usd_bias": null,
+    "impact": {
+     "usd_up": {
+      "gold": "Gold: Bearish — ডলার ও বন্ড ইল্ড বাড়লে গোল্ড সাধারণত নামে।",
+      "btc": "BTC: Bearish — রিস্ক-অফ, DUMP/নিচে উইকের সম্ভাবনা বেশি।",
+      "crypto": "Altcoin: Bearish — BTC-এর চেয়ে বেশি % পড়ার ঝুঁকি।",
+      "forex": "DXY: Bullish · EUR/USD, GBP/USD: Bearish · USD/JPY: Bullish"
+     },
+     "usd_down": {
+      "gold": "Gold: Bullish — ডলার ও ইল্ড নামলে গোল্ড সাধারণত বাড়ে।",
+      "btc": "BTC: Bullish — রিস্ক-অন, PUMP হওয়ার সম্ভাবনা বেশি।",
+      "crypto": "Altcoin: Bullish — BTC-এর চেয়ে বেশি % উঠতে পারে।",
+      "forex": "DXY: Bearish · EUR/USD, GBP/USD: Bullish · USD/JPY: Bearish"
+     }
+    }
+   },
+   "reasons": [],
+   "confidence_bn": "ডেটা নেই",
+   "typical_range": {
+    "gold": "0.1–0.4%",
+    "btc": "0.3–1%",
+    "note": "আনুমানিক ঐতিহাসিক প্রথম-ঘণ্টার মুভ — পূর্বাভাস নয়"
+   },
+   "disclaimer": "এটি সম্ভাবনাভিত্তিক বিশ্লেষণ, কোনো গ্যারান্টি নয়। রিলিজের সময় স্প্রেড ও স্লিপেজ বাড়ে — SL ছাড়া ট্রেড নয়।",
+   "verdict_top": null
+  }
+ ]
 }

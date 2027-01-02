@@ -1,9 +1,34 @@
 {
- "generated_at": "2027-01-01T23:31:37Z",
+ "generated_at": "2027-01-02T05:59:38Z",
  "sources": {
   "polymarket": "ok",
   "kalshi": "ok",
   "cme_fedwatch": null
  },
- "by_event": {}
+ "by_event": {
+  "3ba167f7ac4f": {
+   "event_id": "3ba167f7ac4f",
+   "title": "President Trump Speaks",
+   "category": "speech",
+   "category_bn": "বক্তব্য",
+   "usd_dir": 0,
+   "time_utc": "2027-01-02T14:00:00Z",
+   "polymarket": null,
+   "polymarket_note": "এই ধরনের নিউজের জন্য Polymarket মার্কেট নেই",
+   "kalshi": null,
+   "kalshi_note": "এই ধরনের নিউজের জন্য Kalshi মার্কেট নেই",
+   "fedwatch": null,
+   "vs_forecast": {
+    "ref": null,
+    "ref_value": null,
+    "polymarket": null,
+    "kalshi": null
+   },
+   "most_likely": {
+    "polymarket": null,
+    "kalshi": null
+   },
+   "fed_view": null
+  }
+ }
 }
